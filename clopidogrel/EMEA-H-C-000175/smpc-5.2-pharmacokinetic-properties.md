@@ -49,6 +49,7 @@ Consistent with the above results, in a meta-analysis including 6 studies of 335
 
 The influence of CYP2C19 genotype on clinical outcomes in patients treated with clopidogrel has not been evaluated in prospective, randomised, controlled trials.
 There have been a number of retrospective analyses, however, to evaluate this effect in patients treated with clopidogrel for whom there are genotyping results: CURE (n=2721), CHARISMA (n=2428), CLARITY-TIMI 28 (n=227), TRITON-TIMI 38 (n=1477), and ACTIVE-A (n=601), as well as a number of published cohort studies.
+
 In TRITON-TIMI 38 and 3 of the cohort studies (Collet, Sibbing, Giusti) the combined group of patients with either intermediate or poor metaboliser status had a higher rate of cardiovascular events (death, myocardial infarction, and stroke) or stent thrombosis compared to extensive metabolisers.
 
 In CHARISMA and one cohort study (Simon), an increased event rate was observed only in poor metabolisers when compared to extensive metabolisers.
@@ -64,7 +65,6 @@ The pharmacokinetics of the active metabolite of clopidogrel is not known in the
 Renal impairment
 After repeated doses of 75 mg clopidogrel per day in subjects with severe renal disease (creatinine clearance from 5 to 15 ml/min), inhibition of ADP-induced platelet aggregation was lower (25%) than that observed in healthy subjects, however, the prolongation of bleeding time was similar to that seen in healthy subjects receiving 75 mg of clopidogrel per day.
 In addition, clinical tolerance was good in all patients.
-
 Hepatic impairment
 After repeated doses of 75 mg clopidogrel per day for 10 days in patients with severe hepatic impairment, inhibition of ADP-induced platelet aggregation was similar to that observed in healthy subjects.
 The mean bleeding time prolongation was also similar in the two groups.

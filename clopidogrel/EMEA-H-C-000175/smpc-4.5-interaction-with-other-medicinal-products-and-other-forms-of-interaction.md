@@ -71,7 +71,6 @@ Furthermore, the pharmacodynamic activity of clopidogrel was not significantly i
 
 The pharmacokinetics of digoxin or theophylline were not modified by the co-administration of clopidogrel.
 Antacids did not modify the extent of clopidogrel absorption.
-
 Data from the CAPRIE study indicate that phenytoin and tolbutamide which are metabolised by CYP2C9 can be safely co-administered with clopidogrel.
 
 CYP2C8 substrate medicinal products: Clopidogrel has been shown to increase repaglinide exposure in healthy volunteers.
