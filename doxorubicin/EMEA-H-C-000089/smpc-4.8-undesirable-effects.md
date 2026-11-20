@@ -13,30 +13,27 @@ Frequencies are defined as very common (≥ 1/10), common (≥ 1/100 to < 1/10),
 Within each frequency grouping, where relevant, adverse reactions are presented in order of decreasing seriousness.
 
 Table 5: Adverse reactions in patients treated with Caelyx pegylated liposomal
-System Organ Frequency All Grades Adverse Drug Reaction
-Class
-Infections and Common Sepsis
-infestations Pneumonia
-Pneumocystis jirovecii pneumonia
-Cytomegalovirus infection including
-cytomegalovirus chorioretinitis
-Mycobacterium avium complex infection
-Candidiasis
-Herpes zoster
-Urinary tract infection
-Infection
-Upper respiratory tract infection
-Oral candidiasis
-Folliculitis
-Pharyngitis
-Nasopharyngitis
-Uncommon Herpes simplex
-Fungal infection
-Rare Opportunistic infection (including Aspergillus,
-Histoplasma, Isospora, Legionella,
 
-|  |  | Microsporidium, Salmonella, Staphylococcus, Toxoplasma, Tuberculosis)a |
+| System Organ Class | Frequency All Grades | Adverse Drug Reaction |
 | --- | --- | --- |
+| Infections and infestations | Common | Sepsis |
+|  |  | Pneumonia |
+|  |  | Pneumocystis jirovecii pneumonia |
+|  |  | Cytomegalovirus infection including cytomegalovirus chorioretinitis |
+|  |  | Mycobacterium avium complex infection |
+|  |  | Candidiasis |
+|  |  | Herpes zoster |
+|  |  | Urinary tract infection |
+|  |  | Infection |
+|  |  | Upper respiratory tract infection |
+|  |  | Oral candidiasis |
+|  |  | Folliculitis |
+|  |  | Pharyngitis |
+|  |  | Nasopharyngitis |
+|  | Uncommon | Herpes simplex |
+|  |  | Fungal infection |
+|  | Rare | Opportunistic infection (including Aspergillus, Histoplasma, Isospora, |
+|  |  | Legionella, Microsporidium, Salmonella, Staphylococcus, Toxoplasma, Tuberculosis)a |
 | Neoplasms benign, malignant and unspecified (including cysts and polyps) | Not known | Acute myeloid leukaemiab |
 |  |  | Myelodysplastic syndromeb |
 |  |  | Oral neoplasmb |
@@ -163,6 +160,7 @@ Histoplasma, Isospora, Legionella,
 |  |  | Bone pain |
 |  | Uncommon | Muscular weakness |
 | Renal and urinary disorders | Common | Dysuria |
+|  | Not Known | Renal-limited thrombotic microangiopathy |
 | Reproductive disorders | Uncommon | Breast pain |
 |  | Rare | Vaginal infection |
 |  |  | Scrotal erythema |

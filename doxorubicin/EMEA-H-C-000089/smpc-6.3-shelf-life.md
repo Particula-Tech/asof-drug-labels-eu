@@ -1,6 +1,6 @@
 # 6.3 Shelf life
 
-20 months.
+2 years.
 
 After dilution:
 
