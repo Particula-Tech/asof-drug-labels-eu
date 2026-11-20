@@ -52,7 +52,7 @@ Paediatric population
 Limited data of the efficacy/safety of AVONEX 15 micrograms IM once per week (n=8) as compared to no treatment (n=8) with follow up for 4 years showed results in line to those seen in adults, although the EDSS scores increased in the treated group over the 4 year follow-up thus indicating disease progression.
 No direct comparison with the dose currently recommended in adults is available.
 
-AVONEX 30 micrograms/0.5 ml solution for injection was studied as an active comparator in 2 controlled clinical trials in paediatric patients aged 10 to less than 18 years with relapsing remitting multiple sclerosis (see section 4.2).
+AVONEX 30 micrograms/0.5 ml solution for injection was studied as an active comparator in 3 controlled clinical trials in paediatric patients aged 10 to less than 18 years with relapsing remitting multiple sclerosis (see section 4.2).
 
 In an open-label randomised active controlled trial, 150 participants were randomly assigned in a 1:1 ratio to treatment with dimethyl fumarate, administered orally at a dose of 240 mg twice a day, or AVONEX, administered at a dose of 30 μg once weekly by intramuscular (IM) injection, for 96 weeks.
 In the ITT population, treatment with dimethyl fumarate resulted in a higher proportion of patients with no new or newly enlarging T2 hyperintense lesions at Week 96 relative to baseline as compared with AVONEX [12.8% versus 2.8% respectively].
@@ -61,7 +61,15 @@ In a double-blind, double-dummy, active-controlled study, 215 participants were 
 
 The primary endpoint, the adjusted annualized relapse rate (ARR) at week 96, was significantly lower in patients treated with fingolimod (0.122) compared to patients who received AVONEX (0.675), translating into an 81.9% relative reduction in ARR (p <0.001).
 
-Overall, the safety profile in patients receiving AVONEX in the two clinical trials was qualitatively consistent with that previously observed in adult patients.
+In an open-label randomised active controlled trial, 152 participants were randomly assigned in a 1:1 ratio to treatment with peginterferon beta-1a, administered subcutaneously at a dose of 125 μg every 2 weeks, or AVONEX, administered at a dose of 30 μg once weekly by intramuscular (IM) injection, for 96 weeks.
+
+The primary endpoint, the adjusted ARR at week 48 (95% CI), was 0.521 (0.322, 0.843) in the Avonex group and 0.386 (0.231, 0.646) in the peginterferon beta-1a group.
+The mean (SD) participant relapse rate was 0.81 (1.994) in the Avonex group compared to 0.40 (0.907) in the peginterferon beta-1a group.
+
+At Week 96, the adjusted ARR (95% CI) was 0.527 (0.340, 0.816) in the Avonex group and 0.285 (0.172, 0.471) in the peginterferon beta-1a group.
+The mean (SD) participant relapse rate was 0.82 (1.953) in the Avonex group and 0.34 (0.798) in the peginterferon beta-1a group.
+
+Overall, the safety profile in patients receiving AVONEX in the three clinical trials was qualitatively consistent with that previously observed in adult patients.
 
 [AVONEX 30 micrograms/0.5ml solution for injection in pre-filled pen.]
 

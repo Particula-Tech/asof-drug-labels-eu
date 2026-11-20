@@ -8,7 +8,6 @@ Local Tolerance: Intramuscular irritation has not been evaluated in animals foll
 
 Mutagenesis: Limited but relevant mutagenesis tests have been carried out.
 The results have been negative.
-
 Impairment of Fertility: Fertility and developmental studies in rhesus monkeys have been carried out with a related form of interferon beta-1a.
 At very high doses, anovulatory and abortifacient effects in test animals were observed.
 Similar reproductive dose-related effects have also been observed with other forms of alpha and beta interferons.
