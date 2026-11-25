@@ -25,4 +25,5 @@ Following an intravenous dose of 125 µg, 38% of the dose was recovered in the u
 After a period of 72 hours, 65% of the injected dose was recovered in urine in the healthy volunteers compared with 68% of the dose in opiate-dependent patients.
 
 Paediatric population
+
 No data are available.

@@ -3,66 +3,59 @@
 Summary of the safety profile
 
 The most common adverse reaction (AR) seen with naloxone administration is nausea (frequency very common).
-Typical opioid withdrawal syndrome is expected with naloxone which may be caused by the abrupt withdrawal of opioid in persons physically dependent on them.
+Typical opioid withdrawal syndrome is known to occur with naloxone which is caused by the abrupt withdrawal of opioid in persons physically dependent on them.
 
 Tabulated list of adverse reactions
 
 The following adverse reactions have been reported with Nyxoid and/or other naloxone-containing medicinal products during clinical studies and post marketing experience.
 ARs are listed below by system organ class and frequency.
 
-Frequency categories are assigned to those adverse reactions considered to be at least possibly causally related to naloxone and are defined as very common: (≥ 1/10); common: (≥ 1/100, < 1/10); uncommon: (≥ 1/1,000, < 1/100); rare: (≥ 1/10,000, < 1/1,000) very rare: (< 1/10,000); not known (cannot be estimated from the available data).
+Frequency categories are assigned to those adverse reactions considered to be at least possibly causally related to naloxone and are defined as very common: (≥ 1/10); common: (≥ 1/100, < 1/10); uncommon: (≥ 1/1 000, < 1/100); rare: (≥ 1/10,000, < 1/1,000) very rare: (< 1/10,000); not known (cannot be estimated from the available data).
 
-Immune system disorders
-
-Very rare: Hypersensitivity, Anaphylactic shock
-
-Nervous system disorders
-
-Common Dizziness, Headache
-
-Uncommon Tremor
-
-Cardiac disorders
-
-Common Tachycardia
-
-Uncommon Arrhythmia, Bradycardia
-
-Very rare Cardiac fibrillation, Cardiac arrest
-
-Vascular disorders
-
-Common Hypotension, Hypertension
-
-Respiratory, thoracic and mediastinal disorders
-
-Uncommon Hyperventilation
-
-Very rare Pulmonary oedema
-
-Gastrointestinal disorders
-
-Very common Nausea
-
-Common Vomiting
-
-Uncommon Diarrhoea, Dry mouth
-
-Skin and subcutaneous tissue disorders
-
-Uncommon Hyperhidrosis
-
-Very rare Erythema multiforme
-
-General disorders and administration site conditions
-
-Uncommon Drug withdrawal syndrome (in patients dependent on opioids)
+MedDRA
+System Organ Frequency
+Class
+Very Not
+Common Uncommon Rare Very rare
+common known
+Cardiac Tachycardia Arrhythmia, Cardiac
+disorders Bradycardia fibrillation,
+Cardiac arrest
+Gastrointestinal Nausea Vomiting Diarrhoea, Dry
+disorders mouth
+General Drug
+disorders and withdrawal
+administration syndrome (in
+site conditions patients
+dependent on
+opioids)
+Immune Hypersensitivity,
+system Anaphylactic
+disorders shock
+Nervous Dizziness, Tremor
+system Headache
+disorders
+Respiratory, Hyperventilation Pulmonary
+thoracic and oedema
+mediastinal
+disorders
+Skin and Hyperhidrosis Erythema
+subcutaneous multiforme
+tissue disorders
+MedDRA
+System Organ Frequency
+Class
+Very Not
+Common Uncommon Rare Very rare
+common known
+Vascular Hypotension,
+disorders Hypertension
 
 Description of selected adverse reactions
 
 Drug withdrawal syndrome
 
-Signs and symptoms of drug withdrawal syndrome include restlessness, irritability, hyperaesthesia, nausea, vomiting, gastrointestinal pain, muscle spasms, dysphoria, insomnia, anxiety, hyperhidrosis, piloerection, tachycardia, increased blood pressure, yawning, pyrexia.
+Signs and symptoms of drug withdrawal syndrome include restlessness, irritability, hyperaesthesia, nausea, vomiting, gastrointestinal pain, diarrhoea, rhinorrhoea, sneezing, muscle spasms, dysphoria, insomnia, anxiety, hyperhidrosis, chills, tremor, piloerection, tachycardia, increased blood pressure, yawning, pyrexia.
 Behavioural changes including violent behaviour, nervousness and excitement may also be observed.
 
 Vascular disorders

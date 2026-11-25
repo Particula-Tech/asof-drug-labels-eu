@@ -25,5 +25,5 @@ Nasal use.
 Nyxoid should be administered as soon as possible to avoid damage to the central nervous system or death.
 Nyxoid contains only one dose and therefore it must not be primed or tested prior to administration.
 
-Detailed instructions on how to use Nyxoid are provided in the Package Leaflet and a Quick Start Guide is printed on the back of each blister.
-In addition, training is provided via a video and a Patient Information Card.
+Detailed instructions on how to use Nyxoid are provided in the package leaflet and a Quick Start Guide printed on the back of each blister.
+In addition, a demonstration video about how to correctly use Nyxoid is available on nyxoid.com, accessible through a QR code on the outer packaging and the patient information leaflet.
