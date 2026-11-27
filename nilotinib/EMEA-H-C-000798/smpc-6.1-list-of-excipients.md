@@ -20,7 +20,6 @@ Shellac
 Black iron oxide (E172)
 Propylene glycol
 Ammonium hydroxide
-
 Tasigna 150 mg hard capsules
 
 Capsule content
@@ -52,6 +51,7 @@ Crospovidone Type A
 Poloxamer 188
 Colloidal anhydrous silica
 Magnesium stearate
+
 Capsule shell
 Gelatin
 Titanium dioxide (E171)

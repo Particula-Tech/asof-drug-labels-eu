@@ -15,6 +15,7 @@ Tabulated list of adverse reactions
 
 Adverse reactions from clinical studies and post-marketing reports (Table 3) are listed by MedDRA system organ class and frequency category.
 Frequency categories are defined using the following convention: very common (≥1/10); common (≥1/100 to <1/10); uncommon (≥1/1,000 to <1/100); rare (≥1/10,000 to <1/1,000); very rare (<1/10,000); not known (cannot be estimated from the available data).
+
 Table 3 Adverse drug reactions
 
 | Infections and infestations |  |
@@ -123,6 +124,7 @@ Paediatric population
 The safety of nilotinib in paediatric patients (from 2 to <18 years of age) with Philadelphia chromosome positive CML in chronic phase (n=58) has been investigated in one main study over a period of 60 months (see section 5.1).
 In paediatric patients, the frequency, type and severity of adverse reactions observed have been generally consistent with those observed in adults, with the exception of hyperbilirubinaemia/blood bilirubin increase (Grade 3/4: 10.3%) and transaminase elevation (AST Grade 3/4: 1.7%, ALT Grade 3/4: 12.1%) which were reported at a higher frequency than in adult patients.
 Bilirubin and hepatic transaminase levels should be monitored during treatment (see sections 4.2 and 4.4).
+
 Growth retardation in paediatric population
 In a study conducted in the CML paediatric population, with a median exposure of 51.9 months in newly diagnosed patients and 59.9 months in imatinib/dasatinib-resistant or imatinib-intolerant Ph+ CML-CP patients, growth deceleration (crossing at least two main percentile lines from baseline) was observed in eight patients: five (8.6%) crossed two main percentile lines from baseline and three (5.2%) crossed three main percentile lines from baseline.
 Growth retardation related events were reported in 3 patients (5.2%).

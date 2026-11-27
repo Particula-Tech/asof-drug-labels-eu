@@ -37,13 +37,13 @@ Tasigna should be used with caution in patients who have or who are at significa
 
 Close monitoring for an effect on the QTc interval is advisable and a baseline ECG is recommended prior to initiating nilotinib therapy and as clinically indicated.
 Hypokalaemia or hypomagnesaemia must be corrected prior to Tasigna administration and should be monitored periodically during therapy.
+
 Sudden death
 
 Uncommon cases (0.1 to 1%) of sudden deaths have been reported in patients with imatinib-resistant or intolerant CML in chronic phase or accelerated phase with a past medical history of cardiac disease or significant cardiac risk factors.
 Co-morbidities in addition to the underlying malignancy were also frequently present as were concomitant medicinal products.
 Ventricular repolarisation abnormalities may have been contributory factors.
 No cases of sudden death were reported in the Phase III study in newly diagnosed patients with CML in chronic phase.
-
 Fluid retention and oedema
 
 Severe forms of drug-related fluid retention such as pleural effusion, pulmonary oedema, and pericardial effusion were uncommonly (0.1 to 1%) observed in a Phase III study of newly diagnosed CML patients.
@@ -73,6 +73,7 @@ Special monitoring of adult Ph+ CML patients in chronic phase who have achieved 
 Eligibility for discontinuation of treatment
 Eligible patients who are confirmed to express the typical BCR-ABL transcripts, e13a2/b2a2 or e14a2/b3a2, can be considered for treatment discontinuation.
 Patients must have typical BCR-ABL transcripts to allow quantitation of BCR-ABL, evaluation of the depth of molecular response, and determination of a possible loss of molecular remission after discontinuation of treatment with nilotinib.
+
 Monitoring of patients who have discontinued therapy
 Frequent monitoring of BCR-ABL transcript levels in patients eligible for treatment discontinuation must be performed with a quantitative diagnostic test validated to measure molecular response levels with a sensitivity of at least MR4.5 (BCR-ABL/ABL ≤0.0032% IS).
 BCR-ABL transcript levels must be assessed prior to and during treatment discontinuation (see sections 4.2 and 5.1).
@@ -102,6 +103,7 @@ If transient interruption of treatment is not possible, close monitoring of the 
 
 Concomitant use of nilotinib with medicinal products that are potent inducers of CYP3A4 (e.g., phenytoin, rifampicin, carbamazepine, phenobarbital and St. John’s Wort) is likely to reduce exposure to nilotinib to a clinically relevant extent.
 Therefore, in patients receiving nilotinib, co-administration of alternative therapeutic agents with less potential for CYP3A4 induction should be selected (see section 4.5).
+
 Food effect
 
 The bioavailability of nilotinib is increased by food.

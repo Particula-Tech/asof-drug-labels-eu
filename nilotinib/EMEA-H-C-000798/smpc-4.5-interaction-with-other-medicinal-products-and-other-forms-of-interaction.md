@@ -12,7 +12,6 @@ Substances that may increase nilotinib serum concentrations
 Concomitant administration of nilotinib with imatinib (a substrate and moderator of P-gp and CYP3A4), had a slight inhibitory effect on CYP3A4 and/or P-gp.
 The AUC of imatinib was increased by 18% to 39%, and the AUC of nilotinib was increased by 18% to 40%.
 These changes are unlikely to be clinically important.
-
 The exposure to nilotinib in healthy subjects was increased 3-fold when co-administered with the strong CYP3A4 inhibitor ketoconazole.
 Concomitant treatment with strong CYP3A4 inhibitors, including ketoconazole, itraconazole, voriconazole, ritonavir, clarithromycin, and telithromycin, should therefore be avoided (see section 4.4).
 Increased exposure to nilotinib might also be expected with moderate CYP3A4 inhibitors.
@@ -35,6 +34,7 @@ Therefore, when the concurrent use of a H2 blocker is necessary, it may be admin
 
 In the same study as above, administration of an antacid (aluminium hydroxide/magnesium hydroxide/simethicone) 2 hours before or after a single 400 mg dose of nilotinib also did not alter nilotinib pharmacokinetics.
 Therefore, if necessary, an antacid may be administered approximately 2 hours before or approximately 2 hours after the dose of Tasigna.
+
 Substances that may have their systemic concentration altered by nilotinib
 
 In vitro, nilotinib is a relatively strong inhibitor of CYP3A4, CYP2C8, CYP2C9, CYP2D6 and UGT1A1, with Ki value being lowest for CYP2C9 (Ki=0.13 microM).
@@ -50,7 +50,6 @@ As a result, the systemic exposure of other medicinal products primarily metabol
 Appropriate monitoring and dose adjustment may be necessary for medicinal products that are CYP3A4 substrates and have a narrow therapeutic index (including but not limited to alfentanil, cyclosporine, dihydroergotamine, ergotamine, fentanyl, sirolimus and tacrolimus) when co-administered with nilotinib.
 
 The combination of nilotinib with those statins that are mainly eliminated by CYP3A4, may increase the potential for statin-induced myopathy, including rhabdomyolysis.
-
 Anti-arrhythmic medicinal products and other substances that may prolong the QT interval
 
 Nilotinib should be used with caution in patients who have or may develop prolongation of the QT interval, including those patients taking anti-arrhythmic medicinal products such as amiodarone, disopyramide, procainamide, quinidine and sotalol or other medicinal products that may lead to QT prolongation such as chloroquine, halofantrine, clarithromycin, haloperidol, methadone and moxifloxacin (see section 4.4).

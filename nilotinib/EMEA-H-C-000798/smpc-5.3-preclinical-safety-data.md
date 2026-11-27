@@ -20,6 +20,7 @@ Mainly reversible increases in cholesterol levels were seen in rats, dogs and mo
 Genotoxicity studies
 
 Genotoxicity studies in bacterial in vitro systems and in mammalian in vitro and in vivo systems with and without metabolic activation did not reveal any evidence for a mutagenic potential of nilotinib.
+
 Carcinogenicity studies
 
 In the 2-year rat carcinogenicity study, the major target organ for non-neoplastic lesions was the uterus (dilatation, vascular ectasia, endothelial cell hyperplasia, inflammation and/or epithelial hyperplasia).

@@ -3,7 +3,6 @@
 Tasigna 50 mg hard capsules
 
 EU/1/07/422/015
-
 Tasigna 150 mg hard capsules
 
 EU/1/07/422/005-006

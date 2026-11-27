@@ -15,6 +15,7 @@ PVC/PVDC/Alu blisters
 - Multipacks containing 112 (4 packs of 28) hard capsules, 120 (3 packs of 40) hard capsules or 392 (14 packs of 28) hard capsules.
 
 Not all pack sizes may be marketed.
+
 Tasigna 200 mg hard capsules
 
 PVC/PVDC/Alu blisters

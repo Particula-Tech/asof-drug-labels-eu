@@ -72,32 +72,23 @@ A total of 305 (36.1%) of all patients were not evaluable for MMR at 48 months (
 A total of 322 (38.1%) of all patients were not evaluable for MMR at 60 months (99 in the nilotinib 300 mg twice daily group, 93 in the nilotinib 400 mg twice daily group and 130 in the imatinib group) due to missing/unevaluable PCR assessments (n=9), atypical transcripts at baseline (n=8) or discontinuation prior to the 60-month time point (n=305).
 5 Only patients who were in MMR at a specific time point are included as responders for that time point.
 A total of 395 (46.7%) of all patients were not evaluable for MMR at 72 months (130 in the nilotinib 300 mg twice daily group, 110 in the nilotinib 400 mg twice daily group and 155 in the imatinib group) due to missing/unevaluable PCR assessments (n=25), atypical transcripts at baseline (n=8) or discontinuation prior to the 72-month time point (n=362).
-MMR rates by different time points (including patients who achieved MMR at or before those time points as responders) are presented in the cumulative incidence of MMR (see Figure 1).
 
+MMR rates by different time points (including patients who achieved MMR at or before those time points as responders) are presented in the cumulative incidence of MMR (see Figure 1).
 Figure 1 Cumulative incidence of MMR
 
-100 Nilotinib 300 mg twice daily (n = 282)
-Nilotinib 400 mg twice daily (n = 281)
-90 Imatinib 400 mg once daily (n = 283) By 6 years
-By 4 years By 5 years
-80 By 2 years By 3 years 76%; P < .0001 77%; P < .0001 79%; P < .0001
-70 71%; P < .0001 73%; P < .0001 77%; P < .0001 77%; P < .0001
-73%; P < .0001
-By 1 year 70%; P < .0001
-60 55%; P < .0001 P < .0001 61%; 60% 61%
-50 P < .0001 51%; 53% 56%
+100 Nilotinib 300 mg twice daily (n = 282) Nilotinib 400 mg twice daily (n = 281)
+
+9080706050 P < .0001 55%; P < .0001 51%; By 1 year Imatinib 400 mg once daily (n = 283) 71%; P < .0001 By 2 years P < .0001 61%; 73%; P < .0001 70%; P < .0001 By 3 years 53% 76%; P < .0001 73%; P < .0001 By 4 years 56% 77%; P < .0001 77%; P < .0001 By 5 years 60% 79%; P < .0001 77%; P < .0001 By 6 years 61%
 
 40
-
 44%
-
 30
-
 20 27%
 
 10
 
 0
+
 0 6 12 18 24 30 36 42 48 54 60 66 72
 Months since randomisation
 
@@ -127,21 +118,16 @@ Figure 2 Cumulative incidence of molecular response of ≤0.01% (4-log reduction
 100 Nilotinib 300 mg twice daily (n = 282)
 Nilotinib 400 mg twice daily (n = 281)
 90 Imatinib 400 mg once daily (n = 283)
-80 By 6 years
-By 5 years
-70 By 4 years 66%; P < .0001 67%; P < .0001
-60 By 3 years 56%; P < .0001 63%; 65%; P < .0001
-50%; P < .0001 P < .0001
-50 By 2 years
-40 20%; P < .0001 By 1 year 39%; P < .0001 P < .0001 44%; 50%; P < .0001 42% 43%
+
+80
+
+70 66%; P < .0001 By 5 years 67%; P < .0001 By 6 years
+6050 50%; P < .0001 By 3 years 56%; P < .0001 By 4 years P < .0001 63%; 65%; P < .0001
+40 20%; P < .0001 By 1 year 39%; P < .0001 By 2 years P < .0001 44%; 50%; P < .0001 42% 43%
 30 15%; P = .0004 33%; 32%
 20 P < .0001 26%
-18%
-
-10
-
+10 18%
 0 6%
-
 0 6 12 18 24 30 36 42 48 54 60 66 72
 
 Months since randomisation
@@ -150,22 +136,15 @@ Figure 3 Cumulative incidence of molecular response of ≤0.0032% (4.5 log reduc
 100 Nilotinib 300 mg twice daily (n = 282)
 Nilotinib 400 mg twice daily (n = 281)
 90 Imatinib 400 mg once daily (n = 283)
-
 80
-
 70
-
-By 6 years
-60 By 5 years 56%; P < .0001
-54%; P < .0001
+60 54%; P < .0001 By 5 years 56%; P < .0001 By 6 years
 50 By 4 years 55%; P < .0001
-40 By 3 years 40%; P < .0001 P < .0001 52%;
-By 2 years 32%; P < .0001
-30 11%; P < .0001 By 1 year 25%; P < .0001 P = .0002 37%; 31% 33%
-20 7%; P < .0001 1% 19%; P = .0003 28%; 23%
-10 P = .0006 15%
+40%; P < .0001 52%;
+40 By 3 years P < .0001
+30 11%; P < .0001 By 1 year 25%; P < .0001 By 2 years 32%; P < .0001 P = .0002 37%; 31% 33%
+2010 7%; P < .0001 1% P = .0006 19%; P = .0003 28%; 15% 23%
 9%
-
 0
 0 6 12 18 24 30 36 42 48 54 60 66 72
 Months since randomisation
@@ -283,6 +262,7 @@ Separate treatment arms were also included in the Phase II study to investigate 
 Of these patients 30/36 (83%) were treatment resistant not intolerant.
 In 22 CP patients evaluated for efficacy nilotinib induced a 32% MCyR rate and a 50% CHR rate.
 In 11 AP patients, evaluated for efficacy, treatment induced a 36% overall HR rate.
+
 After imatinib failure, 24 different BCR-ABL mutations were noted in 42% of chronic phase and 54% of accelerated phase CML patients who were evaluated for mutations.
 Tasigna demonstrated efficacy in patients harboring a variety of BCR-ABL mutations associated with imatinib resistance, except T315I.
 
@@ -374,13 +354,10 @@ Figure 5 Kaplan-Meier estimate of treatment-free survival after start of TFR (fu
 100
 90
 80
-
 70
-
 60
 50
 40
-
 30
 
 20 Pat Evt Cen
@@ -388,9 +365,7 @@ Figure 5 Kaplan-Meier estimate of treatment-free survival after start of TFR (fu
 10 Censored observations
 
 0
-
 0 24 48 72 96 120 144 168 192 216 240 264 288 312
-
 Time since TFR (weeks)
 At risk : Events
 
@@ -400,7 +375,6 @@ Paediatric population
 
 In the main paediatric study conducted with nilotinib, a total of 58 patients from 2 to <18 years of age (25 patients newly diagnosed Ph+ CML in chronic phase and 33 patients imatinib/dasatinib-resistant or imatinib-intolerant Ph+ CML in chronic phase) received nilotinib treatment at a dose of 230 mg/m2 twice daily, rounded to the nearest 50 mg dose (to a maximum single dose of 400 mg).
 Key study data are summarised in Table 13.
-
 Table 13 Summary data for the main paediatric study conducted with nilotinib
 
 |  | Newly diagnosed Ph+ CML-CP (n=25) | resistant or intolerant Ph+ CML-CP (n=33) |
