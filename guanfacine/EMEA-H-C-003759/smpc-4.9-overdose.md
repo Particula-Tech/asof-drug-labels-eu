@@ -1,6 +1,6 @@
 # 4.9 Overdose
 
-Signs and symptoms of overdose may include hypotension, initial hypertension, bradycardia, lethargy, and respiratory depression.
+Signs and symptoms of overdose may include hypotension, initial hypertension, bradycardia, lethargy, electrocardiogram QT prolonged, and respiratory depression.
 Haemodynamic instability has also been associated with a guanfacine overdose 3 times the recommended daily dose.
 Management of guanfacine overdose should include monitoring for and treatment of these signs and symptoms.
 

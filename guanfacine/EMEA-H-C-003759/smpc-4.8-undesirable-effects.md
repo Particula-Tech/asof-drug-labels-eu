@@ -12,11 +12,13 @@ The following table presents all adverse reactions based on clinical trials and 
 All adverse reactions from post-marketing experience are italicised.
 
 The following definitions apply to the frequency terminology used hereafter:
-very common (≥1/10), common (≥1/100 to <1/10), uncommon (≥1/1,000 to <1/100), rare (≥1/10,000 to <1/1,000), very rare (<1/10,000) and not known (cannot be estimated from the available data).
+very common (≥ 1/10), common (≥ 1/100 to < 1/10), uncommon (≥ 1/1 000 to < 1/100), rare
+(≥ 1/10 000 to < 1/1 000), very rare (< 1/10 000) and not known (cannot be estimated from the available data).
+Table 4.
+Adverse reactions
 
-| Table 4. Adverse reactions |  |
-| --- | --- |
 | System/Organ Class Adverse reaction | Incidence Category |
+| --- | --- |
 | Immune system disorders |  |
 | Hypersensitivity | Uncommon |
 | Metabolism and nutrition disorders |  |
@@ -27,7 +29,6 @@ very common (≥1/10), common (≥1/100 to <1/10), uncommon (≥1/1,000 to <1/10
 | Affect lability | Common |
 | Insomnia | Common |
 | Middle insomnia | Common |
-| System/Organ Class Adverse reaction | Incidence Category |
 | Nightmare | Common |
 | Agitation | Uncommon |
 | Aggression | Uncommon |
@@ -71,7 +72,6 @@ very common (≥1/10), common (≥1/100 to <1/10), uncommon (≥1/1,000 to <1/10
 | Enuresis | Common |
 | Pollakiuria | Uncommon |
 | Reproductive system and breast disorders |  |
-| System/Organ Class Adverse reaction | Incidence Category |
 | Erectile dysfunction | Not known |
 | General disorders and administration site conditions |  |
 | Fatigue | Very common |
@@ -82,6 +82,7 @@ very common (≥1/10), common (≥1/100 to <1/10), uncommon (≥1/1,000 to <1/10
 | Investigations |  |
 | Blood pressure decreased | Common |
 | Weight increased | Common |
+| Electrocardiogram QT prolonged | Uncommon |
 | Blood pressure increased | Uncommon |
 | Heart rate decreased | Uncommon |
 | Alanine aminotransferase increased | Uncommon |
@@ -89,23 +90,28 @@ very common (≥1/10), common (≥1/100 to <1/10), uncommon (≥1/1,000 to <1/10
 Description of selected adverse reactions
 
 Somnolence/sedation, hypotension, bradycardia and syncope
+
 In the overall pool of guanfacine-treated patients, somnolence occurred in 40.6% and sedation in 10.2% of guanfacine-treated patients.
 Bradycardia occurred in 1.5%, hypotension in 3.2% and syncope occurred in 0.7% of all guanfacine-treated patients.
 The occurrence of somnolence/sedation and hypotension was most prominent in the first few weeks of treatment and diminished gradually thereafter.
 
 Effects on height, weight and body Mass index (BMI)
+
 Careful follow-up for weight suggests that children and adolescents who took guanfacine in the study (i.e., treatment for 7 days per week throughout the year) have demonstrated by an age- and sex-normalised mean change from baseline in BMI percentile, 4.3 over 1 year (average percentiles at baseline and 12 months were 68.3 and 73.1, respectively).
 Consequently, as part of routine monitoring height, weight and BMI should be monitored at the start of treatment and every 3 months during the first year, then 6 monthly taking into consideration clinical judgement with maintenance of a growth chart.
 
-Thorough QT /QTc study
-The effect of 2 dose levels of immediate-release guanfacine (4 mg and 8 mg) on QT interval was evaluated in a double-blind, randomised, placebo- and active-controlled, cross-over study in healthy adults.
+QT/QTc interval prolongation
+
+In a thorough QT/QTc study, the effect of 2 dose levels of immediate-release guanfacine (4 mg and 8 mg) on QT interval was evaluated in a double-blind, randomised, placebo- and active-controlled, cross-over study in healthy adults.
 An apparent increase in mean QTc was observed for both doses.
 This finding has no known clinical relevance.
 
 In phase II-III randomised double-blind monotherapy studies respective increases in QTc interval prolongation that exceeded change from baseline greater than 60 ms Fridericia-correction and Bazett-correction were 0 (0.0%) and 2 (0.3%) among placebo and 1 (0.1%) and 1 (0.1%) among guanfacine patients.
-The clinical relevance of this finding is uncertain.
+
+During post-marketing, there have been reports of prolonged QT/QTc interval, which normalized after dose reduction or discontinuation of guanfacine (see section 4.4).
 
 Blood pressure and heart rate increase upon discontinuation of guanfacine
+
 Blood pressure and pulse may increase following discontinuation of guanfacine.
 In post-marketing experience, hypertensive encephalopathy has been very rarely reported upon abrupt discontinuation of guanfacine (see section 4.4).
 

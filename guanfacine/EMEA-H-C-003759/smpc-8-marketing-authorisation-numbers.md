@@ -1,4 +1,4 @@
-# 8. MARKETING AUTHORISATION NUMBER(S)
+# 8. MARKETING AUTHORISATION NUMBERS
 
 Intuniv 1 mg prolonged-release tablet
 

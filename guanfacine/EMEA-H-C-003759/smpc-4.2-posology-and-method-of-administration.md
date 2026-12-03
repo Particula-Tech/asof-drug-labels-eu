@@ -21,11 +21,12 @@ Dose should be individualised according to the patient’s response and tolerabi
 Depending on the patient’s response and tolerability for Intuniv the recommended maintenance dose range is 0.05-0.12 mg/kg/day.
 The recommended dose titration for children and adolescents is provided below (see tables 1 and 2).
 Dose adjustments (increase or decrease) to a maximum tolerated dose within the recommended optimal weight-adjusted dose range based upon clinical judgement of response and tolerability may occur at any weekly interval after the initial dose.
-
 Monitoring during titration
+
 During dose titration, weekly monitoring for signs and symptoms of somnolence and sedation, hypotension and bradycardia should be performed.
 
 Ongoing monitoring
+
 During the first year of treatment, the patient should be assessed at least every 3 months for:
 
 - Signs and symptoms of:
@@ -42,23 +43,24 @@ Table 1
 | Dose titration schedule for children aged 6-12 years |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Weight Group | Week 1 | Week 2 | Week 3 | Week 4 |
-| 25 kg and up Max Dose= 4 mg | 1 mg | 2 mg | 3 mg | 4 mg |
+| 25 kg and up Max Dose = 4 mg | 1 mg | 2 mg | 3 mg | 4 mg |
 
 Table 2
 
-| Dose titration schedule for adolescents (aged 13-17 Years) |  |  |  |  |  |  |  |
+| Dose titration schedule for adolescents (aged 13-17 years) |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Weight Groupa | Week 1 | Week 2 | Week 3 | Week 4 | Week 5 | Week 6 | Week 7 |
-| 34-41.4 kg Max Dose= 4 mg | 1 mg | 2 mg | 3 mg | 4 mg |  |  |  |
-| 41.5-49.4 kg Max Dose= 5 mg | 1 mg | 2 mg | 3 mg | 4 mg | 5 mg |  |  |
-| 49.5-58.4 kg Max Dose= 6 mg | 1 mg | 2 mg | 3 mg | 4 mg | 5 mg | 6 mg |  |
-| 58.5 kg and above Max Dose= 7 mg | 1 mg | 2 mg | 3 mg | 4 mg | 5 mg | 6 mg | 7 mgb |
+| 34-41.4 kg Max Dose = 4 mg | 1 mg | 2 mg | 3 mg | 4 mg |  |  |  |
+| 41.5-49.4 kg Max Dose = 5 mg | 1 mg | 2 mg | 3 mg | 4 mg | 5 mg |  |  |
+| 49.5-58.4 kg Max Dose = 6 mg | 1 mg | 2 mg | 3 mg | 4 mg | 5 mg | 6 mg |  |
+| 58.5 kg and above Max Dose = 7 mg | 1 mg | 2 mg | 3 mg | 4 mg | 5 mg | 6 mg | 7 mgb |
 
 a Adolescent subjects must weigh at least 34 kg.
 b Adolescents weighing 58.5 kg and above may be titrated to a 7 mg/day dose after the subject has completed a minimum of 1 week of therapy on a 6 mg/day dose and the physician has performed a thorough review of the subject’s tolerability and efficacy.
 
 The physician who elects to use guanfacine for extended periods (over 12 months) should re-evaluate the usefulness of guanfacine every 3 months for the first year and then at least yearly based on clinical judgement (see section 4.4), and consider trial periods off medication to assess the patient’s functioning without pharmacotherapy, preferably during times of school holidays.
 Downward titration and discontinuation
+
 Patients/caregivers should be instructed not to discontinue guanfacine without consulting their physician.
 
 When stopping treatment, the dose must be tapered with decrements of no more than 1 mg every 3 to 7 days, and blood pressure and pulse should be monitored in order to minimise potential withdrawal effects, in particular increases in blood pressure and heart rate (see section 4.4).
@@ -66,10 +68,12 @@ When stopping treatment, the dose must be tapered with decrements of no more tha
 In a maintenance of efficacy study, upon switching from guanfacine to placebo, 7/158 (4.4%) subjects experienced increases in blood pressure to values above 5 mmHg and also above the 95th percentile for age, sex and stature (see sections 4.8 and 5.1).
 
 Missed dose
+
 If a dose is missed, the prescribed dose can resume the next day.
 If two or more consecutive doses are missed, re-titration is recommended based on the patient’s tolerability to guanfacine.
 
 Switching from other formulations of guanfacine
+
 Immediate-release guanfacine tablets should not be substituted on a mg/mg basis, because of differing pharmacokinetic profiles.
 
 Special populations
@@ -83,7 +87,7 @@ Dose reduction may be required in patients with different degrees of hepatic imp
 The impact of hepatic impairment on the pharmacokinetics of guanfacine in paediatric patients (children and adolescents 6-17 years old) was not assessed.
 
 Renal impairment
-Dose reduction may be required in patients with severe renal impairment (GFR 29-15 ml/min) and an end stage renal disease (GFR<15 ml/min) or requiring dialysis.
+Dose reduction may be required in patients with severe renal impairment (GFR 29-15 ml/min) and an end stage renal disease (GFR < 15 ml/min) or requiring dialysis.
 The impact of renal impairment on the pharmacokinetics of guanfacine in paediatric patients (children and adolescents 6-17 years old) was not assessed (see section 5.2).
 
 Children under 6 years
@@ -91,15 +95,14 @@ The safety and efficacy of guanfacine in children aged less than 6 years have no
 No data are available.
 
 Patients treated with CYP3A4 and CYP3A5 inhibitors/inducers
-
 CYP3A4/5 inhibitors have been shown to have a significant effect on the pharmacokinetics of guanfacine when co-administered.
 Dose adjustment is recommended with concomitant use of moderate/strong CYP3A4/5 inhibitors (e.g., ketoconazole, grapefruit juice), or strong CYP3A4 inducers (e.g., carbamazepine) (see section 4.5).
 
 In case of concomitant use of strong and moderate CYP3A inhibitors, a 50% reduction of the guanfacine dose is recommended.
 Due to variability in interaction effect, further dose titration may be needed (see above).
-
 If guanfacine is combined with strong enzyme inducers, a retitration to increase the dose up to a maximum daily dose of 7 mg may be considered if needed.
 If the inducing treatment is ended, retitration to reduce the guanfacine dose is recommended during the following weeks (see section 4.5).
+
 Method of administration
 
 Oral use.

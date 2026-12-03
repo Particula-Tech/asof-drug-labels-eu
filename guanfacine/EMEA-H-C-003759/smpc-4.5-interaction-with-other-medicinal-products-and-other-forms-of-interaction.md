@@ -68,7 +68,7 @@ Caution should be used when guanfacine is administered concomitantly with CNS de
 
 Oral methylphenidate
 
-In an interaction study, neither guanfacine nor Osmotic Release Oral System (OROS)- methylphenidate HCl extended-release were found to affect the pharmacokinetics of the other medicinal products when taken in combination.
+In an interaction study, neither guanfacine nor Osmotic Release Oral System (OROS)-methylphenidate HCl extended-release were found to affect the pharmacokinetics of the other medicinal products when taken in combination.
 
 Lisdexamfetamine dimesylate
 

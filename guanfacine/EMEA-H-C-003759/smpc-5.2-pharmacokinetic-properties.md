@@ -13,6 +13,7 @@ Biotransformation
 
 Guanfacine is metabolised via CYP3A4/5-mediated oxidation, with subsequent phase II reactions of sulfation and glucuronidation.
 The major circulating metabolite is 3-OH-guanfacine sulfate which lacks pharmacological activity.
+
 Guanfacine is a substrate of CYP3A4 and CYP3A5, and exposure is affected by CYP3A4 and CYP3A5 inducers and inhibitors.
 In human hepatic microsomes, guanfacine did not inhibit the activities of the other major cytochrome P450 isoenzymes (CYP1A2, CYP2B6, CYP2C8, CYP2C9, CYP2C19, CYP2D6, CYP3A4 or CYP3A5); guanfacine is also not expected to be an inducer of CYP3A, CYP1A2 and CYP2B6.
 

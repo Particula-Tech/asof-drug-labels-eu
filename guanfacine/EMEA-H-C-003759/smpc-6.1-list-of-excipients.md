@@ -13,5 +13,6 @@ Fumaric acid
 Glycerol dibehenate
 
 3 mg and 4 mg prolonged-release tablets also include:
+
 Indigo carmine aluminium lake (E 132)
 Iron oxide yellow (E 172)
