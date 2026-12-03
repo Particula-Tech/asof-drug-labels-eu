@@ -50,5 +50,5 @@ Insulin that has been filled into the pump reservoir may be used for two weeks t
 
 [Insuman Implantable 400 IU/ml solution for infusion]
 
-Shelf life in the pump
-Up to 45 days at 37°C.
+Shelf life in the pump Up to 45 days at 37°C.
+The filling of the Medtronic MiniMed Implantable Pump can be carried out until the expiry date of the batch of Insuman implantable.
