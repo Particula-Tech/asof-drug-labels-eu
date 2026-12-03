@@ -5,7 +5,6 @@ Symptoms
 There is no experience regarding teriflunomide overdose or intoxication in humans.
 Teriflunomide 70 mg daily was administered up to 14 days in healthy subjects.
 The adverse reactions were consistent with the safety profile for teriflunomide in MS patients.
-
 Management
 
 In the event of relevant overdose or toxicity, cholestyramine or activated charcoal is recommended to accelerate elimination.

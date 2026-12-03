@@ -25,6 +25,7 @@ Teriflunomide was embryotoxic and teratogenic in rats and rabbits at doses in th
 Adverse effects on the offspring were also seen when teriflunomide was administered to pregnant rats during gestation and lactation.
 The risk of male-mediated embryo-foetal toxicity through teriflunomide treatment is considered low.
 The estimated female plasma exposure via the semen of a treated patient is expected to be 100 times lower than the plasma exposure after 14 mg of oral teriflunomide.
+
 Juvenile toxicity
 
 Juvenile rats receiving oral teriflunomide for 7 weeks from weaning through sexual maturity revealed no adverse effects on growth, physical or neurological development, learning and memory, locomotor activity, sexual development, or fertility.

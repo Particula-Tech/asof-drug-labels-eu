@@ -24,8 +24,6 @@ Urinary tract
 infection,
 Bronchitis,
 Sinusitis,
-System organ Very Common Uncommon Rare Very Not known
-class common rare
 Pharyngitis,
 Cystitis,
 Gastroenteritis
@@ -74,6 +72,8 @@ increaseb
 Metabolism and Dyslipidaemia
 nutrition
 disorders
+System organ Very Common Uncommon Rare Very Not known
+class common rare
 Skin and Alopecia Rash, Acne Nail disorders,
 subcutaneous Psoriasis
 tissue disorders (including
@@ -84,8 +84,6 @@ Musculoskeletal Musculoskeletal
 and connective pain,
 tissue disorders Myalgia,
 Arthralgia
-System organ Very Common Uncommon Rare Very Not known
-class common rare
 Renal and Pollakiuria
 urinary
 disorders
@@ -128,6 +126,11 @@ Placebo Teriflunomide 14 mg
 >3 ULN 66/994 (6.6%) 80/999 (8.0%)
 >5 ULN 37/994 (3.7%) 31/999 (3.1%)
 >10 ULN 16/994 (1.6%) 9/999 (0.9%)
+
+ALT increase (based on laboratory data) according to baseline status - Safety population in placebo-controlled studies
+
+Placebo Teriflunomide 14 mg
+(N=997) (N=1002)
 >20 ULN 4/994 (0.4%) 3/999 (0.3%)
 ALT >3 ULN and TBILI >2 ULN 5/994 (0.5%) 3/999 (0.3%)
 
@@ -135,6 +138,7 @@ Mild increases in transaminase, ALT below or equal to 3-fold ULN were more frequ
 The frequency of elevations above 3-fold ULN and higher was balanced across treatment groups.
 These elevations in transaminase occurred mostly within the first 6 months of treatment and were reversible after treatment cessation.
 The recovery time varied between months and years.
+
 Blood pressure effects
 In placebo-controlled studies in adult patients the following was established:
 
@@ -145,7 +149,7 @@ In placebo-controlled studies in adult patients the following was established:
 Infections
 In placebo-controlled studies in adult patients, no increase in serious infections was observed with teriflunomide 14 mg (2.7%) as compared to placebo (2.2%).
 Serious opportunistic infections occurred in 0.2% of each group.
-Severe infections including sepsis, sometimes fatal have been reported postmarketing.
+Severe infections including sepsis, sometimes fatal have been reported post-marketing.
 
 Haematological effects
 A mean decrease affecting white blood cell (WBC) count (<15% from baseline levels, mainly neutrophil and lymphocytes decrease) was observed in placebo-controlled trials with AUBAGIO in adult patients, although a greater decrease was observed in some patients.
@@ -167,13 +171,13 @@ Cases of severe skin reactions have been reported with teriflunomide post-market
 
 Asthenia
 In placebo-controlled studies in adult patients, frequencies for asthenia were 2.0%, 1.6% and 2.2% in the placebo, teriflunomide 7 mg and teriflunomide 14 mg group, respectively.
-
 Psoriasis
 In placebo-controlled studies, frequencies for psoriasis were 0.3%, 0.3% and 0.4% in the placebo, teriflunomide 7 mg and teriflunomide 14 mg group, respectively.
 
 Gastrointestinal disorders
 Pancreatitis has been reported infrequently in the post-marketing setting with teriflunomide in adults, including cases of necrotising pancreatitis and pancreatic pseudocyst.
 Pancreatic events may occur at any time during treatment with teriflunomide, which may lead to hospitalisation and/or require corrective treatment.
+
 Paediatric population
 
 The observed safety profile in paediatric patients (from 10 to 17 years-old) receiving teriflunomide daily was overall similar to that seen in adult patients.

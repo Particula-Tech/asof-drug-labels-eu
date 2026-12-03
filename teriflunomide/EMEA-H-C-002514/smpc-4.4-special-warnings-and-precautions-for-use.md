@@ -95,6 +95,10 @@ In such cases patients should not be re-exposed to teriflunomide (see section 4.
 New onset of psoriasis (including pustular psoriasis) and worsening of pre-existing psoriasis have been reported during the use of teriflunomide.
 Treatment withdrawal and initiation of an accelerated elimination procedure may be considered taking into account patient’s disease and medical history.
 
+Skin ulcers and impaired wound healing may potentially occur in patients during therapy with AUBAGIO.
+If AUBAGIO-associated skin ulcer is suspected, if skin ulcers persist despite appropriate therapy, or if there is a high risk for impaired wound healing after surgery, consider AUBAGIO discontinuation and an accelerated drug elimination procedure.
+The decision to resume AUBAGIO should be based on clinical judgment of adequate wound healing.
+
 Peripheral neuropathy
 
 Cases of peripheral neuropathy have been reported in patients receiving AUBAGIO (see section 4.8).
@@ -113,10 +117,10 @@ As leflunomide is the parent compound of teriflunomide, co-administration of ter
 Co-administration with antineoplastic or immunosuppressive therapies used for treatment of MS has not been evaluated.
 Safety studies, in which teriflunomide was concomitantly administered with interferon beta or with glatiramer acetate for up to one year did not reveal any specific safety concerns, but a higher adverse reaction rate as compared to teriflunomide monotherapy was observed.
 The long term safety of these combinations in the treatment of multiple sclerosis has not been established.
-
 Switching to or from AUBAGIO
 
 Based on the clinical data related to concomitant administration of teriflunomide with interferon beta or with glatiramer acetate, no waiting period is required when initiating teriflunomide after interferon beta or glatiramer acetate or when starting interferon beta or glatiramer acetate, after teriflunomide.
+
 Due to the long half-life of natalizumab, concomitant exposure, and thus concomitant immune effects, could occur for up to 2-3 months following discontinuation of natalizumab if AUBAGIO was immediately started.
 Therefore, caution is required when switching patients from natalizumab to AUBAGIO.
 

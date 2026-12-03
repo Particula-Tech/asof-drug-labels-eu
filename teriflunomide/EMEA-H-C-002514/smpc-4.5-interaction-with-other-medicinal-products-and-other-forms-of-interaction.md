@@ -1,7 +1,6 @@
 # 4.5 Interaction with other medicinal products and other forms of interaction
 
 Pharmacokinetic interactions of other substances on teriflunomide
-
 The primary biotransformation pathway for teriflunomide is hydrolysis, with oxidation being a minor pathway.
 
 Potent cytochrome P450 (CYP) and transporter inducers
