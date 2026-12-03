@@ -70,7 +70,6 @@ Generalised myasthenia gravis
 
 The first treatment cycle and first administration of the second treatment cycle must be administered either by or under the supervision of a healthcare professional.
 Subsequent treatment should be administered by a healthcare professional or may be administered at home by a patient or caregiver after adequate training in the subcutaneous injection technique.
-
 The recommended dose is 1 000 mg to be administered subcutaneously in cycles of once weekly injections for 4 weeks.
 
 For patients currently receiving efgartigimod alfa intravenously, the solution for subcutaneous injection may be used as an alternative.
@@ -98,6 +97,8 @@ If there are less than 3 days to the next administration, the missed dose should
 
 This medicinal product should only be administered via subcutaneous injection.
 Do not administer intravenously.
+
+Vyvgart 1 000 mg solution for injection
 After removing the vial from the refrigerator, wait for at least 15 minutes before injecting to allow the solution to reach room temperature.
 Use aseptic technique when preparing and administering the medicinal product solution.
 Do not shake the vial.
@@ -113,16 +114,15 @@ The recommended injection sites (abdomen) should be rotated and injections shoul
 The volume of 5.6 mL should be injected over 30 to 90 seconds.
 The injection may be slowed if the patient experiences discomfort.
 
-The first self-administration must always be conducted under the supervision of a healthcare professional.
-After adequate training in subcutaneous injection technique, patients or caregivers may inject the medicinal product at home if a healthcare professional determines that it is appropriate.
-Patients or caregivers should be instructed to inject Vyvgart according to the directions provided in the package leaflet.
-For comprehensive instructions for the administration of the medicinal product, please refer to the Instructions for Use in the package leaflet.
-
-[Vyvgart 1 000 mg solution for injection in pre-filled syringe]
-
+Vyvgart 1 000 mg solution for injection in pre-filled syringe
 After removing the pre-filled syringe from the refrigerator, wait for at least 30 minutes before injecting to allow the solution to reach room temperature.
 A safety needle, which is not included in the carton, should be connected to the pre-filled syringe.
 Use aseptic technique when handling the pre-filled syringe and during administration.
 Do not shake the pre-filled syringe.
 
 The medicinal product should be injected for approximately 20 to 30 seconds.
+
+The first self-administration must always be conducted under the supervision of a healthcare professional.
+After adequate training in subcutaneous injection technique, patients or caregivers may inject the medicinal product at home if a healthcare professional determines that it is appropriate.
+Patients or caregivers should be instructed to inject Vyvgart according to the directions provided in the package leaflet.
+For comprehensive instructions for the administration of the medicinal product, please refer to the Instructions for Use in the package leaflet.

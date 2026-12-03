@@ -1,6 +1,6 @@
 # 5.1 Pharmacodynamic properties
 
-Pharmacotherapeutic group: Immunosuppressants, selective immunosuppressants, ATC code: L04AA58
+Pharmacotherapeutic group: Immunosuppressants, neonatal fragment crystallizable receptor (FcRn) inhibitors, ATC code: L04AL01
 Mechanism of action
 
 Efgartigimod alfa is a human IgG1 antibody fragment engineered for increased affinity to the neonatal Fc Receptor (FcRn).
@@ -93,14 +93,14 @@ In patients that responded to treatment, the duration of clinical improvement wa
 
 IgG autoantibodies are the underlying cause of the pathogenesis of IgG mediated autoimmune diseases.
 
-In MG these impair neuromuscular transmission by binding to acetylcholine receptors (AChR), musclespecific tyrosine kinase (MuSK) or low density lipoprotein receptor-related protein 4 (LRP4).
+In MG these impair neuromuscular transmission by binding to acetylcholine receptors (AChR), muscle-specific tyrosine kinase (MuSK) or low density lipoprotein receptor-related protein 4 (LRP4).
 
 In CIDP, several lines of evidence point to the key role of IgG autoantibodies in the pathogenesis of this disease.
 This includes the demonstration of autoreactive IgG antibodies against components of myelinated nerves, passive transfer of CIDP symptoms to animal models using sera or IgG’s from patients with CIDP, and the therapeutic effect of plasma exchange and immunoadsorption for treating patients with CIDP.
 
 Intravenous formulation
 
-In the ARGX-113-1704 double-blind placebo-controlled study in gMG patients, efgartigimod alfa 10 mg/kg administered once weekly for 4 weeks decreased serum IgG levels and AChR autoantibody (AChRAb) levels.
+In the ARGX-113-1704 double-blind placebo-controlled study in gMG patients, efgartigimod alfa 10 mg/kg administered once weekly for 4 weeks decreased serum IgG levels and AChR autoantibody (AChR-Ab) levels.
 Decrease in AChR-Ab levels followed a similar time course with maximum mean percentage decrease of 58% one week after the last infusion and return to baseline levels 7 weeks after the last infusion.
 
 Subcutaneous formulation
@@ -108,6 +108,7 @@ Subcutaneous formulation
 In the ARGX-113-2001 study, decreases in AChR-Ab levels followed a comparable time course as total IgG levels and were similar between the efgartigimod alfa subcutaneous and intravenous groups.
 Maximum mean percentage decreases in AChR-Ab levels of 62.2% and 59.6% were observed one week after the last administration in the efgartigimod alfa subcutaneous and intravenous groups, respectively.
 For both the efgartigimod alfa subcutaneous and intravenous groups, decrease in total IgG and AChR-Ab levels were associated with a clinical response, as measured by the change from baseline in MG-ADL total score (see figure 1).
+
 Figure 1.
 Relationship between total IgG and AChR-Ab and MG-ADL total score in AChR-Ab seropositive population treated with efgartigimod alfa subcutaneous (1A) and efgartigimod alfa intravenous (1B) (study ARGX-113-2001)
 
@@ -151,7 +152,8 @@ Efficacy secondary endpoints were comparisons of the percentage of MG-ADL and QM
 The results in AChR-Ab seropositive population are presented in Table 5.
 
 Table 5.
-MG-ADL and QMG responders at day 29 in AChR-Ab seropositive population (mITT analysis set)
+MG-ADL and QMG responders at day 29 in AChR-Ab seropositive population
+(mITT analysis set)
 
 Efgartigimod alfa SC Efgartigimod alfa IV Difference
 n/N (%) n/N (%) Efgartigimod alfa SC-
@@ -171,7 +173,6 @@ The efficacy of efgartigimod alfa subcutaneous for the treatment of adults with 
 Patients had been either on or off CIDP treatment during the 6 months prior to study entry.
 Those on prior CIDP treatment as well as those off CIDP treatment with no documented evidence of recent CIDP deterioration, entered a treatment-free run-in period, and patients who demonstrated evidence of clinically meaningful deterioration then entered Stage A of the study.
 Those off CIDP treatment who had recent documented evidence of CIDP deterioration, skipped the run-in period and entered straight into Stage A.
-
 A total of 322 patients were enrolled in Stage A. Patients received up to 12 once weekly injections of efgartigimod alfa subcutaneous 1 000 mg until evidence of clinical improvement (ECI) occurred at 2 consecutive study visits.
 Subsequently, the patients with confirmed ECI entered Stage B of the study and were randomised to receive weekly administrations of either efgartigimod alfa subcutaneous
 (111 patients) or placebo (110 patients).
@@ -228,9 +229,3 @@ The European Medicines Agency has deferred the obligation to submit the results 
 (see section 4.2 for information on paediatric use).
 
 The European Medicines Agency has waived the obligation to submit the results of studies with Vyvgart in all subsets of the paediatric population in CIDP (see section 4.2 for information on paediatric use).
-
-[Vyvgart 1 000 mg solution for injection in pre-filled syringe]
-
-In MG these impair neuromuscular transmission by binding to acetylcholine receptors (AChR), muscle-specific tyrosine kinase (MuSK) or low-density lipoprotein receptor-related protein 4 (LRP4).
-
-In the ARGX-113-1704 double-blind placebo-controlled study in gMG patients, efgartigimod alfa 10 mg/kg administered once weekly for 4 weeks decreased serum IgG levels and AChR autoantibody (AChR-Ab) levels.

@@ -26,7 +26,3 @@ Animal studies showed no impact of efgartigimod alfa on male and female fertilit
 [Vyvgart 1 000 mg solution for injection]
 
 Antibodies including therapeutic monoclonal antibodies are known to be actively transported across the placenta (after 30 weeks of gestation) by binding to FcRn.
-
-[Vyvgart 1 000 mg solution for injection in pre-filled syringe]
-
-(all sentences already above)

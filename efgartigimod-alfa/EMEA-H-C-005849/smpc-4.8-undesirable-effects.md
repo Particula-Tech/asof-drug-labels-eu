@@ -32,8 +32,7 @@ Description of selected adverse reactions
 
 Infections
 
-The most frequently reported adverse reactions were infections, and the most reported infections were upper respiratory tract infections (10.7% [n = 9] of patients treated with efgartigimod alfa and 4.8%
-[n = 4] of patients treated with placebo) and urinary tract infections (9.5% [n = 8] of patients treated with efgartigimod alfa and 4.8% [n = 4] of patients treated with placebo).
+The most frequently reported adverse reactions were infections, and the most reported infections were upper respiratory tract infections (10.7% [n = 9] of patients treated with efgartigimod alfa and 4.8% [n = 4] of patients treated with placebo) and urinary tract infections (9.5% [n = 8] of patients treated with efgartigimod alfa and 4.8% [n = 4] of patients treated with placebo).
 These infections were mild to moderate in severity in patients who received efgartigimod alfa (≤ Grade 2 according to the Common Terminology Criteria for Adverse Events).
 Overall, treatment emergent infections were reported in 46.4% (n = 39) of patients treated with efgartigimod alfa and 37.3% (n = 31) of patients treated with placebo.
 The median time from treatment initiation to emergence of infections was 6 weeks.
@@ -95,7 +94,3 @@ Overall, treatment emergent infections were reported in 46.4% (n = 39) of patien
 In the placebo-controlled part of the ARGX-113-1802 study in patients with CIDP, continuous administration of efgartigimod alfa subcutaneous was not associated with any increase in the incidence of infections (31.5% [35/111] in the efgartigimod alfa subcutaneous group and 33.6% [37/110] in the placebo group) (see section 5.1).
 
 Procedural headache was reported in 4.8% of the patients treated with efgartigimod alfa intravenous and 1.2% of patients treated with placebo.
-
-[Vyvgart 1 000 mg solution for injection in pre-filled syringe]
-
-In the gMG ARGX-113-1704 placebo-controlled study with efgartigimod alfa intravenous, the most frequently reported adverse reactions were infections, and the most reported infections were upper respiratory tract infections (10.7% [n = 9] of patients treated with efgartigimod alfa intravenous and 4.8% [n = 4] of patients treated with placebo) and urinary tract infections (9.5% [n = 8] of patients treated with efgartigimod alfa intravenous and 4.8% [n = 4] of patients treated with placebo).

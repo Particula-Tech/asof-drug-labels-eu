@@ -19,7 +19,3 @@ If vaccination with live or live-attenuated vaccines is required, these vaccines
 If possible, it is recommended to postpone the initiation of treatment with these products to 2 weeks after the last dose of Vyvgart.
 
 If vaccination with live or live-attenuated vaccines is required, these vaccines should be administered at least 4 weeks before treatment and at least 2 weeks after the last dose of efgartigimod alfa (see section 4.4).
-
-[Vyvgart 1 000 mg solution for injection in pre-filled syringe]
-
-(all sentences already above)

@@ -54,11 +54,11 @@ When non-steroidal immunosuppressants, corticosteroids and anticholinesterase th
 Excipients with known effect
 
 Sodium
-This medicinal product contains 67.2 mg sodium per vial, equivalent to 3.4% of the WHO recommended maximum daily intake of 2 g sodium for an adult.
+This medicinal product contains 33.2 mg sodium per vial, equivalent to 1.7% of the WHO recommended maximum daily intake of 2 g sodium for an adult.
 This medicinal product will be further prepared for administration with sodium-containing solution (see section 6.6) and this should be considered in relation to the total sodium intake to the patient from all sources per day.
 
 Polysorbates
-This medicinal product contains 4.1 mg of polysorbate 80 in each vial which is equivalent to 0.2 mg/mL.
+This medicinal product contains 8.2 mg of polysorbate 80 in each vial which is equivalent to 0.4 mg/mL.
 Polysorbates may cause allergic reactions.
 
 [Vyvgart 1 000 mg solution for injection]
@@ -80,14 +80,12 @@ Neutralising antibodies were detected in 2 (4%) patients treated with efgartigim
 
 In study ARGX-113-1802, pre-existing antibodies that bind to efgartigimod alfa were detected in 13/317 (4.1%) patients with CIDP.
 Anti-efgartigimod alfa antibodies were detected in 20/317 (6.3%) of patients treated in the open-label part of the study (Stage A), and in 2/111 (1.8%) of patients treated in the placebo-controlled part (Stage B). Neutralising antibodies were detected in 1 (0.3%) patient in the open-label part of the study only (see section 5.1).
-
 The impact of antibodies to efgartigimod alfa on clinical efficacy or safety, pharmacokinetics and pharmacodynamic cannot be assessed given the low incidence of neutralizing antibodies.
 
-This medicinal product contains less than 1 mmol sodium (23 mg) per vial, that is to say essentially ‘sodium-free’.
-This medicinal product contains 2.7 mg of polysorbate 20 in each vial which is equivalent to 0.4 mg/mL.
+This medicinal product contains less than 1 mmol sodium (23 mg) per vial/pre-filled syringe, that is to say essentially ‘sodium-free’.
 
-[Vyvgart 1 000 mg solution for injection in pre-filled syringe]
+Vyvgart 1 000 mg solution for injection
+This medicinal product contains 2.7 mg of polysorbate 80 in each vial which is equivalent to 0.4 mg/mL.
 
-This medicinal product contains less than 1 mmol sodium (23 mg) per pre-filled syringe, that is to say essentially ‘sodium-free’.
-
+Vyvgart 1 000 mg solution for injection in pre-filled syringe
 This medicinal product contains 2.1 mg of polysorbate 80 in each syringe which is equivalent to 0.4 mg/mL.

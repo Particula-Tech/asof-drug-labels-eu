@@ -57,7 +57,3 @@ The pharmacokinetics profile of efgartigimod alfa is linear, independent of dose
 The pharmacokinetics of efgartigimod alfa were not affected by age (19-84 years), gender, race and bodyweight.
 
 The effect of renal function marker estimated glomerular filtration rate [eGFR] as a covariate in a population pharmacokinetic analysis showed an increase in exposure (11% to 21%) in patients with mild renal impairment (eGFR 60-89 mL/min/1.73 m2).
-
-[Vyvgart 1 000 mg solution for injection in pre-filled syringe]
-
-(all sentences already above)
