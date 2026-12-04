@@ -7,7 +7,6 @@ Overexpression of HER2 is observed in 20 %-30 % of primary breast cancers.
 Studies of HER2-positivity rates in gastric cancer (GC) using immunohistochemistry (IHC) and fluorescence in situ hybridization (FISH) or chromogenic in situ hybridization (CISH) have shown that there is a broad variation of HER2-positivity ranging from 6.8 % to 34.0 % for IHC and 7.1 % to 42.6 % for FISH.
 Studies indicate that breast cancer patients whose tumours overexpress HER2 have a shortened disease-free survival compared to patients whose tumours do not overexpress HER2.
 The extracellular domain of the receptor (ECD, p105) can be shed into the blood stream and measured in serum samples.
-
 Mechanism of action
 
 Trastuzumab binds with high affinity and specificity to sub-domain IV, a juxta-membrane region of HER2’s extracellular domain.
@@ -46,7 +45,6 @@ Official recommendations on HER2 testing may also apply.
 
 For any other method that may be used for the assessment of HER2 protein or gene expression, the analyses should only be performed by laboratories that provide adequate state-of-the-art performance of validated methods.
 Such methods must clearly be precise and accurate enough to demonstrate overexpression of HER2 and must be able to distinguish between moderate (congruent with 2+) and strong (congruent with 3+) overexpression of HER2.
-
 Detection of HER2 over expression or HER2 gene amplification in gastric cancer
 
 Only an accurate and validated assay should be used to detect HER2 over expression or HER2 gene amplification.
@@ -74,7 +72,6 @@ Table 3 Recommended Scoring System to Evaluate the IHC Staining Patterns in Gast
 | 3+ | Strong complete, basolateral or lateral membranous reactivity in ≥ 10 % of tumour cells | Tumour cell cluster with a strong complete, basolateral or lateral membranous reactivity irrespective of percentage of tumour cells stained | Positive |
 
 In general, SISH or FISH is considered positive if the ratio of the HER2 gene copy number per tumour cell to the chromosome 17 copy number is greater than or equal to 2.
-
 Clinical efficacy and safety
 
 Metastatic breast cancer
@@ -104,12 +101,11 @@ Weekly dosing in metastatic breast cancer
 
 The efficacy results from the monotherapy and combination therapy studies are summarised in
 Table 4:
-
 Table 4 Efficacy Results from the Monotherapy and Combination Therapy Studies
 
 | Parameter | Monotherapy | Combination Therapy |  |  |  |
 | --- | --- | --- | --- | --- | --- |
-|  | Herceptin1 N=172 | Hercepti n plus paclitaxe l2 N=68 | Paclitaxe l2 N=77 | Hercepti n plus doce3t axel N=92 | Docetaxe l3 N=94 |
+|  | Herceptin1 N=172 | Hercepti n plus paclitaxe l2 N=68 | Paclitaxe l2 N=77 | Hercepti n plus docetaxel 3 N=92 | Docetaxe l3 N=94 |
 | Response rate (95 %CI) | 18 % (13 - 25) | 49 % (36 - 61) | 17 % (9 - 27) | 61 % (50-71) | 34 % (25-45) |
 | Median duration of response (months) (95 %CI) | 9.1 (5.6-10.3) | 8.3 (7.3-8.8) | 4.6 (3.7-7.4) | 11.7 (9.3 – 15.0) | 5.7 (4.6-7.6) |
 | Median TTP (months) (95 %CI) | 3.2 (2.6-3.5) | 7.1 (6.2-12.0) | 3.0 (2.0-4.4) | 11.7 (9.2-13.5) | 6.1 (5.4-7.2) |
@@ -122,6 +118,7 @@ Study H0649g: IHC3+ patient subset
 Study H0648g: IHC3+ patient subset
 3.
 Study M77001: Full analysis set (intent-to-treat), 24 months results
+
 Combination treatment with Herceptin and anastrozole
 Herceptin has been studied in combination with anastrozole for first line treatment of MBC in HER2 overexpressing, hormone-receptor (i.e. estrogen-receptor (ER) and/or progesterone-receptor (PR)) positive postmenopausal patients.
 Progression free survival was doubled in the Herceptin plus anastrozole arm compared to anastrozole (4.8 months versus 2.4 months).
@@ -129,7 +126,6 @@ For the other parameters the improvements seen for the combination were for over
 For time to response and duration of response no difference could be recorded between the arms.
 The median overall survival was extended by 4.6 months for patients in the combination arm.
 The difference was not statistically significant, however more than half of the patients in the anastrozole alone arm crossed over to a Herceptin containing regimen after progression of disease.
-
 Three -weekly dosing in metastatic breast cancer
 
 The efficacy results from the non-comparative monotherapy and combination therapy studies are summarised in Table 5:
@@ -169,12 +165,12 @@ In the adjuvant treatment setting, Herceptin was investigated in 4 large multice
 - The BCIRG 006 study was designed to investigate combining Herceptin treatment with docetaxel either following AC chemotherapy or in combination with docetaxel and carboplatin in patients with HER2 positive EBC following surgery.
 
 Early breast cancer in the HERA trial was limited to operable, primary, invasive adenocarcinoma of the breast, with axillary nodes positive or axillary nodes negative if tumors at least 1 cm in diameter.
-
 In the joint analysis of the NSABP B-31 and NCCTG N9831 studies, EBC was limited to women with operable breast cancer at high risk, defined as HER2-positive and axillary lymph node positive or HER2 positive and lymph node negative with high risk features (tumor size > 1 cm and ER negative or tumor size > 2 cm, regardless of hormonal status).
 
 In the BCIRG 006 study HER2 positive, EBC was defined as either lymph node positive or high risk node negative patients with no (pN0) lymph node involvement, and at least 1 of the following factors: tumour size greater than 2 cm, estrogen receptor and progesterone receptor negative, histological and/or nuclear grade 2-3, or age < 35 years).
 
 The efficacy results from the BO16348 trial following 12 months* and 8 years** median follow-up are summarized in Table 6:
+
 Table 6 Efficacy Results from Study BO16348
 
 |  | Median follow-up 12 months* |  | Median follow-up 8 years** |  |
@@ -198,6 +194,7 @@ This translates into an absolute benefit in terms of an 8 year disease free surv
 In this final analysis, extending Herceptin treatment for a duration of two years did not show additional benefit over treatment for 1 year [DFS HR in the intent to treat (ITT) population of 2 years versus 1 year=0.99 (95 % CI: 0.87, 1.13), p-value=0.90 and OS HR=0.98 (0.83, 1.15); p-value= 0.78].
 The rate of asymptomatic cardiac dysfunction was increased in the 2-year treatment arm (8.1 % versus 4.6 % in the 1-year treatment arm).
 More patients experienced at least one grade 3 or 4 adverse event in the 2-year treatment arm (20.4 %) compared with the 1-year treatment arm (16.3 %).
+
 In the NSABP B-31 and NCCTG N9831 studies Herceptin was administered in combination with paclitaxel, following AC chemotherapy.
 
 Doxorubicin and cyclophosphamide were administered concurrently as follows:
@@ -220,7 +217,9 @@ Table 7 Summary of Efficacy results from the joint analysis of the NSABP B-31 an
 
 | Parameter | AC→P (n=1679) | AC→PH (n=1672) | Hazard Ratio vs AC→P (95% CI) p-value |
 | --- | --- | --- | --- |
-| Disease-free survival No. patients with event (%) Distant Recurrence No. patients with event Death (OS event): No. patients with event | 261 (15.5) 193 (11.5) 92 (5.5) | 133 (8.0) 96 (5.7) 62 (3.7) | 0.48 (0.39, 0.59) p<0.0001 0.47 (0.37, 0.60) p<0.0001 0.67 (0.48, 0.92) p=0.014** |
+| Disease-free survival No. patients with event (%) | 261 (15.5) | 133 (8.0) | 0.48 (0.39, 0.59) p<0.0001 |
+| Distant Recurrence No. patients with event | 193 (11.5) | 96 (5.7) | 0.47 (0.37, 0.60) p<0.0001 |
+| Death (OS event): No. patients with event | 92 (5.5) | 62 (3.7) | 0.67 (0.48, 0.92) p=0.014** |
 
 A: doxorubicin; C: cyclophosphamide; P: paclitaxel; H: trastuzumab
 * At median duration of follow up of 1.8 years for the patients in the AC→P arm and 2.0 years for patients in the AC→PH arm
@@ -320,19 +319,16 @@ In study MO16432, Herceptin (8 mg/kg loading dose, followed by 6 mg/kg maintenan
 
 as follows:
 
-- Doxorubicin 60mg/m2 and paclitaxel 150 mg/m2, administered 3-weekly for 3 cycles,
+•Doxorubicin 60mg/m2 and paclitaxel 150 mg/m2, administered 3-weekly for 3 cycles,
 
 which was followed by
-
-- Paclitaxel 175 mg/m2 administered 3-weekly for 4 cycles,
+•Paclitaxel 175 mg/m2 administered 3-weekly for 4 cycles,
 
 which was followed by
-
-- CMF on day 1 and 8 every 4 weeks for 3 cycles
+•CMF on day 1 and 8 every 4 weeks for 3 cycles
 
 which was followed after surgery by
-
-- additional cycles of adjuvant Herceptin (to complete 1 year of treatment)
+•additional cycles of adjuvant Herceptin (to complete 1 year of treatment)
 
 The efficacy results from Study MO16432 are summarized in Table 12.
 The median duration of follow-up in the Herceptin arm was 3.8 years.
@@ -432,13 +428,16 @@ Table 6: Summary of Efficacy results from the joint analysis studies NSABP B-31 
 
 | Parameter | AC→P (n=1679) | AC→PH (n=1672) | Hazard Ratio vs AC→P (95 % CI) p-value |
 | --- | --- | --- | --- |
-| Disease-free survival No. patients with event (%) Distant Recurrence No. patients with event Death (OS event): No. patients with event | 261 (15.5) 193 (11.5) 92 (5.5) | 133 (8.0) 96 (5.7) 62 (3.7) | 0.48 (0.39, 0.59) p<0.0001 0.47 (0.37, 0.60) p<0.0001 0.67 (0.48, 0.92) p=0.014** |
+| Disease-free survival No. patients with event (%) | 261 (15.5) | 133 (8.0) | 0.48 (0.39, 0.59) p<0.0001 |
+| Distant Recurrence No. patients with event | 193 (11.5) | 96 (5.7) | 0.47 (0.37, 0.60) p<0.0001 |
+| Death (OS event): No. patients with event | 92 (5.5) | 62 (3.7) | 0.67 (0.48, 0.92) p=0.014** |
 
 The pre-planned final analysis of OS from the joint analysis of studies NSABP B-31 and NCCTG N9831 was performed when 707 deaths had occurred (median follow-up 8.3 years in the AC→PH group).
 
 The final OS results from the joint analysis of studies NSABP B-31 and NCCTG N9831 are summarized in Table 7:
 
-Table 7: Final Overall Survival Analysis from the joint analysis of trials NSABP B-31 and NCCTG N9831
+Table 7: Final Overall Survival Analysis from the joint analysis of trials NSABP
+B-31 and NCCTG N9831
 
 The efficacy results from the BCIRG 006 are summarized in Tables 8 and 9.
 Table 8: Overview of efficacy analyses BCIRG 006 AC→D versus AC→DH
@@ -452,6 +451,14 @@ Table 10: Post-hoc exploratory analysis results from the joint analysis NSABP B-
 ** Median duration of long term follow-up for the Joint Analysis clinical studies was 8.3 years (range: 0.1 to 12.1) for the AC→PH arm and 7.9 years (range: 0.0 to 12.2) for the AC→P arm; Median duration of long term follow-up for the BCIRG 006 study was 10.3 years in both the AC→D arm (range: 0.0 to 12.6) and the DCarbH arm (range: 0.0 to 13.1), and was 10.4 years (range: 0.0 to 12.7) in the AC→DH arm
 
 Early breast cancer – (neoadjuvant-adjuvant setting)
+
+- Doxorubicin 60mg/m2 and paclitaxel 150 mg/m2, administered 3-weekly for 3 cycles,
+
+- Paclitaxel 175 mg/m2 administered 3-weekly for 4 cycles,
+
+- CMF on day 1 and 8 every 4 weeks for 3 cycles
+
+- additional cycles of adjuvant Herceptin (to complete 1 year of treatment)
 
 The efficacy results from Study MO16432 are summarized in Table 11.
 

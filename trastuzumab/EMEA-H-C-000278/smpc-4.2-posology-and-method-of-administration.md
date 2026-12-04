@@ -9,7 +9,6 @@ Herceptin intravenous formulation is not intended for subcutaneous administratio
 Switching treatment between Herceptin intravenous and Herceptin subcutaneous formulations and vice versa, using the three-weekly (q3w) dosing regimen, was investigated in study MO22982 (see section 4.8).
 
 In order to prevent medication errors it is important to check the vial labels to ensure that the drug being prepared and administered is Herceptin (trastuzumab) and not another trastuzumab-containing product (e.g. trastuzumab emtansine or trastuzumab deruxtecan).
-
 Posology
 
 Metastatic breast cancer
@@ -23,6 +22,7 @@ Weekly schedule
 
 The recommended initial loading dose of Herceptin is 4 mg/kg body weight.
 The recommended weekly maintenance dose of Herceptin is 2 mg/kg body weight, beginning one week after the loading dose.
+
 Administration in combination with paclitaxel or docetaxel
 
 In the pivotal trials (H0648g, M77001), paclitaxel or docetaxel was administered the day following the first dose of Herceptin (for dose, see the Summary of Product Characteristics (SmPC) for paclitaxel or docetaxel) and immediately after the subsequent doses of Herceptin if the preceding dose of Herceptin was well tolerated.
@@ -55,7 +55,6 @@ Duration of treatment
 
 Patients with MBC or MGC should be treated with Herceptin until progression of disease.
 Patients with EBC should be treated with Herceptin for 1 year or until disease recurrence, whichever occurs first; extending treatment in EBC beyond one year is not recommended (see section 5.1).
-
 Dose reduction
 
 No reductions in the dose of Herceptin were made during clinical trials.
@@ -65,6 +64,7 @@ Refer to the SmPC for paclitaxel, docetaxel or aromatase inhibitor for informati
 If left ventricular ejection fraction (LVEF) percentage drops ≥ 10 points from baseline AND to below 50 %, treatment should be suspended and a repeat LVEF assessment performed within approximately 3 weeks.
 If LVEF has not improved, or has declined further, or if symptomatic congestive heart failure (CHF) has developed, discontinuation of Herceptin should be strongly considered, unless the benefits for the individual patient are deemed to outweigh the risks.
 All such patients should be referred for assessment by a cardiologist and followed up.
+
 Missed doses
 
 If the patient has missed a dose of Herceptin by one week or less, then the usual maintenance dose (weekly regimen: 2 mg/kg; three-weekly regimen: 6 mg/kg) should be administered as soon as possible.

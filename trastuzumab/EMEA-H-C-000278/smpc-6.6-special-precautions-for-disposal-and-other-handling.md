@@ -39,13 +39,12 @@ The reconstituted Herceptin results in a colourless to pale yellow transparent s
 Instructions for aseptic dilution of the reconstituted solution
 
 Determine the volume of the solution required:
-
-- based on a loading dose of 4 mg trastuzumab/kg body weight, or a subsequent weekly dose of 2 mg trastuzumab/kg body weight:
+•based on a loading dose of 4 mg trastuzumab/kg body weight, or a subsequent weekly dose of 2 mg trastuzumab/kg body weight:
 
 Volume (mL) = Body weight (kg) x dose (4 mg/kg for loading or 2 mg/kg for maintenance)
 21 (mg/mL, concentration of reconstituted solution)
 
-- based on a loading dose of 8 mg trastuzumab/kg body weight, or a subsequent 3-weekly dose of 6 mg trastuzumab/kg body weight:
+•based on a loading dose of 8 mg trastuzumab/kg body weight, or a subsequent 3-weekly dose of 6 mg trastuzumab/kg body weight:
 
 Volume (mL) = Body weight (kg) x dose (8 mg/kg for loading or 6 mg/kg for maintenance)
 21 (mg/mL, concentration of reconstituted solution)

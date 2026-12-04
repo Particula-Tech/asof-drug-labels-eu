@@ -1,13 +1,11 @@
 # 6.1 List of excipients
 
-L-histidine hydrochloride monohydrate
-L-histidine α,α-trehalose dihydrate polysorbate 20
+Histidine hydrochloride monohydrate
+Histidine α,α-trehalose dihydrate
+Polysorbate 20 (E432)
 
 [Herceptin 600 mg solution for injection in vial]
 
 Recombinant human hyaluronidase (rHuPH20)
-L-histidine
-L-histidine hydrochloride monohydrate α,α-trehalose dihydrate
-L-methionine
-Polysorbate 20
+Methionine
 Water for injections

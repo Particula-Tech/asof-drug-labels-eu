@@ -3,6 +3,7 @@
 Summary of the safety profile
 
 Amongst the most serious and/or common adverse reactions reported in Herceptin usage (intravenous and subcutaneous formulations) to date are cardiac dysfunction, infusion-related reactions, haematotoxicity (in particular neutropenia), infections and pulmonary adverse reactions.
+
 Tabulated list of adverse reactions
 
 In this section, the following categories of frequency have been used: very common (≥1/10), common (≥1/100 to <1/10), uncommon (≥1/1,000 to <1/100), rare (≥1/10,000 to <1/1,000), very rare (<1/10,000), not known (cannot be estimated from the available data).
@@ -178,7 +179,6 @@ In the neoadjuvant setting, the experience of concurrent administration of Herce
 
 When Herceptin was administered after completion of adjuvant chemotherapy NYHA Class III-IV heart failure was observed in 0.6 % of patients in the one-year arm after a median follow-up of 12 months.
 In study BO16348, after a median follow-up of 8 years the incidence of severe CHF (NYHA Class III & IV) in the Herceptin 1 year treatment arm was 0.8 %, and the rate of mild symptomatic and asymptomatic left ventricular dysfunction was 4.6 %.
-
 Reversibility of severe CHF (defined as a sequence of at least two consecutive LVEF values ≥50 % after the event) was evident for 71.4 % of Herceptin-treated patients.
 Reversibility of mild symptomatic and asymptomatic left ventricular dysfunction was demonstrated for 79.5 % of patients.
 Approximately 17 % of cardiac dysfunction related events occurred after completion of Herceptin.
@@ -218,11 +218,11 @@ Immunogenicity
 In the neoadjuvant-adjuvant EBC study (BO22227), at a median follow-up exceeding 70 months,
 10.1 % (30/296) of patients treated with Herceptin intravenous developed antibodies against trastuzumab.
 Neutralizing anti-trastuzumab antibodies were detected in post-baseline samples in 2 of 30 patients in the Herceptin intravenous arm.
-
 The clinical relevance of these antibodies is not known.
 The presence of anti-trastuzumab antibodies had no impact on pharmacokinetics, efficacy (determined by pathological Complete Response [pCR] and event free survival [EFS]) and safety determined by occurrence of administration related reactions (ARRs) of Herceptin intravenous.
 
 There are no immunogenicity data available for Herceptin in gastric cancer.
+
 Switching treatment between Herceptin intravenous and Herceptin subcutaneous formulation and vice versa
 
 Study MO22982 investigated switching between the Herceptin intravenous and Herceptin subcutaneous formulation with a primary objective to evaluate patient preference for either intravenous or the subcutaneous route of trastuzumab administration.
@@ -241,8 +241,8 @@ Healthcare professionals are asked to report any suspected adverse reactions via
 [Herceptin 600 mg solution for injection in vial]
 
 Amongst the most serious and/or common adverse reactions reported in Herceptin usage (intravenous and subcutaneous formulations) to date are cardiac dysfunction, administration-related reactions, haematotoxicity (in particular neutropenia), infections and pulmonary adverse reactions.
-
 The safety profile of Herceptin subcutaneous formulation (evaluated in 298 and 297 patients treated with the intravenous and subcutaneous formulations respectively) from the pivotal trial in EBC was overall similar to the known safety profile of the intravenous formulation.
+
 Severe adverse events (defined according to National Cancer Institute Common Terminology Criteria for Adverse Events (NCI CTCAE grade ≥3) version 3.0) were equally distributed between both Herceptin formulations (52.3 % versus 53.5 % in the intravenous formulation versus subcutaneous formulation respectively).
 
 Some adverse events / reactions were reported with a higher frequency for the subcutaneous formulation:
@@ -256,6 +256,151 @@ Some adverse events / reactions were reported with a higher frequency for the su
 Tabulated list of adverse reactions with the intravenous formulation
 
 Table 1: Undesirable effects reported with intravenous Herceptin monotherapy or in combination with chemotherapy in pivotal clinical trials (N = 8386) and in post-marketing
+
+| System organ class | Adverse reaction | Frequency |
+| --- | --- | --- |
+| Infections and infestations | Infection | Very common |
+|  | Nasopharyngitis | Very common |
+|  | Neutropenic sepsis | Common |
+|  | Cystitis | Common |
+|  | Influenza | Common |
+|  | Sinusitis | Common |
+|  | Skin infection | Common |
+|  | Rhinitis | Common |
+|  | Upper respiratory tract infection | Common |
+|  | Urinary tract infection | Common |
+|  | Pharyngitis | Common |
+| Neoplasms benign, malignant and unspecified (incl. Cysts and polyps) | Malignant neoplasm progression | Not known |
+|  | Neoplasm progression | Not known |
+|  | Febrile neutropenia | Very common |
+| Blood and lymphatic system disorders | Anaemia | Very common |
+|  | Neutropenia | Very common |
+|  | White blood cell count decreased/leukopenia | Very common |
+|  | Thrombocytopenia | Very common |
+|  | Hypoprothrombinaemia | Not known |
+|  | Immune thrombocytopenia | Not known |
+| Immune system disorders | Hypersensitivity | Common |
+|  | +Anaphylactic reaction | Rare |
+|  | +Anaphylactic shock | Rare |
+| Metabolism and nutrition disorders | Weight decreased/Weight loss | Very common |
+|  | Anorexia | Very common |
+|  | Tumour lysis syndrome | Not known |
+|  | Hyperkalaemia | Not known |
+| Psychiatric disorders | Insomnia | Very common |
+|  | Anxiety | Common |
+|  | Depression | Common |
+| Nervous system disorders | 1Tremor | Very common |
+|  | Dizziness | Very common |
+|  | Headache | Very common |
+|  | Paraesthesia | Very common |
+|  | Dysgeusia | Very common |
+|  | Peripheral neuropathy | Common |
+|  | Hypertonia | Common |
+|  | Somnolence | Common |
+| Eye disorders | Conjunctivitis | Very common |
+|  | Lacrimation increased | Very common |
+|  | Dry eye | Common |
+|  | Papilloedema | Not known |
+|  | Retinal haemorrhage | Not known |
+| Ear and labyrinth disorders | Deafness | Uncommon |
+| Cardiac disorders | 1 Blood pressure decreased | Very common |
+|  | 1 Blood pressure increased | Very common |
+|  | 1 Heart beat irregular | Very common |
+|  | 1Cardiac flutter | Very common |
+|  | Ejection fraction decreased* | Very common |
+|  | +Cardiac failure (congestive) | Common |
+|  | +1Supraventricular tachyarrhythmia | Common |
+|  | Cardiomyopathy | Common |
+|  | 1Palpitation | Common |
+|  | Pericardial effusion | Uncommon |
+|  | Cardiogenic shock | Not known |
+|  | Gallop rhythm present | Not known |
+| Vascular disorders | Hot flush | Very common |
+|  | +1 Hypotension | Common |
+|  | Vasodilatation | Common |
+| Respiratory, thoracic and mediastinal disorders | +Dyspnoea | Very common |
+|  | Cough | Very common |
+|  | Epistaxis | Very common |
+|  | Rhinorrhoea | Very common |
+|  | +Pneumonia | Common |
+|  | Asthma | Common |
+|  | Lung disorder | Common |
+|  | +Pleural effusion | Common |
+|  | +1Wheezing | Uncommon |
+|  | Pneumonitis | Uncommon |
+|  | +Pulmonary fibrosis | Not known |
+|  | +Respiratory distress | Not known |
+|  | +Respiratory failure | Not known |
+|  | +Lung infiltration | Not known |
+|  | +Acute pulmonary oedema | Not known |
+|  | +Acute respiratory distress syndrome | Not known |
+|  | +Bronchospasm | Not known |
+|  | +Hypoxia | Not known |
+|  | +Oxygen saturation decreased | Not known |
+|  | Laryngeal oedema | Not known |
+|  | Orthopnoea | Not known |
+|  | Pulmonary oedema | Not known |
+|  | Interstitial lung disease | Not known |
+| Gastrointestinal disorders | Diarrhoea | Very common |
+|  | Vomiting | Very common |
+|  | Nausea | Very common |
+|  | 1 Lip swelling | Very common |
+|  | Abdominal pain | Very common |
+|  | Dyspepsia | Very common |
+|  | Constipation | Very common |
+|  | Stomatitis | Very common |
+|  | Haemorrhoids | Common |
+|  | Dry mouth | Common |
+| Hepatobiliary disorders | Hepatocellular Injury | Common |
+|  | Hepatitis | Common |
+|  | Liver Tenderness | Common |
+|  | Jaundice | Rare |
+| Skin and subcutaneous tissue disorders | Erythema | Very common |
+|  | Rash | Very common |
+|  | 1 Swelling face | Very common |
+|  | Alopecia | Very common |
+|  | Nail disorder | Very common |
+|  | Palmar-plantar erythrodysaesthesia syndrome | Very common |
+|  | Acne | Common |
+|  | Dry skin | Common |
+|  | Ecchymosis | Common |
+|  | Hyperhydrosis | Common |
+|  | Maculopapular rash | Common |
+|  | Pruritus | Common |
+|  | Onychoclasis | Common |
+|  | Dermatitis | Common |
+|  | Urticaria | Uncommon |
+|  | Angioedema | Not known |
+| Musculoskeletal and connective tissue disorders | Arthralgia | Very common |
+|  | 1Muscle tightness | Very common |
+|  | Myalgia | Very common |
+|  | Arthritis | Common |
+|  | Back pain | Common |
+|  | Bone pain | Common |
+|  | Muscle spasms | Common |
+|  | Neck pain | Common |
+|  | Pain in extremity | Common |
+| Renal and urinary disorders | Renal disorder | Common |
+|  | Glomerulonephritis membranous | Not known |
+|  | Glomerulonephropathy | Not known |
+|  | Renal failure | Not known |
+| Pregnancy, puerperium and perinatal conditions | Oligohydramnios | Not known |
+|  | Renal hypoplasia | Not known |
+|  | Pulmonary hypoplasia | Not known |
+| Reproductive system and breast disorders | Breast inflammation/mastitis | Common |
+| General disorders and administration site conditions | Asthenia | Very common |
+|  | Chest pain | Very common |
+|  | Chills | Very common |
+|  | Fatigue | Very common |
+|  | Influenza-like symptoms | Very common |
+|  | Infusion related reaction | Very common |
+|  | Pain | Very common |
+|  | Pyrexia | Very common |
+|  | Mucosal inflammation | Very common |
+|  | Peripheral oedema | Very common |
+|  | Malaise | Common |
+|  | Oedema | Common |
+| Injury, poisoning and procedural complications | Contusion | Common |
 
 1 Denotes adverse reactions that are reported largely in association with administration-related reactions.
 
@@ -279,10 +424,10 @@ The most frequent severe reaction was drug hypersensitivity.
 
 The systemic reactions included hypersensitivity, hypotension, tachycardia, cough, and dyspnoea.
 The local reactions included erythema, pruritus, oedema, rash and pain at the site of the injection.
-
 Infections
 
 The rate of severe infections (NCI CTCAE grade ≥3) was 5.0 % versus 7.1 %, in the Herceptin intravenous formulation arm and the Herceptin subcutaneous formulation arm respectively.
+
 The rate of serious infections (most of which were identified because of in-patient hospitalisation or prolongation of existing hospitalisation) was 4.4 % in the Herceptin intravenous formulation arm and 8.1 % in the Herceptin subcutaneous formulation arm.
 The difference between formulations was mainly observed during the adjuvant treatment phase (monotherapy) and was mainly due to postoperative wound infections, but also to various other infections such as respiratory tract infections, acute pyelonephritis and sepsis.
 They resolved within a mean of 13 days in the Herceptin intravenous treatment arm and a mean of 17 days in the Herceptin subcutaneous treatment arm.

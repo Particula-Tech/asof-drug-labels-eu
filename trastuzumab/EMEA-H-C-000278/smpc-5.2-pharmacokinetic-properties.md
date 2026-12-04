@@ -26,7 +26,7 @@ Table 14 Population Predicted Cycle 1 PK Exposure Values (median with 5th - 95th
 
 Table 15 Population Predicted Steady State PK Exposure Values (median with 5th - 95th Percentiles) for Herceptin IV Dosing Regimens in MBC, EBC and AGC Patients
 
-| Regimen | Primary tumor type | N | Cmin,ss* (µg/mL) | Cmax,ss** (µg/mL) | AUCss, 0- (µg.2d1adayy/smL) | Time to steady-state*** (week) |
+| Regimen | Primary tumor type | N | Cmin,ss* (µg/mL) | Cmax,ss** (µg/mL) | AUCss, 0-21days (µg.day/mL) | Time to steady-state*** (week) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 8mg/kg + 6mg/kg q3w | MBC | 805 | 44.2 (1.8 - 85.4) | 179 (123 - 266) | 1736 (618 - 2756) | 12 |
 |  | EBC | 390 | 53.8 (28.7 - 85.8) | 184 (134 - 247) | 1927 (1332 - 2771) | 15 |
@@ -54,7 +54,7 @@ The results of these simulations indicate that at least 95% of patients will rea
 
 Circulating shed HER2 ECD
 
-The exploratory analyses of covariates with information in only a subset of patients suggested that patients with greater shed HER2-ECD level had faster nonlinear clearance (lower Km) (P < 0.001).
+The exploratory analyses of covariates with information in only a subset of patients suggested that patients with greater shed HER2-ECD level had faster nonlinear clearance (lower Km) (P<0.001).
 There was a correlation between shed antigen and SGOT/AST levels; part of the impact of shed antigen on clearance may have been explained by SGOT/AST levels.
 
 Baseline levels of the shed HER2-ECD observed in MGC patients were comparable to those in MBC and EBC patients and no apparent impact on trastuzumab clearance was observed.

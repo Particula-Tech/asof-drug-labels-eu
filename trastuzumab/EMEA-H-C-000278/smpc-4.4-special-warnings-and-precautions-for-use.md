@@ -7,6 +7,7 @@ In order to improve the traceability of biological medicinal products, the trade
 HER2 testing must be performed in a specialised laboratory which can ensure adequate validation of the testing procedures (see section 5.1).
 
 Currently no data from clinical trials are available on re-treatment of patients with previous exposure to Herceptin in the adjuvant setting.
+
 Cardiac dysfunction
 
 General considerations
@@ -44,6 +45,7 @@ The majority of patients with cardiac symptoms and evidence of a clinical benefi
 Metastatic breast cancer
 
 Herceptin and anthracyclines should not be given concurrently in combination in the MBC setting.
+
 Patients with MBC who have previously received anthracyclines are also at risk of cardiac dysfunction with Herceptin treatment, although the risk is lower than with concurrent use of Herceptin and anthracyclines.
 
 Early breast cancer
@@ -64,7 +66,6 @@ In one of the 3 pivotal studies conducted in which a median follow-up of 5.5 yea
 Risk factors for a cardiac event identified in four large adjuvant studies included advanced age
 (> 50 years), low LVEF (<55%) at baseline, prior to or following the initiation of paclitaxel treatment, decline in LVEF by 10-15 points, and prior or concurrent use of anti-hypertensive medicinal products.
 In patients receiving Herceptin after completion of adjuvant chemotherapy, the risk of cardiac dysfunction was associated with a higher cumulative dose of anthracycline given prior to initiation of Herceptin and a body mass index (BMI) >25 kg/m2.
-
 Neoadjuvant-adjuvant treatment
 
 In patients with EBC eligible for neoadjuvant-adjuvant treatment, Herceptin should be used concurrently with anthracyclines only in chemotherapy-naive patients and only with low-dose anthracycline regimens i.e. maximum cumulative doses of doxorubicin 180 mg/m2 or epirubicin 360 mg/m2.
@@ -73,6 +74,7 @@ If patients have been treated concurrently with a full course of low-dose anthra
 In other situations, the decision on the need for additional cytotoxic chemotherapy is determined based on individual factors.
 
 Experience of concurrent administration of trastuzumab with low dose anthracycline regimens is currently limited to two trials (MO16432 and BO22227).
+
 In the pivotal trial MO16432, Herceptin was administered concurrently with neoadjuvant chemotherapy containing three cycles of doxorubicin (cumulative dose 180 mg/m2 ) .
 
 The incidence of symptomatic cardiac dysfunction was 1.7% in the Herceptin arm .
@@ -99,7 +101,6 @@ Initial improvement followed by clinical deterioration and delayed reactions wit
 Fatalities have occurred within hours and up to one week following infusion.
 On very rare occasions, patients have experienced the onset of infusion symptoms and pulmonary symptoms more than six hours after the start of the Herceptin infusion.
 Patients should be warned of the possibility of such a late onset and should be instructed to contact their physician if these symptoms occur.
-
 Pulmonary events
 
 Severe pulmonary events have been reported with the use of Herceptin in the post-marketing setting (see section 4.8).
@@ -110,6 +111,11 @@ These events may occur as part of an infusion-related reaction or with a delayed
 Patients experiencing dyspnoea at rest due to complications of advanced malignancy and comorbidities may be at increased risk of pulmonary events.
 Therefore, these patients should not be treated with Herceptin (see section 4.3).
 Caution should be exercised for pneumonitis, especially in patients being treated concomitantly with taxanes.
+
+Excipient with known effect
+
+Herceptin contains 0.6 mg of polysorbate 20 in each 150mg vial, which is equivalent to 0.083mg/mL (after reconstitution with 7.2mL sterile water for injection).
+Polysorbates may cause allergic reactions.
 
 [Herceptin 600 mg solution for injection in vial]
 
@@ -146,6 +152,10 @@ Patients experiencing dyspnoea at rest due to complications of advanced malignan
 Caution is recommended with Herceptin subcutaneous formulation as severe pulmonary events have been reported with the use of the intravenous formulation in the post-marketing setting (see section 4.8).
 These events have occasionally been fatal and may occur as part of an infusion-related reaction or with delayed onset.
 
+Excipients with known effect
+
 Sodium
 
 Herceptin contains less than 1 mmol sodium (23 mg) per dose, that is to say essentially sodium-free.
+Polysorbate 20
+Herceptin contains 2.0 mg of polysorbate 20 in each 600mg/5mL vial, which is equivalent to 0.4mg/mL.
