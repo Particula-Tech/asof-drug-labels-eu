@@ -4,7 +4,7 @@ Pregnancy
 
 Tivicay can be used during pregnancy if clinically needed.
 
-A large amount of data on pregnant women (more than 1000 exposed outcomes) indicate no malformative nor feto/ neonatal toxicity.
+A large amount of data on pregnant women (more than 1000 exposed outcomes) indicate no malformative nor foeto/ neonatal toxicity.
 
 Two large birth outcome surveillance studies (more than 14,000 pregnancy outcomes) in Botswana (Tsepamo) and Eswatini, and other sources, do not indicate an increased risk for neural tube defects after dolutegravir exposure.
 
@@ -17,15 +17,12 @@ Data from the Eswatini study show the same prevalence of neural tube defects (0.
 Data analysed from the Antiretroviral Pregnancy Registry (APR) of more than 1000 pregnancies with first trimester dolutegravir treatment do not indicate an increased risk of major birth defects compared to the background rate or women with HIV.
 
 In animal reproductive toxicity studies, no adverse development outcomes, including neural tube defects, were identified (see section 5.3).
-
 Dolutegravir crosses the placenta in humans.
 In pregnant women living with HIV, the median foetal umbilical cord concentration of dolutegravir was approximately 1.3-fold greater compared with the maternal peripheral plasma concentration.
-There is insufficient information on the effects of dolutegravir on neonates.
 
 Breast-feeding
 
-Dolutegravir is excreted in human milk in small amounts (a median dolutegravir breast milk to maternal plasma ratio of 0.033 has been shown).
-There is insufficient information on the effects of dolutegravir in neonates/infants.
+Dolutegravir is excreted in human milk in small amounts (a median dolutegravir breast milk to maternal plasma ratio of 0.033 has been shown).At therapeutic doses of dolutegravir no effects on the breastfed newborns/infants are anticipated.
 
 It is recommended that women living with HIV do not breast-feed their infants in order to avoid transmission of HIV.
 

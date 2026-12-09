@@ -4,4 +4,4 @@ Tivicay is indicated in combination with other anti-retroviral medicinal product
 
 [Tivicay 5 mg dispersible tablets]
 
-Tivicay is indicated in combination with other anti-retroviral medicinal products for the treatment of Human Immunodeficiency Virus (HIV) infected adults, adolescents and children of at least 4 weeks of age or older and weighing at least 3 kg.
+Tivicay is indicated in combination with other anti-retroviral medicinal products for the treatment of Human Immunodeficiency Virus (HIV) infected adults, adolescents, children and term neonates from birth and weighing at least 2 kg.

@@ -46,10 +46,9 @@ Table 2 Alternative paediatric dose recommendations for film-coated tablets
 | 20 or greater | 25 mg twice daily |
 
 In the presence of integrase inhibitor resistance, there are insufficient data to recommend a dose for dolutegravir in children.
-
 Dispersible Tablets
 Tivicay is available as film-coated tablets for patients aged 6 years and above and weighing at least 14 kg.
-Tivicay is also available as dispersible tablets for patients aged 4 weeks and above and weighing at least 3 kg, or for patients in whom film-coated tablets are not appropriate.
+Tivicay is also available as dispersible tablets for patients from (term) birth and weighing at least 2 kg, or for patients in whom film-coated tablets are not appropriate.
 Patients can change between film-coated tablets and dispersible tablets.
 However, the bioavailability of film-coated tablets and dispersible tablets is not comparable, therefore they are not interchangeable on a milligram per milligram basis (see section 5.2).
 For example, the recommended adult dose for film-coated tablets is 50 mg versus 30 mg for dispersible tablets.
@@ -71,9 +70,8 @@ Hepatic impairment
 No dosage adjustment is required in patients with mild or moderate hepatic impairment (Child-Pugh grade A or B). No data are available in patients with severe hepatic impairment (Child-Pugh grade C); therefore dolutegravir should be used with caution in these patients (see section 5.2).
 
 Paediatric population
-Dolutegravir is also available in dispersible tablets for children aged 4 weeks and above and weighing at least 3 kg.
-However, the safety and efficacy of dolutegravir in children aged less than 4 weeks or weighing less than 3 kg have not yet been established.
-In the presence of integrase inhibitor resistance, there are insufficient data to recommend a dose for dolutegravir in children and adolescents.
+Dolutegravir is also available in dispersible tablets for children and term neonates from birth and weighing at least 2 kg.
+However, the safety and efficacy of dolutegravir in pre-term neonates from birth or weighing less than 2 kg have not yet been established.
 Currently available data are described in section 4.8, 5.1 and 5.2, but no recommendation on a posology can be made.
 
 Method of administration
@@ -90,12 +88,22 @@ The recommended dose of dolutegravir is 30 mg (six 5 mg dispersible tablets) ora
 
 The recommended dose of dolutegravir is 30 mg (six 5 mg dispersible tablets) twice daily.
 
+Neonates from term birth (at least 37 weeks of gestation) to less than 4 weeks of age and weighing at least 2 kg
+
+The recommended dose of dolutegravir dispersible tablets is determined according to weight and age (see Table 1 and section 5.2).
+Table 1 Dispersible tablet dose recommendations in term neonates from birth to less than 4 weeks of age and weighing at least 2 kg
+
+| Age | Dose |
+| --- | --- |
+| Birth to 14 days | 5 mg every other day |
+| 15 days to less than 4 weeks | 5 mg once daily |
+
 Adolescents, children and infants aged 4 weeks and above and weighing at least 3 kg
 
 Patients infected with HIV-1 without resistance to the integrase class
-The recommended dose of dolutegravir is determined according to weight and age (see Table 1 and section 5.2).
+The recommended dose of dolutegravir is determined according to weight and age (see Table 2 and section 5.2).
 
-Table 1 Paediatric dose recommendations for dispersible tablets
+Table 2 Dispersible tablet dose recommendations for adolescents, children and infants aged 4 weeks and above and weighing at least 3 kg
 
 | Body weight (kg) | Dose |
 | --- | --- |
@@ -106,27 +114,30 @@ Table 1 Paediatric dose recommendations for dispersible tablets
 | 14 to less than 20 | 25 mg once daily |
 | 20 or greater | 30 mg once daily |
 
-Table 2 Alternative paediatric dose recommendations for dispersible tablets
+Alternatively, if preferred the dose may be divided equally into 2 doses, with one dose taken in the morning and one dose taken in the evening (see Table 3 and section 5.2).
+
+Table 3 Alternative dispersible tablet dose recommendations for adolescents, children and infants aged 4 weeks and above and weighing at least 3 kg
 
 | Body weight (kg) | Dose |
 | --- | --- |
 | 3 to less than 6 | --- |
-| 6 to less than 10 < 6 months ≥ 6 months | 5 mg twice daily 10 mg twice daily |
+| 6 to less than 10 < 6 months | 5 mg twice daily |
+| ≥ 6 months | 10 mg twice daily |
 | 10 to less than 14 | 10 mg twice daily |
 | 14 to less than 20 | 15 mg twice daily |
 | 20 or greater | 15 mg twice daily |
 
 Patients infected with HIV-1 with resistance to the integrase class
-There are insufficient data to recommend a dose for dolutegravir in integrase inhibitor resistant adolescents, children and infants.
+There are insufficient data to recommend a dose for dolutegravir in integrase inhibitor resistant adolescents, children, infants and term neonates.
 
 Film-coated tablets
-Tivicay is available as dispersible tablets for patients aged 4 weeks and above and weighing at least 3 kg, or for patients in whom film-coated tablets are not appropriate.
+Tivicay is available as dispersible tablets for patients from (term) birth and weighing at least 2 kg, or for patients in whom film-coated tablets are not appropriate.
 Patients can change between dispersible tablets and film-coated tablets.
 However, the bioavailability of dispersible tablets and film-coated tablets is not comparable, therefore they are not interchangeable on a milligram per milligram basis (see section 5.2).
 For example, the recommended adult dose for dispersible tablets is 30 mg versus 50 mg for film-coated tablets.
 Patients changing between dispersible and film-coated tablets should follow the dosing recommendations that are specific for the formulation.
 
-The safety and efficacy of dolutegravir in children aged less than 4 weeks or weighing less than 3 kg have not yet been established.
+The safety and efficacy of dolutegravir in pre-term neonates from birth or weighing less than 2 kg have not yet been established.
 
 The dispersible tablets may be dispersed in drinking water, or swallowed whole with drinking water.
 

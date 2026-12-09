@@ -7,7 +7,7 @@ To what extent dolutegravir provides added efficacy in the presence of such inte
 
 Hypersensitivity reactions
 
-Hypersensitivity reactions have been reported with dolutegravir, and were characterized by rash, constitutional findings, and sometimes, organ dysfunction, including severe liver reactions.
+Hypersensitivity reactions have been reported with dolutegravir, and were characterised by rash, constitutional findings, and sometimes, organ dysfunction, including severe liver reactions.
 Dolutegravir and other suspect medicinal products should be discontinued immediately if signs or symptoms of hypersensitivity reactions develop (including, but not limited to, severe rash or rash accompanied by raised liver enzymes, fever, general malaise, fatigue, muscle or joint aches, blisters, oral lesions, conjunctivitis, facial oedema, eosinophilia, angioedema).
 Clinical status including liver aminotransferases and bilirubin should be monitored.
 Delay in stopping treatment with dolutegravir or other suspect active substances after the onset of hypersensitivity may result in a life-threatening allergic reaction.
@@ -58,7 +58,7 @@ Lipid disorders should be managed as clinically appropriate.
 
 Lamivudine and dolutegravir
 
-The two-drug regimen of dolutegravir 50 mg once daily and lamivudine 300 mg once daily was explored in two large randomized and blinded studies, GEMINI 1 and GEMINI 2 (see section 5.1).
+The two-drug regimen of dolutegravir 50 mg once daily and lamivudine 300 mg once daily was explored in two large randomised and blinded studies, GEMINI 1 and GEMINI 2 (see section 5.1).
 This regimen is only suitable for the treatment of HIV-1 infection where there is no known or suspected resistance to the integrase inhibitor class, or to lamivudine.
 
 Excipients
@@ -67,4 +67,4 @@ Tivicay contains less than 1 mmol sodium (23 mg) per tablet, that is to say is e
 
 [Tivicay 5 mg dispersible tablets]
 
-The two-drug regimen of dolutegravir 50 mg film-coated tablets once daily and lamivudine 300 mg once daily was explored in two large randomized and blinded studies, GEMINI 1 and GEMINI 2 (see section 5.1).
+The two-drug regimen of dolutegravir 50 mg film-coated tablets once daily and lamivudine 300 mg once daily was explored in two large randomised and blinded studies, GEMINI 1 and GEMINI 2 (see section 5.1).

@@ -21,7 +21,6 @@ These increases may be clinically relevant in the presence of certain integrase 
 Therefore, Tivicay is recommended to be taken with food by patients infected with HIV with integrase class resistance (see section 4.2).
 
 The absolute bioavailability of dolutegravir has not been established.
-
 Distribution
 
 Dolutegravir is highly bound (>99%) to human plasma proteins based on in vitro data.
@@ -39,7 +38,7 @@ AUC in semen was 7% and 17% in rectal tissue of those in corresponding plasma at
 
 Biotransformation
 
-Dolutegravir is primarily metabolized through glucuronidation via UGT1A1 with a minor CYP3A component.
+Dolutegravir is primarily metabolised through glucuronidation via UGT1A1 with a minor CYP3A component.
 Dolutegravir is the predominant circulating compound in plasma; renal elimination of unchanged active substance is low (< 1% of the dose).
 Fifty-three percent of total oral dose is excreted unchanged in the faeces.
 It is unknown if all or part of this is due to unabsorbed active substance or biliary excretion of the glucuronidate conjugate, which can be further degraded to form the parent compound in the gut lumen.
@@ -56,17 +55,16 @@ In vitro, dolutegravir was not a substrate of human OATP 1B1, OATP 1B3 or OCT 1.
 Elimination
 
 Dolutegravir has a terminal half-life of ~14 hours.
-The apparent oral clearance (CL/F) is approximately 1L/hr in HIV-infected patients based on a population pharmacokinetic analysis.
+The apparent oral clearance (CL/F) is approximately 1 L/hr in HIV-infected patients based on a population pharmacokinetic analysis.
 
 Linearity/non-linearity
 
 The linearity of dolutegravir pharmacokinetics is dependent on dose and formulation.
-Following oral administration of film-coated tablet formulations, in general, dolutegravir exhibited nonlinear pharmacokinetics with less than dose-proportional increases in plasma exposure from 2 to 100 mg; however increase in dolutegravir exposure appears dose proportional from 25 mg to 50 mg for the film-coated tablet formulation.
+Following oral administration of film-coated tablet formulations, in general, dolutegravir exhibited nonlinear pharmacokinetics with less than dose-proportional increases in plasma exposure from 2 to 100 mg; however, increase in dolutegravir exposure appears dose proportional from 25 mg to 50 mg for the film-coated tablet formulation.
 With 50 mg film-coated tablet twice daily, the exposure over 24 hours was approximately doubled compared to 50 mg film-coated tablet once daily.
-
 Pharmacokinetic/pharmacodynamic relationship(s)
 
-In a randomized, dose-ranging trial, HIV-1–infected subjects treated with dolutegravir monotherapy (ING111521) demonstrated rapid and dose-dependent antiviral activity, with mean decline in HIV-1 RNA of 2.5 log10 at day 11 for 50 mg dose.
+In a randomised, dose-ranging trial, HIV-1–infected subjects treated with dolutegravir monotherapy (ING111521) demonstrated rapid and dose-dependent antiviral activity, with mean decline in HIV-1 RNA of 2.5 log10 at day 11 for 50 mg dose.
 This antiviral response was maintained for 3 to 4 days after the last dose in the 50 mg film-coated tablet group.
 
 PK/PD modelling using pooled data from clinical studies in integrase resistant patients suggest that increasing the dose from 50 mg film-coated tablet twice daily to 100 mg film-coated tablet twice daily may increase the effectiveness of dolutegravir in patients with integrase resistance and limited treatment options due to advanced multi class resistance.
@@ -78,13 +76,15 @@ Co-treatment with atazanavir increases the exposure of dolutegravir markedly, an
 Special patient populations
 
 Children
-The pharmacokinetics of dolutegravir given once daily as film-coated and dispersible tablets in HIV-1 infected infants, children and adolescents aged ≥ 4 weeks to < 18 years were evaluated in two on-going studies (P1093/ING112578 and ODYSSEY/201296).
-Steady state simulated plasma exposure at once daily weight band doses is summarized in Table 12.
+The pharmacokinetics of dolutegravir given once daily as film-coated and dispersible tablets in HIV-1 infected infants, children and adolescents aged ≥4 weeks to <18 years were evaluated in two studies (P1093/ING112578 and ODYSSEY/201296).
+Steady state simulated plasma exposure at once daily weight band doses is summarised in Table 12.
 Table 12 Summary of Simulated Dolutegravir PK Parameters at Once Daily Doses by Weight Band in Paediatric HIV-1 Infected Subjects
 
 PK Parameter
-Weight Band (kg) Dolutegravir Dosage Forma Once Daily Dose (mg) Cmax Geometric Mean (90% CI) AUC0-24h C24h
-(µg/mL) (µg*h/mL) (ng/mL)
+Weight Band Dolutegravir Once Daily Geometric Mean (90% CI)
+Dosage
+(kg) Forma Dose (mg) Cmax AUC0-24h C24h
+(μg/mL) (μg*h/mL) (ng/mL)
 4.02 49.4 1070
 3 to <6 DT 5
 (2.12, 7.96) (21.6, 115) (247, 3830)
@@ -120,21 +120,24 @@ FCT 50
 4.93 54.0 814
 ≥35 FCT 50
 (2.66, 9.08) (24.4, 118) (142, 3310)
-Target: Geometric Mean 46 (37-134) 995 (697-2260)
+995 (697-
+Target: Geometric Mean 46 (37-134)
+2260)
 DT=dispersible tablet
 FCT=film-coated tablet
 a. The bioavailability of dolutegravir DT is ~1.6-fold dolutegravir FCT.
 b. <6 months of age
 c. ≥6 months of age
 
-Steady state simulated plasma exposure at alternative twice daily weight band doses are summarized in Table 13.
+Steady state simulated plasma exposure at alternative twice daily weight band doses are summarised in Table 13.
 In contrast to once daily dosing, simulated data for alternative twice daily dosing have not been confirmed in clinical trials.
 
 Table 13 Summary of Simulated Dolutegravir PK Parameters at Alternative Twice Daily Doses by Weight Band in Paediatric HIV-1 Infected Subjects
 
 PK Parameter
-Weight Band (kg) Dolutegravir Dosage Forma Daily Dose Twice (mg) Cmax Geometric Mean (90% CI) AUC0-12h C12h
-(µg/mL) (µg*h/mL) (ng/mL)
+Weight Band Dolutegravir Twice Geometric Mean (90% CI)
+(kg) Dosage Forma Daily Dose (mg) Cmax AUC0-12h C12h
+(μg/mL) (μg*h/mL) (ng/mL)
 4.28 31.6 1760
 6 to <10b DT 5
 (2.10, 9.01) (14.6, 71.4) (509, 5330)
@@ -191,7 +194,7 @@ No dosage adjustment is considered necessary for patients with renal impairment.
 Tivicay has not been studied in patients on dialysis.
 
 Hepatic impairment
-Dolutegravir is primarily metabolized and eliminated by the liver.
+Dolutegravir is primarily metabolised and eliminated by the liver.
 A single 50 mg dose of dolutegravir film-coated tablets was administered to 8 subjects with moderate hepatic impairment (Child-Pugh class B) and to 8 matched healthy adult controls.
 While the total dolutegravir concentration in plasma was similar, a 1.5- to 2-fold increase in unbound exposure to dolutegravir was observed in subjects with moderate hepatic impairment compared to healthy controls.
 No dosage adjustment is considered necessary for patients with mild to moderate hepatic impairment.
@@ -221,8 +224,42 @@ Similarly, a 25 mg dolutegravir dose administered as five 5 mg dispersible table
 No formal food effect studies were conducted for dispersible tablets.
 However, based on the available data, a higher food effect is not expected for the dispersible tablet compared to the film-coated tablet.
 
-In a randomized, dose-ranging trial, HIV-1–infected subjects treated with dolutegravir monotherapy (ING111521) demonstrated rapid and dose-dependent antiviral activity, with mean decline in HIV-1 RNA of 2.5 log10 at day 11 for 50 mg film-coated tablet dose.
+In a randomised, dose-ranging trial, HIV-1–infected subjects treated with dolutegravir monotherapy (ING111521) demonstrated rapid and dose-dependent antiviral activity, with mean decline in HIV-1 RNA of 2.5 log10 at day 11 for 50 mg film-coated tablet dose.
 
-The pharmacokinetics of dolutegravir given once daily as dispersible and film-coated tablets in HIV-1 infected infants, children and adolescents aged ≥ 4 weeks to < 18 years were evaluated in two on-going studies (P1093/ING112578 and ODYSSEY/201296).
+The pharmacokinetics of dolutegravir given once daily as dispersible and film-coated tablets in HIV-1 infected infants, children and adolescents aged ≥ 4 weeks to < 18 years were evaluated in two studies (P1093/ING112578 and ODYSSEY/201296).
+The pharmacokinetics of dolutegravir dispersible tablets in term neonates exposed to HIV-1, from birth and weighing at least 2 kg, were evaluated in the IMPAACT 2023 study.
+The target Ctrough geometric mean of 995 ng/mL (697-2260 ng/mL) was selected to achieve similar dolutegravir exposures deemed safe and effective in adults.
+Steady state simulated plasma exposure at once daily weight band doses is summarised in Table 13.
+Table 13 Summary of Simulated Dolutegravir PK Parameters by Weight Band at Once Daily Doses for HIV-1 Infected Paediatric Subjects and Regimen Doses for HIV-1 Exposed Term Neonates
 
-Steady state simulated plasma exposure at alternative twice daily weight band doses is summarized in Table 13.
+Weight Dolutegravir Regimen Dose Geometric Mean (90% CI)
+Band (kg) Dosage Forma (mg) Cmax AUC0-taud Ctrough
+HIV-1 exposed term neonates
+≥2 (Day 1
+5 every other 4.92 (4.39, 121 (103, 1000 (685,
+to day 14 DT
+day 5.51) 144) 1470)
+after birth)
+≥2 (Day 15
+5.62 (4.91, 90.3 (74.2, 2250 (1630,
+to day 28 DT 5 once daily
+6.44) 110) 3090)
+HIV-1 infected paediatric subjects
+3 to <6 DT 5 once daily
+6 to <10b DT 10 once daily
+6 to <10c DT 15 once daily
+10 to <14 DT 20 once daily
+DT 25 once daily
+FCT 40 once daily
+DT 30 once daily
+FCT 50 once daily
+25 to <30 FCT 50 once daily
+30 to <35 FCT 50 once daily
+≥35 FCT 50 once daily
+
+d. Based on dosing interval of 24 hours except for neonates ≥2 kg (Day 1 to day 14 after birth) for which the dosing interval is 48 hours.
+
+Steady state simulated plasma exposure at alternative twice daily weight band doses is summarised in
+Table 14.
+
+Table 14 Summary of Simulated Dolutegravir PK Parameters at Alternative Twice Daily Doses by Weight Band in Paediatric HIV-1 Infected Subjects

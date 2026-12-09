@@ -10,7 +10,7 @@ Sodium stearyl fumarate
 
 Tablet coating
 
-Poly(vinyl alcohol) partially hydrolyzed
+Poly(vinyl alcohol) partially hydrolysed
 Titanium dioxide (E171)
 Macrogol
 Talc
