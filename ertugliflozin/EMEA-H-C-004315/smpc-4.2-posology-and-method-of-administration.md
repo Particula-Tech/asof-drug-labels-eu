@@ -2,7 +2,7 @@
 
 Posology
 
-The recommended starting dose of ertugliflozin is 5 mg once daily.
+The recommended starting dose for adults and children aged 10 years and above of ertugliflozin is 5 mg once daily.
 In patients tolerating ertugliflozin 5 mg once daily, the dose can be increased to 15 mg once daily if additional glycaemic control is needed.
 
 When ertugliflozin is used in combination with insulin or an insulin secretagogue, a lower dose of insulin or the insulin secretagogue may be required to reduce the risk of hypoglycaemia (see sections 4.4, 4.5, and 4.8).
@@ -38,7 +38,7 @@ No dose adjustment of ertugliflozin is recommended based on age.
 Renal function and risk of volume depletion should be taken into account (see sections 4.4 and 4.8).
 
 Paediatric population
-The safety and efficacy of ertugliflozin in children under 18 years of age have not been established.
+The safety and efficacy of ertugliflozin in children under 10 years of age have not been established.
 No data are available.
 Method of administration
 

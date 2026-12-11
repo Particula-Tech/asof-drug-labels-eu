@@ -1,6 +1,7 @@
 # 5.3 Preclinical safety data
 
 Non-clinical data reveal no special hazard for humans based on conventional studies of safety pharmacology, acute toxicity, repeated dose toxicity, genotoxicity, and carcinogenic potential.
+
 General toxicity
 
 Repeat-dose oral toxicity studies were conducted in mice, rats, and dogs for up to 13, 26, and 39 weeks, respectively.
@@ -8,7 +9,6 @@ Signs of toxicity that were considered adverse were generally observed at exposu
 Most toxicity was consistent with pharmacology related to urinary glucose loss and included decreased body weight and body fat, increased food consumption, diarrhoea, dehydration, decreased serum glucose and increases in other serum parameters reflective of increased protein metabolism, gluconeogenesis and electrolyte imbalances, and urinary changes such as polyuria, glucosuria, and calciuria.
 Microscopic changes related to glucosuria and/or calciuria observed only in rodents included dilatation of renal tubules, hypertrophy of zona glomerulosa in adrenal glands (rats), and increased trabecular bone (rats).
 Except for emesis, there were no adverse toxicity findings in dogs at 379 times the human unbound exposure (AUC) at the MRHD of 15 mg/day.
-
 Carcinogenesis
 
 In the 2-year mouse carcinogenicity study, ertugliflozin was administered by oral gavage at doses of 5, 15, and 40 mg/kg/day.

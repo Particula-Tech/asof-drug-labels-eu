@@ -1,6 +1,7 @@
 # 5.1 Pharmacodynamic properties
 
 Pharmacotherapeutic group: Drugs used in diabetes, sodium glucose co-transporter 2 (SGLT2) inhibitors, ATC code: A10BK04.
+
 Mechanism of action
 
 SGLT2 is the predominant transporter responsible for reabsorption of glucose from the glomerular filtrate back into the circulation.
@@ -20,7 +21,7 @@ Both improvement of glycaemic control and reduction of cardiovascular morbidity 
 Ertugliflozin has been studied as monotherapy and in combination with metformin, sitagliptin, a sulphonylurea, insulin (with or without metformin), metformin plus sitagliptin, metformin plus a sulphonylurea and compared to a sulphonylurea (glimepiride).
 Ertugliflozin has also been studied in patients with type 2 diabetes mellitus and moderate renal impairment.
 
-The glycaemic efficacy and safety of ertugliflozin have been studied in 7 multi-centre, randomised, double-blind, placebo- or active comparator-controlled, phase 3 clinical studies involving 4 863 patients with type 2 diabetes, including a study of 468 patients with moderate renal impairment.
+The glycaemic efficacy and safety of ertugliflozin have been studied in 7 multi-centre, randomised, double-blind, placebo- or active comparator-controlled, Phase 3 clinical studies involving 4 863 patients with type 2 diabetes, including a study of 468 patients with moderate renal impairment.
 The racial distribution was 76.8% White, 13.3% Asian, 5.0% Black and 4.8% other.
 Hispanic or Latino patients comprised 24.2% of the population.
 Patients had an average age of 57.8 years (range 21 years to 87 years), with 25.8% of patients ≥ 65 years of age and 4.5% ≥ 75 years of age.
@@ -28,12 +29,12 @@ Patients had an average age of 57.8 years (range 21 years to 87 years), with 25.
 In addition, a cardiovascular outcomes study (VERTIS CV) was conducted.
 VERTIS CV enrolled 8 246 patients with type 2 diabetes mellitus and established atherosclerotic cardiovascular disease including 1 776 patients with moderate renal impairment.
 VERTIS CV also included sub-studies to evaluate the glycaemic efficacy and safety of ertugliflozin added to other glycaemic treatments.
-
 Glycaemic control
 
 Monotherapy
 A total of 461 patients with type 2 diabetes inadequately controlled on diet and exercise participated in a randomised, double-blind, multi-centre, 26-week, placebo-controlled study to evaluate the efficacy and safety of ertugliflozin monotherapy.
 These patients, who were not receiving any background anti-hyperglycaemic treatment, were randomised to ertugliflozin 5 mg, ertugliflozin 15 mg, or placebo administered once daily (see Table 2).
+
 Table 2: Results at week 26 from a placebo-controlled monotherapy study of ertugliflozin*
 
 |  | Ertugliflozin 5 mg | Ertugliflozin 15 mg | Placebo |
@@ -44,8 +45,8 @@ Table 2: Results at week 26 from a placebo-controlled monotherapy study of ertug
 
 * N includes all randomised, treated patients who had at least one measurement of the outcome variable.
 † Least squares means adjusted for time, prior anti-hyperglycaemic medicinal products, baseline eGFR and the interaction of time by treatment.
-‡ p< 0.001 compared to placebo.
-§ p< 0.001 compared to placebo (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
+‡ p < 0.001 compared to placebo.
+§ p < 0.001 compared to placebo (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
 
 Ertugliflozin as add-on combination therapy with metformin
 A total of 621 patients with type 2 diabetes inadequately controlled on metformin monotherapy
@@ -61,8 +62,8 @@ Table 3: Results at week 26 from a placebo-controlled study for ertugliflozin us
 
 * N includes all randomised, treated patients who had at least one measurement of the outcome variable.
 † Least squares means adjusted for time, prior anti-hyperglycaemic medicinal products, baseline eGFR, menopausal status randomisation stratum, and the interaction of time by treatment.
-‡ p≤ 0.001 compared to placebo.
-§ p< 0.001 compared to placebo (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
+‡ p 0.001 compared to placebo.
+§ p < 0.001 compared to placebo (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
 
 Active-controlled study of ertugliflozin versus glimepiride as add-on combination therapy with metformin
 A total of 1 326 patients with type 2 diabetes inadequately controlled on metformin monotherapy participated in a randomised, double-blind, multi-centre, 52-week, active comparator-controlled study to evaluate the efficacy and safety of ertugliflozin in combination with metformin.
@@ -80,7 +81,7 @@ Table 4: Results at week 52 from an active-controlled study comparing ertugliflo
 * N includes all randomised, treated patients who had at least one measurement of the outcome variable.
 † Least squares means adjusted for time, prior anti-hyperglycaemic medicinal products, baseline eGFR and the interaction of time by treatment.
 ‡ Non-inferiority is declared when the upper bound of the two-sided 95% confidence interval (CI) for the mean difference is less than 0.3%.
-§ p< 0.001 compared to glimepiride.
+§ p < 0.001 compared to glimepiride.
 
 Factorial study with ertugliflozin and sitagliptin as add-on combination therapy with metformin
 A total of 1 233 patients with type 2 diabetes participated in a randomised, double-blind, multi-centre, 26-week, active-controlled study to evaluate the efficacy and safety of ertugliflozin 5 mg or 15 mg in combination with sitagliptin 100 mg compared to the individual components.
@@ -98,8 +99,8 @@ Table 5: Results at week 26 from a factorial study with ertugliflozin and sitagl
 
 * N includes all randomised, treated patients who had at least one measurement of the outcome variable.
 † Least squares means adjusted for time, baseline eGFR and the interaction of time by treatment.
-‡ p< 0.001 compared to control group.
-§ p< 0.001 compared to corresponding dose of ertugliflozin or sitagliptin (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
+‡ p < 0.001 compared to control group.
+§ p < 0.001 compared to corresponding dose of ertugliflozin or sitagliptin (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
 
 Ertugliflozin as add-on combination therapy with metformin and sitagliptin
 A total of 463 patients with type 2 diabetes inadequately controlled on metformin (≥ 1 500 mg/day) and sitagliptin 100 mg once daily participated in a randomised, double-blind, multi-centre, 26-week, placebo-controlled study to evaluate the efficacy and safety of ertugliflozin.
@@ -114,8 +115,8 @@ Table 6: Results at week 26 from an add-on study of ertugliflozin in combination
 
 * N includes all randomised, treated patients who had at least one measurement of the outcome variable.
 † Least squares means adjusted for time, prior anti-hyperglycaemic medicinal products, baseline eGFR, and the interaction of time by treatment.
-‡ p< 0.001 compared to placebo.
-§ p< 0.001 compared to placebo (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
+‡ p < 0.001 compared to placebo.
+§ p < 0.001 compared to placebo (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
 
 Combination therapy of ertugliflozin and sitagliptin
 A total of 291 patients with type 2 diabetes inadequately controlled on diet and exercise participated in a randomised, double-blind, multi-centre, placebo-controlled 26-week study to evaluate the efficacy and safety of ertugliflozin in combination with sitagliptin.
@@ -130,12 +131,12 @@ Table 7: Results at Week 26 from a combination therapy study of ertugliflozin an
 
 * N includes all patients who received at least one dose of study medication and had at least one measurement of the outcome variable.
 † Least squares means adjusted for time, and the interaction of time by treatment.
-‡ p< 0.001 compared to placebo.
-§ p< 0.001 compared to placebo (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
+‡ p < 0.001 compared to placebo.
+§ p < 0.001 compared to placebo (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
 
 Ertugliflozin as add-on combination therapy with insulin (with or without metformin)
-In an 18-week randomised, double-blind, multi-centre, placebo-controlled, glycaemic sub-study of VERTIS CV, a total of 1 065 patients with type 2 diabetes mellitus and established atherosclerotic cardiovascular disease with inadequate glycaemic control (haemoglobin A1c [HbA1c] between 7% and 10.5%) with background therapy of insulin ≥20 units/day (59% patients were also on metformin
-≥1 500 mg/day) were randomised to ertugliflozin 5 mg, ertugliflozin 15 mg or placebo once daily (see Table 8).
+In an 18-week randomised, double-blind, multi-centre, placebo-controlled, glycaemic sub-study of VERTIS CV, a total of 1 065 patients with type 2 diabetes mellitus and established atherosclerotic cardiovascular disease with inadequate glycaemic control (haemoglobin A1c [HbA1c] between 7% and 10.5%) with background therapy of insulin ≥ 20 units/day (59% patients were also on metformin
+≥ 1 500 mg/day) were randomised to ertugliflozin 5 mg, ertugliflozin 15 mg or placebo once daily (see Table 8).
 
 Table 8: Results at Week 18 from an add-on study of ertugliflozin in combination with insulin (with or without metformin) in patients with type 2 diabetes mellitus*
 
@@ -147,24 +148,24 @@ Table 8: Results at Week 18 from an add-on study of ertugliflozin in combination
 
 * N includes all randomised, treated patients who had at least one measurement of the outcome variable.
 † Least squares means adjusted for time, insulin stratum, baseline eGFR, and the interaction of time by treatment.
-‡ p< 0.001 compared to placebo.
-§ p< 0.001 compared to placebo (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
+‡ p < 0.001 compared to placebo.
+§ p < 0.001 compared to placebo (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
 
 Ertugliflozin as add-on combination therapy with metformin and sulphonylurea
-In an 18-week randomised, double-blind, multi-centre, placebo-controlled, glycaemic sub-study of VERTIS CV, a total of 330 patients with type 2 diabetes mellitus and established atherosclerotic cardiovascular disease with inadequate glycaemic control (HbA1c between 7% and 10.5%) with background therapy of metformin ≥1 500 mg/day and a sulphonylurea were randomised to ertugliflozin 5 mg, ertugliflozin 15 mg or placebo once daily (see Table 9).
+In an 18-week randomised, double-blind, multi-centre, placebo-controlled, glycaemic sub-study of VERTIS CV, a total of 330 patients with type 2 diabetes mellitus and established atherosclerotic cardiovascular disease with inadequate glycaemic control (HbA1c between 7% and 10.5%) with background therapy of metformin ≥ 1 500 mg/day and a sulphonylurea were randomised to ertugliflozin 5 mg, ertugliflozin 15 mg or placebo once daily (see Table 9).
 
 Table 9: Results at Week 18 from an add-on study of ertugliflozin in combination with metformin and a sulphonylurea in patients with type 2 diabetes mellitus*
 
 |  | Ertugliflozin 5 mg | Ertugliflozin 15 mg | Placebo |
 | --- | --- | --- | --- |
 | HbA1c (%) Baseline (mean) Change from baseline (LS mean†) Difference from placebo (LS mean†, 95% CI) | N = 100 8.4 -0.9 -0.7‡ (-0.9, -0.4) | N = 113 8.3 -1.0 -0.8‡ (-1.0, -0.5) | N = 117 8.3 -0.2 |
-| Patients [N (%)] with HbA1c <7% | 37 (37.0) § | 37 (32.7) § | 15 (12.8) |
+| Patients [N (%)] with HbA1c <7% | 37 (37.0) § | 37 (32.7)§ | 15 (12.8) |
 | Body weight (kg) Baseline (mean) Change from baseline (LS mean†) Difference from placebo (LS mean†, 95% CI) | N = 100 92.1 -2.0 -1.6‡ (-2.3, -0.8) | N = 113 92.9 -2.4 -1.9‡ (-2.6, -1.2) | N = 117 90.5 -0.5 |
 
 * N includes all randomised, treated patients who had at least one measurement of the outcome variable.
 † Least squares means adjusted for time, baseline eGFR, and the interaction of time by treatment.
-‡ p< 0.001 compared to placebo.
-§ p< 0.001 compared to placebo (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
+‡ p < 0.001 compared to placebo.
+§ p < 0.001 compared to placebo (based on adjusted odds ratio comparisons from a logistic regression model using multiple imputation for missing data values).
 
 Moderate renal impairment
 26 week placebo-controlled study
@@ -176,10 +177,10 @@ The pre-specified analysis of glycaemic efficacy was confounded by use of prohib
 In a subsequent analysis excluding those subjects who used the prohibited medicinal products, ertugliflozin 5 mg and 15 mg were associated with placebo-corrected reductions in HbA1c of -0.14 (-0.36, 0.08) and -0.33 (-0.55, -0.11).
 
 18 week placebo-controlled study
-In the VERTIS CV study, 1 776 patients with type 2 diabetes mellitus and established atherosclerotic cardiovascular disease had moderate renal impairment (eGFR ≥30 to <60 mL/min/1.73 m2).
-Among them, 1 319 patients had an eGFR ≥45 to <60 mL/min/1.73 m2, including 879 patients exposed to ertugliflozin (see Table 10), and 457 patients had an eGFR ≥30 to <45 mL/min/1.73 m2, including 299 patients exposed to ertugliflozin.
+In the VERTIS CV study, 1 776 patients with type 2 diabetes mellitus and established atherosclerotic cardiovascular disease had moderate renal impairment (eGFR ≥ 30 to < 60 mL/min/1.73 m2).
+Among them, 1 319 patients had an eGFR ≥ 45 to < 60 mL/min/1.73 m2, including 879 patients exposed to ertugliflozin (see Table 10), and 457 patients had an eGFR ≥ 30 to < 45 mL/min/1.73 m2, including 299 patients exposed to ertugliflozin.
 
-Table 10: Results at Week 18 of ertugliflozin in patients with type 2 diabetes mellitus and cardiovascular disease with baseline eGFR ≥45 to <60 mL/min/1.73 m2*
+Table 10: Results at Week 18 of ertugliflozin in patients with type 2 diabetes mellitus and cardiovascular disease with baseline eGFR ≥ 45 to < 60 mL/min/1.73 m2*
 
 |  | Ertugliflozin 5 mg | Ertugliflozin 15 mg | Placebo |
 | --- | --- | --- | --- |
@@ -188,9 +189,10 @@ Table 10: Results at Week 18 of ertugliflozin in patients with type 2 diabetes m
 
 * N includes all randomised, treated patients who had at least one measurement of the outcome variable.
 † Least squares means adjusted for time, baseline eGFR, and the interaction of time by treatment.
-‡ p< 0.001 compared to placebo.
+‡ p < 0.001 compared to placebo.
 
-In patients with an eGFR ≥30 to <45 mL/min/1.73 m2, the HbA1c reduction from baseline to Week 18 was significantly different between placebo and ertugliflozin 5 mg but was not significantly different between placebo and ertugliflozin 15 mg.
+In patients with an eGFR ≥ 30 to < 45 mL/min/1.73 m2, the HbA1c reduction from baseline to
+Week 18 was significantly different between placebo and ertugliflozin 5 mg but was not significantly different between placebo and ertugliflozin 15 mg.
 
 Fasting plasma glucose
 In three placebo-controlled studies, ertugliflozin resulted in statistically significant reductions in fasting plasma glucose (FPG).
@@ -259,4 +261,31 @@ The total number of first events was analysed for each endpoint.
 Figure 1: Time to first occurrence of hospitalisation for heart failure
 Paediatric population
 
-The European Medicines Agency has deferred the obligation to submit the results of studies with ertugliflozin in one or more subsets of the paediatric population in type 2 diabetes mellitus (see section 4.2 for information on paediatric use).
+Ertugliflozin as add-on combination therapy with metformin (with or without insulin)
+
+A 54-week, double-blind, randomised, placebo-controlled trial with a 24-week Phase A (assessment of primary endpoint) and a 30-week Phase B was conducted to evaluate the safety and efficacy of ertugliflozin.
+The trial enrolled children aged 10 to 17 years with type 2 diabetes and inadequate glycaemic control (HbA1c 6.5 to 10.0%; 7.0 to 10.0% if on insulin) on metformin (≥ 1 500 mg/day) with or without a stable dose of insulin.
+Patients with eGFR < 45 mL/min/1.73 m2 were excluded.
+
+Median age was 15 years and 40.4% were ≤ 14 years of age; 59% were female.
+Median BMI was 29.9 kg/m2.
+Mean HbA1c was 8.0% and the mean duration of diabetes was 2.5 years in the ertugliflozin group and 2.8 years in the placebo group.
+Background therapies included metformin (56%) and a combination of metformin and insulin (44%).
+
+Patients were randomised in a 2:1 ratio to ertugliflozin (5 mg with a possible dose-increase to 15 mg) or placebo.
+
+A total of 166 patients were randomised to receive ertugliflozin 5 mg (n=111) or placebo (n=55).
+The mean exposure to ertugliflozin was 363.2 days.
+
+At Week 24, treatment with ertugliflozin was superior in reducing HbA1c from baseline versus placebo (see Table 12).
+
+Table 12: Results for HbA1c (%) at Week 24 from a Paediatric Study of ertugliflozin
+
+| Treatment | Baseline |  | Week 24 |  | Change from Baseline |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | N | Mean (SD) | N | Mean (SD) | N | Mean (SD) | LS Mean (95% CI)* |
+| Ertugliflozin | 111 | 8.0 (1.2) | 106 | 7.4 (1.5) | 111 | -0.6 (1.5) | -0.5 (-0.8, -0.2) |
+| Placebo | 55 | 8.0 (1.0) | 53 | 8.1 (1.9) | 55 | 0.1 (1.9) | 0.2 (-0.2, 0.6) |
+| Pairwise Comparison |  |  |  |  | Difference in LS Means (95% CI)* |  | p-Value* |
+| Ertugliflozin vs Placebo |  |  |  |  | -0.8 (-1.3, -0.3) |  | 0.003 |
+| ANCOVA = Analysis of Covariance, CI = Confidence Interval, LS = Least Squares, SD = Standard Deviation. For Baseline and Week 24, N is the number of subjects with non-missing assessments at the specific timepoint. For Change from Baseline, N is the number of subjects in the population. At Week 24, the primary HbA1c endpoint was missing for 5 patients (5%) and 2 patients (4%) for combined ertugliflozin and placebo, respectively. * Based on an ANCOVA model including terms for Baseline HbA1c, treatment, age (10 to 14 years/15 to 17 years), and insulin use (yes/no) at Screening. Model estimates were calculated by Rubin’s Rule using multiple imputation to model washout of the treatment effect using placebo data for all subjects with missing Week 24 data. This Analysis Set includes all data following initiation of rescue therapy as well as data collected after the discontinuation of study medication. |  |  |  |  |  |  |  |

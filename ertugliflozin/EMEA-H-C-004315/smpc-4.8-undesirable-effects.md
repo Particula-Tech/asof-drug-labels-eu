@@ -52,14 +52,14 @@ Table 1: Adverse reactions from placebo- and active comparator-controlled clinic
 ¶ Mean percent changes from baseline for ertugliflozin 5 mg and 15 mg versus placebo, respectively, were low-density lipoprotein cholesterol (LDL-C) 5.8% and 8.4% versus 3.2%; total cholesterol 2.8% and 5.7% versus 1.1%; however, high-density lipoprotein cholesterol (HDL-C) 6.2% and 7.6% versus 1.9%.
 Median percent changes from baseline for ertugliflozin 5 mg and 15 mg versus placebo, respectively, were triglycerides -3.9% and -1.7% versus 4.5%.
 ** The proportion of subjects having at least 1 increase in haemoglobin > 2.0 g/dL was higher in the ertugliflozin 5 mg and 15 mg groups (4.7% and 4.1%, respectively) compared to the placebo group (0.6%).
-¶¶ The proportion of subjects having any occurrence of blood urea nitrogen (BUN) values ≥ 50% increase and value >upper limit of normal (ULN) was numerically higher in the ertugliflozin 5 mg group and higher in the 15 mg group (7.9% and 9.8%, respectively) relative to the placebo group (5.1%).
+¶¶ The proportion of subjects having any occurrence of blood urea nitrogen (BUN) values ≥ 50% increase and value > upper limit of normal (ULN) was numerically higher in the ertugliflozin 5 mg group and higher in the 15 mg group (7.9% and 9.8%, respectively) relative to the placebo group (5.1%).
 a Adverse reactions were identified through post-marketing surveillance.
 Description of selected adverse reactions
 
 Volume depletion
 Ertugliflozin causes an osmotic diuresis, which may lead to intravascular volume contraction and adverse reactions related to volume depletion.
 In the pool of placebo-controlled studies, the incidence of adverse events related to volume depletion (dehydration, dizziness postural, presyncope, syncope, hypotension, and orthostatic hypotension) was low (< 2%) and not notably different across the ertugliflozin and placebo groups.
-In the subgroup analyses in the broader pool of phase 3 studies, subjects with eGFR < 60 mL/min/1.73 m2, subjects ≥ 65 years of age and subjects on diuretics had a higher incidence of volume depletion in the ertugliflozin groups relative to the comparator group (see sections 4.2 and 4.4).
+In the subgroup analyses in the broader pool of Phase 3 studies, subjects with eGFR < 60 mL/min/1.73 m2, subjects ≥ 65 years of age and subjects on diuretics had a higher incidence of volume depletion in the ertugliflozin groups relative to the comparator group (see sections 4.2 and 4.4).
 In subjects with eGFR < 60 mL/min/1.73 m2, the incidence was 5.1%, 2.6%, and 0.5% for ertugliflozin 5 mg, ertugliflozin 15 mg, and the comparator group and for subjects with eGFR 45 to < 60 mL/min/1.73 m2, the incidence was 6.4%, 3.7%, and 0% respectively.
 
 Hypoglycaemia
@@ -78,7 +78,7 @@ In patients with moderate renal impairment taking insulins, sulphonylurea, or me
 
 Diabetic ketoacidosis
 In VERTIS CV, ketoacidosis was identified in 19 (0.3%) ertugliflozin-treated patients and in 2 (0.1%) placebo-treated patients.
-Across 7 other phase 3 clinical trials in the ertugliflozin development program, ketoacidosis was identified in 3 (0.1%) ertugliflozin-treated patients and 0 (0%) of comparator-treated patients (see section 4.4).
+Across 7 other Phase 3 clinical trials in the ertugliflozin development program, ketoacidosis was identified in 3 (0.1%) ertugliflozin-treated patients and 0 (0%) of comparator-treated patients (see section 4.4).
 
 Blood creatinine increased/Glomerular filtration rate decreased and renal-related events
 Initial increases in mean creatinine and decreases in mean eGFR in patients treated with ertugliflozin were generally transient during continuous treatment.
@@ -101,8 +101,21 @@ Urinary tract infections
 In VERTIS CV, urinary tract infections occurred in 12.2%, 12% and 10.2% of patients treated with ertugliflozin 5 mg, ertugliflozin 15 mg and placebo, respectively.
 The incidences of serious urinary tract infections were 0.9%, 0.4%, and 0.8% with ertugliflozin 5 mg, ertugliflozin 15 mg and placebo, respectively.
 
-Across 7 other phase 3 clinical trials in the ertugliflozin development program, the incidences of urinary tract infections were 4% and 4.1% for ertugliflozin 5 mg and 15 mg groups and 3.9% for placebo.
+Across 7 other Phase 3 clinical trials in the ertugliflozin development program, the incidences of urinary tract infections were 4% and 4.1% for ertugliflozin 5 mg and 15 mg groups and 3.9% for placebo.
 Most of the events were mild or moderate, and no serious cases were reported.
+
+Paediatric population
+
+In a randomised, placebo-controlled trial (see section 5.1), 166 children aged 10 to 17 years with type 2 diabetes mellitus were enrolled, of which 111 received ertugliflozin and 55 received placebo.
+All patients were on background therapy of metformin with or without insulin.
+
+The incidences of hypoglycaemia (blood glucose ≤ 3.9 mmol/L (70 mg/dL) or with symptoms of hypoglycaemia and blood glucose > 3.9 mmol/L (70 mg/dL)) were similar between the ertugliflozin and placebo groups regardless of the use of insulin.
+Hypoglycaemia (blood glucose < 3.0 mmol/L
+(54 mg/dL)), occurred in 4 (6.5%) patients and in 0 patients not on background insulin treated with ertugliflozin and placebo, respectively, and in 5 (10.2%) and 2 (8.3%) patients on background insulin treated with ertugliflozin and placebo, respectively.
+Events of severe hypoglycaemia (requiring assistance) occurred only in patients on background insulin: in 3 patients (6.1%) treated with ertugliflozin and 1 patient (4.2%) treated with placebo.
+In the ertugliflozin group, 5 patients experienced more than 10 hypoglycaemic episodes (symptomatic or asymptomatic), compared with no patients in the placebo group.
+
+Overall, the safety profile of ertugliflozin in children aged 10 years and above was similar to the safety profile of ertugliflozin in adults with type 2 diabetes mellitus.
 
 Reporting of suspected adverse reactions
 

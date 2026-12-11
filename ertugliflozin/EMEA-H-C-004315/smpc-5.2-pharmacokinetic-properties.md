@@ -15,7 +15,7 @@ The absolute oral bioavailability of ertugliflozin following administration of a
 
 Administration of ertugliflozin with a high-fat and high-calorie meal decreases ertugliflozin Cmax by 29% and prolongs Tmax by 1 hour but does not alter AUC as compared with the fasted state.
 The observed effect of food on ertugliflozin pharmacokinetics is not considered clinically relevant, and ertugliflozin may be administered with or without food.
-In phase 3 clinical trials, ertugliflozin was administered without regard to meals.
+In Phase 3 clinical trials, ertugliflozin was administered without regard to meals.
 
 Ertugliflozin is a substrate of P-glycoprotein (P-gp) and breast cancer resistance protein (BCRP) transporters.
 
@@ -43,7 +43,7 @@ Only 1.5% of the administered dose was excreted as unchanged ertugliflozin in ur
 Special populations
 
 Renal impairment
-In a phase 1 clinical pharmacology study in patients with type 2 diabetes and mild, moderate, or severe renal impairment (as determined by eGFR), following a single-dose administration of 15 mg ertugliflozin, the mean increases in AUC of ertugliflozin were ≤ 1.7-fold, compared to subjects with normal renal function.
+In a Phase 1 clinical pharmacology study in patients with type 2 diabetes and mild, moderate, or severe renal impairment (as determined by eGFR), following a single-dose administration of 15 mg ertugliflozin, the mean increases in AUC of ertugliflozin were ≤ 1.7-fold, compared to subjects with normal renal function.
 These increases in ertugliflozin AUC are not considered clinically relevant.
 There were no clinically meaningful differences in the ertugliflozin Cmax values among the different renal function groups.
 The 24-hour urinary glucose excretion declined with increasing severity of renal impairment (see section 4.4).
@@ -56,11 +56,11 @@ This decrease in ertugliflozin exposure is not considered clinically meaningful.
 There is no clinical experience in patients with Child-Pugh class C (severe) hepatic impairment.
 The plasma protein binding of ertugliflozin was unaffected in patients with moderate hepatic impairment.
 
-Paediatric population
-No studies with ertugliflozin have been performed in paediatric patients.
-
 Effects of age, body weight, gender, and race
 Based on a population pharmacokinetic analysis, age, body weight, gender, and race do not have a clinically meaningful effect on the pharmacokinetics of ertugliflozin.
+
+Paediatric population
+In a study of children aged 10 to 17 years with type 2 diabetes mellitus, ertugliflozin exposures were within the range observed for adult patients at the same dose of ertugliflozin.
 
 Drug interactions
 

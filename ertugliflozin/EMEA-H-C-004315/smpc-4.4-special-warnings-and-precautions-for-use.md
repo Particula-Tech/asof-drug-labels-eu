@@ -45,7 +45,9 @@ Limited data from clinical trials suggest that DKA occurs with common frequency 
 
 Lower limb amputations
 
-In a long-term cardiovascular outcomes study VERTIS CV (eValuation of ERTugliflozin effIcacy and Safety, CardioVascular), a study in patients with type 2 diabetes mellitus and established atherosclerotic cardiovascular disease, non-traumatic lower limb amputations (primarily of the toe) were reported with an incidence of 2% (0.57 subjects with event per 100 patient-years), 2.1% (0.60 subjects with event per 100 patient-years) and 1.6% (0.47 subjects with event per 100 patient-years) for ertugliflozin 5 mg, ertugliflozin 15 mg and placebo groups.
+In a long-term cardiovascular outcomes study VERTIS CV (eValuation of ERTugliflozin effIcacy and Safety, CardioVascular), a study in patients with type 2 diabetes mellitus and established atherosclerotic cardiovascular disease, non-traumatic lower limb amputations (primarily of the toe) were reported with an incidence of 2% (0.57 subjects with event per 100 patient-years), 2.1%
+(0.60 subjects with event per 100 patient-years) and 1.6% (0.47 subjects with event per
+100 patient-years) for ertugliflozin 5 mg, ertugliflozin 15 mg and placebo groups.
 The event rates of lower limb amputations were 0.75 and 0.96 versus 0.74 events per 100 patient-years for ertugliflozin 5 mg and ertugliflozin 15 mg versus placebo, respectively.
 An increase in cases of lower limb amputation (primarily of the toe) has been observed in long-term clinical studies in type 2 diabetes mellitus with SGLT2 inhibitors.
 It is not known whether this constitutes a class effect.
