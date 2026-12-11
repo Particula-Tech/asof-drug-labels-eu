@@ -70,7 +70,9 @@ If a patient also injects insulin, they should inject Mounjaro into a different 
 Patients and caregivers should be advised to carefully read the instructions for use included with the package leaflet before administering the medicinal product.
 In paediatric patients, a caregiver may give injections or a patient may self-inject if a healthcare provider determines that it is appropriate.
 
+Before using Mounjaro KwikPen, the instructions for use must be read carefully.
 Vial
 
 Patients and their caregivers should be trained in subcutaneous injection technique before administering Mounjaro.
+
 For further information before administration see section 6.6.

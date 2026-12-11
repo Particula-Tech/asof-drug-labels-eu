@@ -20,7 +20,6 @@ Not all pack sizes may be marketed.
 Pre-filled pen (KwikPen), multi-dose
 
 Clear glass cartridge encased in a multi-dose pre-filled pen.
-
 Each pre-filled KwikPen contains 2.4 ml of solution for injection (4 doses of 0.6 ml).
 Each pen has excess volume for priming.
 However, attempting to inject any leftover medicinal product will result in an incomplete dose even though the pen still has medicinal product left in it.

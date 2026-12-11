@@ -21,6 +21,10 @@ Each KwikPen contains 4 doses.
 Dispose of the pen after 4 weekly doses.
 
 The instructions for using the KwikPen, included with the package leaflet, must be followed carefully.
+
+A small amount of Mounjaro solution for injection may remain in the KwikPen after all 4 doses have been correctly given.
+Patients should be instructed not to try to use the remaining Mounjaro solution for injection, but to properly discard the KwikPen.
+
 Disposal
 
 Any unused medicinal product or waste material should be disposed of in accordance with local requirements.

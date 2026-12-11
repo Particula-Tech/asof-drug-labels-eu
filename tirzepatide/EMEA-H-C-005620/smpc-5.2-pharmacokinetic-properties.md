@@ -11,7 +11,6 @@ Tirzepatide exposure increases in a dose proportional manner.
 Similar exposure was achieved with subcutaneous administration of tirzepatide in the abdomen, thigh, or upper arm.
 
 Absolute bioavailability of subcutaneous tirzepatide was 80 %.
-
 Distribution
 
 The mean apparent steady-state volume of distribution of tirzepatide following subcutaneous administration in patients with type 2 diabetes is approximately 10.3 L, and 9.7 L in patients with obesity.
@@ -30,6 +29,7 @@ The apparent population mean clearance of tirzepatide is approximately 0.06 L/h 
 Tirzepatide is eliminated by metabolism.
 The primary excretion routes of tirzepatide metabolites are via urine and faeces.
 Intact tirzepatide is not observed in urine or faeces.
+
 Special populations
 
 Age, gender, race, ethnicity, body weight

@@ -1,7 +1,6 @@
 # 5.3 Preclinical safety data
 
 Non-clinical data reveal no special hazards for humans based on conventional studies of safety pharmacology or repeat-dose toxicity or genotoxicity.
-
 A 2-year carcinogenicity study was conducted with tirzepatide in male and female rats at doses of 0.15, 0.50, and 1.5 mg/kg (0.12, 0.36, and 1.02-fold the maximum recommended human dose (MRHD) based on AUC) administered by subcutaneous injection twice weekly.
 Tirzepatide caused an increase in thyroid C-cell tumours (adenomas and carcinomas) at all doses compared to controls.
 The human relevance of these findings is unknown.

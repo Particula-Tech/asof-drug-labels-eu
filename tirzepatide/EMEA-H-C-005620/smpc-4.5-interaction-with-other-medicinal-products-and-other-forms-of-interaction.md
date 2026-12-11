@@ -18,9 +18,10 @@ No dose adjustment of paracetamol is necessary when administered with tirzepatid
 
 Oral contraceptives
 
-Administration of a combination oral contraceptive (0.035 mg ethinyl estradiol plus 0.25 mg norgestimate, a prodrug of norelgestromin) in the presence of a single dose of tirzepatide (5 mg) resulted in a reduction of oral contraceptive Cmax and area under the curve (AUC).
+Administration of a combination oral contraceptive (0.035 mg ethinyl estradiol plus 0.25 mg norgestimate, a prodrug of norelgestromin) in the presence of a single dose of tirzepatide (5 mg) resulted in a reduction of oral contraceptive Cmax and area under the curve (AUC) in healthy females.
 Ethinyl estradiol Cmax was reduced by 59 % and AUC by 20 % with a delay in tmax of 4 hours.
 Norelgestromin Cmax was reduced by 55 % and AUC by 23 % with a delay in tmax of 4.5 hours.
 Norgestimate Cmax was reduced by 66 %, and AUC by 20 % with a delay in tmax of 2.5 hours.
-This reduction in exposure after a single dose of tirzepatide is not considered clinically relevant.
-No dose adjustment of oral contraceptives is required.
+
+There is limited information about the effect of tirzepatide on the pharmacokinetics and efficacy of oral contraceptives in women with obesity, overweight and type 2 diabetes mellitus.
+Women using an oral contraceptive are advised to add a barrier method of contraception for 4 weeks after initiation of tirzepatide treatment and for 4 weeks after each dose escalation, or to switch to a non-oral method of contraception.

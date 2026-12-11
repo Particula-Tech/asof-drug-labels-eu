@@ -2,7 +2,7 @@
 
 Women of childbearing potential
 
-Women of childbearing potential are recommended to use contraception when treated with tirzepatide.
+Women of childbearing potential are recommended to use contraception when treated with tirzepatide (for advice on contraceptive methods, see section 4.5).
 
 Pregnancy
 
@@ -14,10 +14,10 @@ Tirzepatide should be discontinued at least 1 month before a planned pregnancy d
 
 Breast-feeding
 
-It is unknown whether tirzepatide is excreted in human milk.
-A risk to the newborn/infant cannot be excluded.
-
-A decision must be made whether to discontinue breast-feeding or to discontinue/abstain from tirzepatide therapy taking into account the benefit of breast-feeding for the child and the benefit of therapy for the woman.
+Following a single 5 mg dose, the concentration of tirzepatide in breast milk was found to be undetectable to very low compared to plasma concentrations.
+As tirzepatide is an amino acid sequence, any low amount present in breast milk is expected to be degraded and not orally absorbed as intact drug by the breastfed infant.
+It is not known whether the reduced maternal food intake caused by tirzepatide affects composition or nutrient content of the breast milk.
+Overall, tirzepatide could be considered for use during breast-feeding.
 
 Fertility
 

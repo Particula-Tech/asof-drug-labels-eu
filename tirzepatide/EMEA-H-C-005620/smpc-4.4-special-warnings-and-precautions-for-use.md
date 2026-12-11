@@ -29,12 +29,14 @@ Tirzepatide has not been studied in patients with severe gastrointestinal diseas
 
 Diabetic retinopathy
 
-Tirzepatide has not been studied in patients with non-proliferative diabetic retinopathy requiring acute therapy, proliferative diabetic retinopathy or diabetic macular oedema, and should be used with caution in these patients with appropriate monitoring.
+Rapid improvement in glucose control has been associated with a temporary worsening of diabetic retinopathy.
+Patients with diabetic retinopathy should be monitored closely and treated according to clinical guidelines.
 
 Aspiration in association with general anaesthesia or deep sedation
 
 Cases of pulmonary aspiration have been reported in patients receiving GLP-1 receptor agonists undergoing general anaesthesia or deep sedation.
 Therefore, the increased risk of residual gastric content due to delayed gastric emptying (see section 4.8) should be considered prior to performing procedures with general anaesthesia or deep sedation.
+
 Sodium content
 
 This medicinal product contains less than 1 mmol sodium (23 mg) per dose, that is to say essentially ‘sodium-free’.

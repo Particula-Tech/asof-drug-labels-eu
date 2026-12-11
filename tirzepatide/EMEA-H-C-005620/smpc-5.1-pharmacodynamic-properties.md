@@ -19,6 +19,7 @@ In human adipocytes cultured in vitro, tirzepatide acts on GIP receptors to regu
 Glycaemic control
 
 Tirzepatide improves glycaemic control by lowering fasting and postprandial glucose concentrations in patients with type 2 diabetes through several mechanisms.
+
 Appetite regulation and energy metabolism
 
 Tirzepatide lowers body weight and body fat mass.
@@ -38,7 +39,6 @@ It enhances first- and second-phase insulin secretion in a glucose dependent man
 In a hyperglycaemic clamp study in adult patients with type 2 diabetes, tirzepatide was compared to placebo and the selective GLP-1 receptor agonist semaglutide 1 mg for insulin secretion.
 Tirzepatide 15 mg enhanced the first and second-phase insulin secretion rate by 466 % and 302 % from baseline, respectively.
 There was no change in first- and second-phase insulin secretion rate for placebo.
-
 Insulin sensitivity
 
 Tirzepatide improves insulin sensitivity.
@@ -58,16 +58,26 @@ Gastric emptying
 Tirzepatide delays gastric emptying which may slow post meal glucose absorption and can lead to a beneficial effect on postprandial glycaemia.
 Tirzepatide induced delay in gastric emptying diminishes over time.
 
+Effect on cardiac structure
+
+In a cardiac magnetic resonance imaging substudy in patients with HFpEF and obesity, a reduction in left ventricular (LV) mass and paracardial fat was observed with tirzepatide treatment.
+
 Clinical efficacy and safety
 
 Type 2 diabetes mellitus in adults
 
-The safety and efficacy of tirzepatide were evaluated in five global randomised, controlled, phase 3 studies (SURPASS 1-5) assessing glycaemic control as the primary objective.
+Improvement of glycaemic control, reduction of cardiovascular morbidity and mortality, weight loss, and preservation of kidney function are integral parts of the treatment of type 2 diabetes.
+
+The safety and efficacy of tirzepatide were evaluated in five global randomised, controlled, phase 3 studies (SURPASS 1-5) assessing glycaemic control as the primary objective, and the cardiovascular outcome study (SURPASS-CVOT), which included a total of 19 557 patients with type 2 diabetes mellitus (10 846 treated with tirzepatide).
+
+SURPASS 1-5
+
 The studies involved 6 263 treated patients with type 2 diabetes (4 199 treated with tirzepatide).
 The secondary objectives included body weight, percentage of patients achieving weight reduction targets, fasting serum glucose (FSG) and percentage of patients reaching target HbA1c.
 All five phase 3 studies assessed tirzepatide 5 mg, 10 mg and 15 mg.
 All patients treated with tirzepatide started with 2.5 mg for 4 weeks.
 Then the dose of tirzepatide was increased by 2.5 mg every 4 weeks until they reached their assigned dose.
+
 Across all studies, treatment with tirzepatide demonstrated sustained, statistically significant and clinically meaningful reductions from baseline in HbA1c as the primary objective compared to either placebo or active control treatment (semaglutide, insulin degludec and insulin glargine) for up to 1 year.
 In 1 study these effects were sustained for up to 2 years.
 Statistically significant and clinically meaningful reductions from baseline in body weight were also demonstrated.
@@ -337,11 +347,63 @@ SURPASS-PEDS: Results at week 30
 Figure 6.
 Mean HbA1c (%) and change in BMI (%) from baseline to week 30
 
+SURPASS-CVOT - Cardiovascular Outcomes Trial in Adults with Type 2 Diabetes Mellitus and Cardiovascular Disease
+
+In a randomized, double-blind, active comparator controlled cardiovascular outcome study (SURPASS-CVOT), a total of 13 299 adult patients with inadequately controlled type 2 diabetes mellitus and established cardiovascular disease (history of myocardial infarction, coronary revascularisation, stroke, carotid revascularisation, or peripheral arterial disease) were randomised to once weekly tirzepatide maximum tolerated dose (MTD) up to 15 mg versus once weekly dulaglutide 1.5 mg.
+The primary endpoint was time from randomisation to first occurrence of a composite of major adverse cardiovascular events (MACE): cardiovascular death, myocardial infarction or stroke.
+The median follow-up time was 4.0 years.
+In total, 99.0 % of the patients completed the trial and the vital status was known for 99.7 % of the patients.
+At baseline, patients had a mean age of 64.1 years, and 29.0 % were women.
+Mean BMI was 32.6 kg/m2.
+The mean duration of type 2 diabetes mellitus was 14.7 years, and the mean HbA1c was 8.4 %.
+The percentage of patients with high or very high risk for progression of chronic kidney disease (CKD) in the study was 23 %.
+
+Tirzepatide was non-inferior to dulaglutide for reducing the occurrence of MACE with a hazard ratio of 0.92 (95.3 % CI: 0.83, 1.01; the non-inferiority margin had been set to 1.05) (see Figure 7 and 8).
+This result demonstrated the benefit of cardiovascular risk reduction with tirzepatide.
+
+15
+14
+13
+12
+11
+10
+9 Dulaglutide
+8
+7 Mounjaro 6
+5
+4 95.3% CI: (0.83, 1.01)HR: 0.92
+3
+2
+1
+0
+
+0 26 52 78 104 130 156 182 208 234 260
+
+Time from Randomization (Weeks)
+Number of patients at risk
+
+Mounjaro 6586 6433 6309 6167 6029 5907 5703 5307 3305 803 0
+Dulaglutide 6579 6421 6267 6125 5954 5822 5618 5249 3226 777 0
+
+Superiority of tirzepatide to dulaglutide, which was defined as the second step in the graphical testing approach, was not achieved.
+
+Figure 7.
+Kaplan-Meier plot of time to first occurrence of the composite MACE outcome: cardiovascular death, myocardial infarction or stroke.
+
+Figure 8.
+Treatment effect for first MACE and all cause death
+Consistent results were observed for patients with or without concomitant use of SGLT2i.
+
+At month 36, a significantly smaller reduction in eGFR in participants with high or very-high risk for CKD was observed in the tirzepatide treatment group (-4.50 mL/min/1.73 m²) compared with the dulaglutide treatment group (-8.40 mL/min/1.73 m²).
+The estimated difference was
+3.90 mL/min/1.73 m² (95 % CI: 2.90 to 5.00), demonstrating a clinically meaningful slower progression in eGFR decline for the tirzepatide group compared to dulaglutide.
+
 Weight management
 
 The efficacy and safety of tirzepatide for weight management, in combination with a reduced calorie intake and increased physical activity, in patients with obesity (BMI ≥ 30 kg/m2), or overweight
 (BMI ≥ 27 kg/m2 to < 30 kg/m2) and at least one weight-related comorbidity (such as treated or untreated dyslipidaemia, hypertension, obstructive sleep apnoea, or cardiovascular disease), and with prediabetes or normoglycaemia, but without type 2 diabetes mellitus, were evaluated in three randomised double-blinded, placebo-controlled phase 3 studies (SURMOUNT-1, SURMOUNT-3, SURMOUNT-4).
 A total of 3 900 adult patients (2 518 randomised to tirzepatide) were included in these studies.
+
 Treatment with tirzepatide demonstrated clinically meaningful and sustained weight reduction compared with placebo.
 Furthermore, a higher percentage of patients achieved ≥ 5 %, ≥ 10 %, ≥ 15 % and ≥ 20 % weight loss with tirzepatide compared with placebo.
 
@@ -406,7 +468,7 @@ Time (Weeks)
 
 MOUNJARO 5mg MOUNJARO 10mg MOUNJARO 15mg Placebo
 
-Figure 7.
+Figure 9.
 Mean change in body weight (%) from baseline to week 72
 
 In SURMOUNT-1, pooled doses of tirzepatide 5 mg, 10 mg, and 15 mg led to a significant improvement compared to placebo in systolic blood pressure (-8.1 mmHg vs. -1.3 mmHg), triglycerides (-27.6 % vs. -6.3 %), non-HDL-C (-11.3 % vs. -1.8 %), HDL-C (7.9 % vs. 0.3 %), and fasting insulin (-46.9 % vs. -9.7 %).
@@ -448,7 +510,7 @@ Time (Weeks)
 
 MOUNJARO 5mg MOUNJARO 10mg MOUNJARO 15mg Placebo
 
-Figure 8.
+Figure 10.
 Mean change in body weight (%) from baseline to week 176 (patients with prediabetes at baseline)
 
 Among the patients in SURMOUNT-1 with prediabetes at baseline (N = 1032), 95.3 % of patients treated with tirzepatide reverted to normoglycaemia at week 72, as compared with 61.9 % of patients in the placebo group.
@@ -457,7 +519,7 @@ At the end of 176 weeks, 94.5 % of patients treated with tirzepatide reverted to
 SURMOUNT-2
 
 In a 72 week double-blind placebo-controlled study, 938 adult patients with obesity (BMI ≥ 30 kg/m2) or with overweight (BMI ≥ 27 kg/m2 to < 30 kg/m2) and type 2 diabetes, were randomised to tirzepatide 10 mg or 15 mg once weekly or placebo.
-Patients included in the trial had HbA1c 7-10 % and were treated with either diet and exercise alone, or with one or more oral anti-hyperglycaemic agent .
+Patients included in the trial had HbA1c 7-10 % and were treated with either diet and exercise alone, or with one or more oral anti-hyperglycaemic agent.
 All patients were counselled on a reduced calorie diet and increased physical activity throughout the trial.
 Patients had a mean age of 54 years and 51 % were women.
 Mean BMI at baseline was 36.1 kg/m2.
@@ -528,7 +590,7 @@ Time (Weeks)
 
 MOUNJARO 10mg MOUNJARO 15mg Placebo
 
-Figure 9.
+Figure 11.
 Mean change in body weight (%) from baseline to week 72
 
 In SURMOUNT-2, pooled doses of tirzepatide 10 mg and 15 mg led to a significant improvement compared to placebo in systolic blood pressure (-7.2 mmHg vs. -1.0 mmHg), triglycerides (-28.6 % vs. -5.8 %), non-HDL-C (-6.6 % vs. 2.3 %), and HDL-C (8.2 % vs. 1.1 %).
@@ -593,7 +655,7 @@ Week Relative to Randomization
 
 Lead-in lifestyle MOUNJARO MTD Placebo
 
-Figure 10.
+Figure 12.
 Mean change in body weight (%) from Week -12 to week 72
 
 SURMOUNT-4
@@ -608,8 +670,8 @@ At randomisation (week 36), patients had a mean age of 49 years and 71 % were wo
 Mean body weight at randomisation was 85.2 kg and mean BMI was 30.5 kg/m2.
 
 Patients who continued treatment with tirzepatide for an additional 52 weeks (up to 88 weeks in total) maintained and experienced further weigh loss after the initial weight reduction achieved during the 36 week lead-in phase.
-The weight reduction was superior and clinically meaningful compared to the placebo group, in which a substantial regain of body weight lost during the lead-in phase was observed (see Table 12 and Figure 11).
-Nevertheless, the observed mean body weight for placebo-treated patients was lower at week 88 than at the start of the lead-in phase (see Figure 11).
+The weight reduction was superior and clinically meaningful compared to the placebo group, in which a substantial regain of body weight lost during the lead-in phase was observed (see Table 12 and Figure 13).
+Nevertheless, the observed mean body weight for placebo-treated patients was lower at week 88 than at the start of the lead-in phase (see Figure 13).
 Table 12.
 SURMOUNT-4: Results at week 88
 
@@ -658,7 +720,7 @@ Time (Weeks)
 
 MOUNJARO Lead-in MOUNJARO MTD Placebo
 
-Figure 11.
+Figure 13.
 Mean change in body weight (%) from baseline (Week 0) to week 88
 
 Risk of weight regain to > 95 % of study baseline (Week 0) weight at week 88
@@ -684,7 +746,6 @@ Changes in body composition were evaluated in a sub-study in SURMOUNT-1 using du
 The results of the DEXA assessment showed that treatment with tirzepatide was accompanied by greater reduction in fat mass than in lean body mass leading to an improvement in body composition compared to placebo after 72 weeks.
 Furthermore, this reduction in total fat mass was accompanied by a reduction in visceral fat.
 These results suggest that most of the total weight loss was attributable to a reduction in fat tissue, including visceral fat.
-
 Improvement in physical functioning
 
 Patients with obesity or overweight without diabetes who received tirzepatide showed small improvements in health-related quality of life, including physical functioning.
@@ -751,6 +812,93 @@ SURMOUNT-OSA, Study 1 and Study 2: Results at week 52
 a Analysed using log transformed data.
 b Blood pressure was assessed at Week 48 because PAP withdrawal at Week 52 may confound blood pressure assessment.
 
+Heart failure with preserved ejection fraction
+
+The efficacy and safety of tirzepatide for the treatment of chronic heart failure (New York Heart Association [NYHA] II-IV) with left ventricular ejection fraction ≥50% were evaluated in a randomized, double-blinded, placebo-controlled phase 3 study (SUMMIT) including 731 adults with obesity (364 randomized to tirzepatide treatment).
+The dual primary endpoints were the composite of adjudication-confirmed cardiovascular death or heart failure events, analyzed as time to first event, and the change from baseline to week 52 in the Kansas City Cardiomyopathy Questionnaire Clinical Summary Score (KCCQ-CSS).
+Patients were treated with the MTD up to 15 mg of tirzepatide or placebo, once weekly, and followed for a median duration of 104 weeks.
+
+Patients had a mean age of 65.2 years, 21.0 % were 75 years of age or older, and 53.8 % were women.
+At randomization, 72.5 % of patients were classified as NYHA Class II, 27.5 % as Class III/IV, and 48.2 % had T2DM.
+Mean BMI at baseline was 38.2 kg/m2, and median eGFR was
+62.0 mL/min/1.73 m2.
+Baseline heart failure therapy included renin-angiotensin-system inhibitors (80.4 %), diuretics (73.6 %), beta blockers (69.5 %), mineralocorticoid receptor antagonists (35.0 %), and 17.2 % used SGLT2i.
+
+Tirzepatide demonstrated superiority compared with placebo in reducing the risk of worsening heart failure assessed as the composite of cardiovascular death or heart failure event, defined as heart failure hospitalization, urgent heart failure visits, or oral diuretic intensification for worsening heart failure (see Figure 14 and Table 14).
+
+HR(95% CI) p-value
+MOUNJARO MTD 0.622(0.409, 0.946) 0.026
+Placebo
+15
+10
+5
+0
+0 8 16 24 32 40 48 56 64 72 80 88 96 104 112 120 128 136
+Time from Randomization (Week)
+# Participants at Risk
+MOUNJARO MTD 364 359 349 344 340 338 333 284 275 251 228 220 196 167 146 105 82 46
+Placebo 367 361 349 339 332 328 318 268 259 240 219 215 195 165 145 94 73 45
+Cumulative # Participants w ith Events
+MOUNJARO MTD 0 5 11 18 18 20 24 26 29 29 30 33 34 36 36 36 36 36
+Placebo 0 5 11 18 23 27 35 42 43 45 47 48 48 50 53 55 56 56
+
+Figure 14: Time-to-first event analysis for the composite of adjudication-confirmed cardiovascular death or heart failure events over a median follow up of 104 weeks
+
+Table 14.
+SUMMIT: The composite and its components over a median follow up of 104 weeks
+
+|  | Tirzepatide MTD | Placebo |
+| --- | --- | --- |
+| ITT population (n) | 364 | 367 |
+| Composite of adjudication-confirmed cardiovascular death or heart failure eventa, n (%) | 36 (9.9) | 56 (15.3) |
+| Hazard ratio vs placebo (95% CI) | 0.62 (0.41, 0.95) | - |
+| p-value for superiority | 0.026 | - |
+| Cardiovascular death, n (%) | 10 (2.7) | 5 (1.4) |
+| Hazard ratio vs placebo (95% CI) | 1.99 (0.68, 5.81) | - |
+| Heart failure eventa, n (%) | 29 (8.0) | 52 (14.2) |
+| Hazard ratio vs placebo (95% CI) | 0.54 (0.34, 0.85) | - |
+| Hospitalization for heart failure, n (%) | 12 (3.3) | 26 (7.1) |
+| Hazard ratio vs placebo (95% CI) | 0.44 (0.22, 0.87) | - |
+| Urgent visit for heart failure, n (%) | 5 (1.4) | 12 (3.3) |
+| Hazard ratio vs placebo (95% CI) | 0.41 (0.14, 1.16) | - |
+| ODI for worsening heart failure, n (%) | 17 (4.7) | 21 (5.7) |
+| Hazard ratio vs placebo (95% CI) | 0.80 (0.42, 1.52) | - |
+
+a Heart failure events were defined as heart failure hospitalization, urgent visit for heart failure or oral diuretic intensification (ODI) for worsening heart failure.
+Based on time-to-first event analysis for all randomized patients regardless of adherence to the study drug; a patient may be counted in multiple components.
+
+Tirzepatide treatment resulted in a statistically significant improvement in heart failure symptoms and physical limitations compared with placebo, as assessed by the KCCQ-CSS.
+Treatment with tirzepatide also significantly improved exercise capacity compared with placebo, as assessed by the 6-minute walk distance (6MWD) (see Table 15).
+Table 15.
+SUMMIT: Results at week 52
+
+|  | Tirzepatide MTD | Placebo |
+| --- | --- | --- |
+| ITT population (n) | 364 | 367 |
+| KCCQ-CSS (points) |  |  |
+| Baseline mean | 54.2 | 53.0 |
+| LS mean change from baseline | 24.8 | 15.0 |
+| Difference from placebo [95% CI] | 9.8** [7.1, 12.5] | - |
+| Patients (%) experiencing meaningful change1 | 56.6## | 38.7 |
+| 6MWD (metres) |  |  |
+| Baseline mean | 309.4 | 303.9 |
+| LS mean change from baseline | 38.2 | 7.9 |
+| Difference from placebo [95% CI] | 30.3** [20.3, 40.3] | - |
+| Patients (%) experiencing meaningful change2 | 59.9## | 30.4 |
+| Body Weight (kg) |  |  |
+| Baseline mean | 103.1 | 103.3 |
+| LS mean % change from baseline | -15.7 | -2.2 |
+| % Difference from placebo [95% CI] | -13.5** [-14.6, -12.4] | - |
+| hsCRP (mg/L) |  |  |
+| Baseline mean | 5.5 | 5.6 |
+| % Change from baseline | -43.4 | -3.5 |
+| % Difference from placebo [95% CI] | -41.4** [-49.5, -31.9] | - |
+
+** p < 0.001 versus placebo, adjusted for multiplicity.
+## p < 0.001 versus placebo, not adjusted for multiplicity.
+1 Meaningful within patient change threshold of ≥20 points improvement.
+2 Meaningful within patient change threshold of ≥25 metres improvement.
+
 Cardiovascular evaluation
 
 Cardiovascular (CV) risk was assessed via a meta-analysis of patients with at least one adjudication confirmed major adverse cardiovascular event (MACE).
@@ -762,12 +910,15 @@ An additional analysis was conducted specifically for the SURPASS-4 study that e
 A total of 109 patients (tirzepatide: 47 [n = 995]; insulin glargine:
 62 [n = 1 000]) experienced at least one adjudication confirmed MACE-4: The results showed that tirzepatide was not associated with excess risk for CV events compared with insulin glargine
 (HR: 0.74; CI: 0.51 to 1.08).
+In SURPASS-CVOT of patients with type 2 diabetes mellitus and established cardiovascular disease, a total of 1 663 patients (tirzepatide: 801 [n = 6 586]; dulaglutide: 862 [n = 6 579]) experienced at least one adjudication confirmed MACE-3 including CV death, myocardial infarction, and stroke.
+The results showed tirzepatide was non-inferior to dulaglutide for reducing the occurrence of MACE-3 (HR: 0.92; CI: 0.83 to 1.01).
 
 In 3 placebo-controlled weight management phase 3 studies (SURMOUNT 1-3), a total of 27 participants experienced at least one adjudication confirmed MACE (TZP: 17 (n = 2 806); placebo: 10 (n = 1 250)); the event rate was similar across placebo and tirzepatide.
 
 Blood pressure
 In the placebo-controlled phase 3 studies in adult patients with T2DM, treatment with tirzepatide resulted in a mean decrease in systolic and diastolic blood pressure of 6 to 9 mmHg and 3 to 4 mmHg, respectively.
 There was a mean decrease in systolic and diastolic blood pressure of 2 mmHg each in placebo treated patients.
+In SURPASS-CVOT, treatment with tirzepatide resulted in a maximum mean decrease in systolic and diastolic blood pressure of 9 mmHg and 3 mmHg, respectively.
 
 In 3 placebo-controlled weight management phase 3 studies (SURMOUNT 1-3), treatment with tirzepatide resulted in a mean decrease in systolic and diastolic blood pressure of 7 mmHg and 4 mmHg, respectively.
 There was a mean decrease in systolic and diastolic blood pressure of
@@ -775,6 +926,9 @@ There was a mean decrease in systolic and diastolic blood pressure of
 
 In two placebo-controlled OSA phase 3 studies with pooled safety analysis, treatment with tirzepatide resulted in a mean decrease in systolic and diastolic blood pressure of 9.0 mmHg and 3.8 mmHg, respectively, at Week 52.
 There was a mean decrease in systolic and diastolic blood pressure of 2.5 mmHg and 1.0 mmHg, respectively, in placebo treated patients at Week 52.
+
+In a placebo-controlled HFpEF phase 3 study, treatment with tirzepatide resulted in a mean decrease in systolic and diastolic blood pressure of 4 mmHg and 1 mmHg, respectively.
+Mean changes in systolic and diastolic blood pressure were <1 mmHg in placebo-treated patients.
 
 Other information
 
@@ -794,16 +948,18 @@ Across SURPASS-1 to -5 trials, tirzepatide 5 mg, 10 mg and 15 mg resulted in red
 
 In the 40 week trial versus semaglutide 1 mg, tirzepatide 5 mg, 10 mg and 15 mg resulted in 19 %,
 24 % and 25 % reduction in serum triglycerides levels respectively compared to 12 % reduction with semaglutide 1 mg.
-
 In the 72 week placebo-controlled phase 3 study in patients with obesity or overweight without T2DM (SURMOUNT-1), treatment with tirzepatide 5 mg, 10 mg, and 15 mg resulted in 24 %, 27 % and 31 % reduction in serum triglyceride levels respectively compared to 6 % reduction with placebo.
 
 In the 72 week placebo-controlled phase 3 study in patients with obesity or overweight with T2DM (SURMOUNT-2), treatment with tirzepatide 10 mg and 15 mg resulted in 27 % and 31 % reduction in serum triglyceride levels respectively compared to 6 % reduction with placebo.
+
+In SURPASS-CVOT, treatment with tirzepatide MTD at month 24 resulted in 27% reduction in serum triglyceride levels compared to 11 % reduction with dulaglutide.
 
 Proportion of patients reaching HbA1c < 5.7 % without clinically significant hypoglycaemia
 
 In the 4 studies where tirzepatide was not combined with basal insulin (SURPASS-1 to -4), 93.6 % to 100 % of patients who achieved a normal glycaemia of HbA1c < 5.7 % (≤ 39 mmol/mol), at the primary endpoint visit with tirzepatide treatment did so without clinically significant hypoglycaemia.
 In Study SURPASS-5, 85.9 % of patients treated with tirzepatide who reached HbA1c < 5.7 %
 (≤ 39 mmol/mol) did so without clinically significant hypoglycaemia.
+
 Special populations
 
 The efficacy of tirzepatide for the treatment of T2DM was not impacted by age, gender, race, ethnicity, region, or by baseline BMI, HbA1c, diabetes duration and level of renal function impairment.
@@ -811,6 +967,8 @@ The efficacy of tirzepatide for the treatment of T2DM was not impacted by age, g
 The efficacy of tirzepatide for weight management was not impacted by age, gender, race, ethnicity, region, baseline BMI, and presence or absence of prediabetes.
 
 The efficacy of tirzepatide for the treatment of moderate to severe OSA in patients with obesity was not impacted by age, sex, ethnicity, baseline BMI, or baseline OSA severity.
+
+The efficacy of tirzepatide for the treatment of HFpEF in patients with obesity was not impacted by age, gender, race, ethnicity, region, or by baseline BMI, NYHA class, NT-proBNP levels, renal function, use of SGLT2i, and presence or absence of T2DM.
 
 Paediatric population
 
