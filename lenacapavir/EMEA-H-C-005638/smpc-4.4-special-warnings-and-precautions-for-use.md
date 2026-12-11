@@ -13,7 +13,6 @@ These concentrations may affect the exposures of other medicinal products (i.e. 
 These concentrations are not expected to affect the exposures of other antiretroviral agents that are initiated after discontinuation of Sunlenca.
 
 Immune Reconstitution Inflammatory Syndrome
-
 In patients with HIV with severe immune deficiency at the time of institution of combination antiretroviral therapy (CART), an inflammatory reaction to asymptomatic or residual opportunistic pathogens may arise and cause serious clinical conditions, or aggravation of symptoms.
 Typically, such reactions have been observed within the first few weeks or months of initiation of CART.
 Relevant examples include cytomegalovirus retinitis, generalised and/or focal mycobacterial infections, and Pneumocystis jirovecii pneumonia.
@@ -24,7 +23,7 @@ Autoimmune disorders (such as Graves’ disease and autoimmune hepatitis) have a
 Injection Site Reactions
 
 Injection Site Reactions with Improper Administration
-Improper administration (intradermal injection) has been associated with serious injection site reactions, including necrosis and ulcer.
+Improper administration (intradermal injection) of lenacapavir has been associated with serious injection site reactions, including necrosis and ulcer.
 Sunlenca injections must only be administered subcutaneously (see section 4.2).
 
 Slow or non-resolving injection site nodules and indurations

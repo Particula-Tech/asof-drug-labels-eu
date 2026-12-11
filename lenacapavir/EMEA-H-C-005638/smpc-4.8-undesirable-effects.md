@@ -5,10 +5,10 @@ Summary of the safety profile
 The most common adverse reactions in heavily treatment-experienced adult participants with HIV were ISRs (76%) and nausea (6%).
 
 Tabulated list of adverse reactions
-A tabulated list of adverse reactions is presented in Table 3.
-Frequencies are defined as very common (≥1/10), common (≥1/100 to <1/10), uncommon (≥1/1,000 to <1/100), rare (≥1/10,000 to <1/1,000), very rare (<1/10,000), and not known (cannot be estimated from the available data).
 
-Table 3: Tabulated list of adverse reactions
+A tabulated list of adverse reactions is presented in Table 4.
+Frequencies are defined as very common (≥1/10), common (≥1/100 to <1/10), uncommon (≥1/1,000 to <1/100), rare (≥1/10,000 to <1/1,000), very rare (<1/10,000), and not known (frequency cannot be estimated from the available data).
+Table 4: Tabulated list of adverse reactions
 
 | Frequencya | Adverse reaction |
 | --- | --- |

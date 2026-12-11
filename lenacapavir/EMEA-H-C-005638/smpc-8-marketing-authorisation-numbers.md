@@ -5,3 +5,4 @@ EU/1/22/1671/002
 [Sunlenca 300 mg film-coated tablets]
 
 EU/1/22/1671/001
+EU/1/22/1671/004

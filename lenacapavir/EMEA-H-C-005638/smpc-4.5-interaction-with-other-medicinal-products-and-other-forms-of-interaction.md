@@ -16,14 +16,16 @@ Lenacapavir is a moderate inhibitor of CYP3A and a P-gp inhibitor.
 Caution is advised if Sunlenca is co-administered with a sensitive CYP3A and/or P-gp substrate with a narrow therapeutic index.
 Lenacapavir is not a clinically meaningful inhibitor of BCRP and does not inhibit OATP.
 
-Table 2: Interactions between Sunlenca and other medicinal products
+Clinical drug interaction data for lenacapavir as victim are from studies with oral lenacapavir.
+Clinical drug interaction data for subcutaneous lenacapavir are not available.
+
+Table 3: Interactions between Sunlenca and other medicinal products
 
 | Medicinal product by therapeutic areas | Effects on concentrations. Mean percent change in AUC, Cmax | Recommendation concerning co-administration with Sunlenca |
 | --- | --- | --- |
 | ANTIMYCOBACTERIALS |  |  |
 | Rifampicina,b,c (600 mg once daily) | Lenacapavir: AUC: ↓84% Cmax: ↓55% | Co-administration is contraindicated (see section 4.3). |
-| Rifabutin | Interaction not studied. | Co-administration is not recommended (see section 4.4). |
-|  | Co-administration of rifabutin may decrease lenacapavir plasma concentrations, which may result in loss of therapeutic effect and development of resistance. |  |
+| Rifabutin | Interaction not studied. Co-administration of rifabutin may decrease lenacapavir plasma concentrations, which may result in loss of therapeutic effect and development of resistance. | Co-administration is not recommended (see section 4.4). |
 | ANTICONVULSANTS |  |  |
 | Carbamazepine Phenytoin | Interaction not studied. Co-administration of carbamazepine, oxcarbazepine, phenobarbital, or phenytoin with lenacapavir may decrease lenacapavir plasma concentrations, which may result in loss of therapeutic effect and development of resistance. | Co-administration is contraindicated (see section 4.3). |
 | Oxcarbazepine Phenobarbital |  | Co-administration is not recommended (see section 4.4). Alternative anticonvulsants should be considered. |
@@ -61,10 +63,12 @@ Table 2: Interactions between Sunlenca and other medicinal products
 | Itraconazole Ketoconazole | Interaction not studied. Plasma concentration of lenacapavir may be increased when co-administered with itraconazole or ketoconazole. |  |
 | H2-RECEPTOR ANTAGONISTS |  |  |
 | Famotidinea,b (40 mg once daily, 2 hours before lenacapavir) | Famotidine: AUC:↑ 28% Cmax:↔ | No dose adjustment of famotidine is required. |
-| ORAL CONTRACEPTIVES |  |  |
-| Ethinylestradiol Progestins | Interaction not studied. Plasma concentrations of ethinylestradiol and progestins may be increased when co-administered with lenacapavir. | No dose adjustment of ethinylestradiol and progestins is required. |
-| GENDER AFFIRMING HORMONES |  |  |
-| 17β-estradiol Anti-androgens Progestogen Testosterone | Interaction not studied. Plasma concentrations of these medicinal products may be increased when co-administered with lenacapavir. | No dose adjustment of these gender affirming hormones is required. |
+| ORAL OR LONG-ACTING CONTRACEPTIVES |  |  |
+| Long-acting contraceptives: Medroxyprogesterone acetate Etonogestrel Norethisterone enanthate | Observed data does not indicate clinically relevant changes in the exposure of long-acting contraceptives. | No dose adjustment of oral or long-acting contraceptives is required. |
+| Oral contraceptives: Ethinylestradiol Progestins | Interaction not studied. Plasma concentrations of oral contraceptives may be increased when co-administered with lenacapavir. |  |
+| GENDER AFFIRMING HORMONES (feminising or masculinising) |  |  |
+| Estradiol Testosterone | Observed data does not indicate clinically relevant changes in the exposure of estradiol and testosterone. | No dose adjustment of these gender affirming hormones is required. |
+| Anti-androgens Progestogen | Interaction not studied. Plasma concentrations of these medicinal products may be increased when co-administered with lenacapavir. |  |
 
 a Fasted.
 b This study was conducted using lenacapavir 300 mg single dose administered orally.
@@ -80,9 +84,7 @@ k Tenofovir alafenamide is converted to tenofovir in vivo.
 l Evaluated as an OATP substrate.
 m Evaluated as an BCRP substrate.
 n Evaluated as a CYP3A substrate.
-
-- Major active metabolite of midazolam.
-
+o Major active metabolite of midazolam.
 p Evaluated as a strong inhibitor of CYP3A.
 q This study was conducted using voriconazole 400 mg loading dose twice daily for a day, followed by 200 mg maintenance dose twice daily.
 
@@ -107,7 +109,8 @@ q This study was conducted using voriconazole 400 mg loading dose twice daily fo
 | Ritonavir | Interaction not studied. Co-administation of ritonavir may increase lenacapavir plasma concentrations. |  |
 | Tenofovir alafenamided,i,j (25 mg) | Tenofovir alafenamide: AUC:↑ 32% Cmax:↑ 24% Tenofovirk: AUC:↑ 47% Cmax:↑ 23% | No dose adjustment of tenofovir alafenamide is required. |
 | ERGOT DERIVATIVES |  |  |
-| Dihydroergotamine Ergotamine | Interaction not studied. Plasma concentrations of these medicinal products may be increased when co-administered with lenacapavir. | Caution is warranted when dihydroergotamine or ergotamine, is co-administered with Sunlenca. |
+| Dihydroergotamine | Interaction not studied. | Caution is warranted when |
+| Ergotamine | Plasma concentrations of these medicinal products may be increased when co-administered with lenacapavir. | dihydroergotamine or ergotamine, is co-administered with Sunlenca. |
 | PHOSPHODIESTERASE-5 (PDE-5) INHIBITORS |  |  |
 | Sildenafil Tadalafil Vardenafil | Interaction not studied. Plasma concentration of PDE-5 inhibitors may be increased when co-administered with lenacapavir. | Use of PDE-5 inhibitors for pulmonary arterial hypertension: Co-administration with tadalafil is not recommended. Use of PDE-5 inhibitors for erectile dysfunction: Sildenafil: A starting dose of 25 mg is recommended. Vardenafil: No more than 5 mg in a 24-hour period. Tadalafil: • For use as needed: no more than 10 mg every 72 hours • For once daily use: dose not to exceed 2.5 mg |
 | CORTICOSTEROIDS (systemic) |  |  |
@@ -124,14 +127,15 @@ q This study was conducted using voriconazole 400 mg loading dose twice daily fo
 | Midazolamd,i,n (2.5 mg single dose; oral; 1 day after lenacapavir) | Midazolam: AUC: ↑ 308% Cmax: ↑ 116% 1-hydroxymidazolamo: AUC: ↓ 16% Cmax: ↓ 48% |  |
 | Triazolam | Interaction not studied. Plasma concentration of triazolam may be increased when co-administered with lenacapavir. |  |
 | ANTICOAGULANTS |  |  |
-| Direct Oral Anticoagulants (DOACs) | Interaction not studied. | Due to potential bleeding risk, dose adjustment of DOAC may be |
-| Rivaroxaban Dabigatran Edoxaban | Plasma concentration of DOAC may be increased when co-administered with lenacapavir. | required. Consult the Summary of Product Characteristics of the DOAC for further information on use in combination with moderate CYP3A inhibitors and/or P-gp inhibitors. |
+| Direct Oral Anticoagulants (DOACs) Rivaroxaban Dabigatran Edoxaban | Interaction not studied. Plasma concentration of DOAC may be increased when co-administered with lenacapavir. | Due to potential bleeding risk, dose adjustment of DOAC may be required. Consult the Summary of Product Characteristics of the DOAC for further information on use in combination with moderate CYP3A inhibitors and/or P-gp inhibitors. |
 | ANTIFUNGALS |  |  |
 | Voriconazolea,b,p,q (400 mg twice daily/200 mg twice daily) | Lenacapavir: AUC:↑ 41% Cmax:↔ | No dose adjustment of lenacapavir is required. |
 | Itraconazole Ketoconazole | Interaction not studied. Plasma concentration of lenacapavir may be increased when co-administered with itraconazole or ketoconazole. |  |
 | H2-RECEPTOR ANTAGONISTS |  |  |
 | Famotidinea,b (40 mg once daily, 2 hours before lenacapavir) | Famotidine: AUC:↑ 28% Cmax:↔ | No dose adjustment of famotidine is required. |
-| ORAL CONTRACEPTIVES |  |  |
-| Ethinylestradiol Progestins | Interaction not studied. Plasma concentrations of ethinylestradiol and progestins may be increased when co-administered with lenacapavir. | No dose adjustment of ethinylestradiol and progestins is required. |
-| GENDER AFFIRMING HORMONES |  |  |
-| 17β-estradiol Anti-androgens Progestogen Testosterone | Interaction not studied. Plasma concentrations of these medicinal products may be increased when co-administered with lenacapavir. | No dose adjustment of these gender affirming hormones is required. |
+| ORAL OR LONG-ACTING CONTRACEPTIVES |  |  |
+| Long-acting contraceptives: Medroxyprogesterone acetate Etonogestrel Norethisterone enanthate | Observed data does not indicate clinically relevant changes in the exposure of long-acting contraceptives. | No dose adjustment of oral or long-acting contraceptivesis required. |
+| Oral contraceptives: Ethinylestradiol Progestins | Interaction not studied. Plasma concentrations of oral contraceptives may be increased when co-administered with lenacapavir. |  |
+| GENDER AFFIRMING HORMONES (feminising or masculinising) |  |  |
+| Estradiol Testosterone | Observed data does not indicate clinically relevant changes in the exposure of estradiol and testosterone. | No dose adjustment of these gender affirming hormones is required. |
+| Anti-androgens Progestogen | Interaction not studied. Plasma concentrations of these medicinal products may be increased when co-administered with lenacapavir. |  |

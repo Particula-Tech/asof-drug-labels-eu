@@ -3,6 +3,7 @@
 Pharmacotherapeutic group: Antivirals for systemic use, other antivirals, ATC code: J05AX31
 
 Mechanism of action
+
 Lenacapavir is a multistage, selective inhibitor of HIV-1 capsid function that directly binds to the interface between capsid protein (CA) subunits.
 Lenacapavir inhibits HIV-1 replication by interfering with multiple, essential steps of the viral lifecycle, including capsid-mediated nuclear uptake of HIV-1 proviral DNA (by blocking nuclear import proteins binding to capsid), virus assembly and release (by interfering with Gag/Gag-Pol functioning, reducing production of CA subunits), and capsid core formation (by disrupting the rate of capsid subunit association, leading to malformed capsids).
 
@@ -37,7 +38,6 @@ Eight participants with virologic failure had emergent resistance substitutions 
 Phenotypic analyses indicated that the M66I and Q67K + K70H mutation patterns were associated with a decrease in lenacapavir susceptibility of 234-fold (median) and 167-fold, respectively, in comparison to WT.
 The Q67H + K70R + A105T or T107N resistance pattern was associated with an average 195-fold decrease in lenacapavir susceptibility compared to WT, and Q67H + K70R alone was associated with a 15-fold decrease in lenacapavir susceptibility compared to WT.
 The presence of mutations K70N + N74K was associated with a 289-fold decrease in lenacapavir susceptibility compared to WT, and the Q67Q/H mutation was associated with a 5.9-fold decrease in lenacapavir susceptibility compared to WT.
-
 Cross resistance
 The in vitro antiviral activity of lenacapavir was determined against a broad spectrum of HIV-1 site-directed mutants and patient-derived HIV-1 isolates with resistance to the 4 main classes of antiretroviral agents (NRTIs, NNRTIs, INSTIs and PIs; n = 58), as well as to viruses resistant to maturation inhibitors (n = 24), and to viruses resistant to the entry inhibitors (EI) class (fostemsavir, ibalizumab, maraviroc, and enfuvirtide; n = 42).
 These data indicated that lenacapavir remained fully active against all variants tested, thereby demonstrating a non-overlapping resistance profile.
@@ -65,29 +65,30 @@ In the 14-day functional monotherapy period, participants in Cohort 1 were rando
 After the functional monotherapy period, participants who had received Sunlenca continued on Sunlenca along with an OBR; Participants who had received placebo during this period initiated Sunlenca along with an OBR.
 
 The majority of participants in Cohort 1 were male (72%), White (46%) or Black (46%), and between 24 and 71 years of age (mean [SD]: 52 [11.2] years).
-At baseline, median viral load and CD4+ cell counts were 4.5 log10 copies/mL (range 2.33 to 5.40) and 127 cells/mm3 (range 6 to 827), respectively.
+At baseline, median viral load and CD4+ cell counts were 4.50 log10 copies/mL (range 2.33 to 5.40) and 127 cells/mm3 (range 6 to 827), respectively.
 The majority (53%) of participants had no fully active agents within their initial failing regimen.
 
 Participants in Cohort 2 initiated Sunlenca and an OBR on Day 1.
 
 The majority of participants in Cohort 2 were male (78%), White (36%), Black (31%) or Asian (33%), and between 23 and 78 years of age (mean [SD]: 48 [13.7] years).
-At baseline, median viral load and CD4+ cell counts were 4.5 log10 copies/mL (range 1.28 to 5.70) and 195 cells/mm3 (range 3 to 1296), respectively.
+At baseline, median viral load and CD4+ cell counts were 4.49 log10 copies/mL (range 1.28 to 5.70) and 195 cells/mm3 (range 3 to 1296), respectively.
 In Cohort 2, 31% of participants had no fully active agents, 42% had 1 fully active agent, and 28% had 2 or more fully active agents within their initial failing regimen.
 
 The primary efficacy endpoint was the proportion of participants in Cohort 1 achieving ≥ 0.5 log10 copies/mL reduction from baseline in HIV-1 RNA at the end of the functional monotherapy period.
-The results of the primary endpoint analysis demonstrated the superiority of Sunlenca compared with placebo, as shown in Table 4.
+The results of the primary endpoint analysis demonstrated the superiority of Sunlenca compared with placebo, as shown in Table 5.
 
-Table 4: Proportion of participants achieving a ≥ 0.5 log10 decrease in viral load (Cohort 1)
+Table 5: Proportion of participants achieving a ≥ 0.5 log10 decrease in viral load (Cohort 1)
 
 Sunlenca Placebo
 (n = 24) (n = 12)
 Proportion of participants achieving
-a ≥ 0.5 log10 decrease in viral load 87.5% 16.7%
+87.5% 16.7%
+a ≥ 0.5 log10 decrease in viral load
 Treatment difference (95% CI); p-value 70.8% (34.9% to 90.0%); p < 0.0001
 
-The results at Weeks 26, 52 and 156 are provided in Table 5 and Table 6.
+The results at Weeks 26, 52 and 156 are provided in Table 6 and Table 7.
 
-Table 5: Virologic outcomes (HIV-1 RNA < 50 copies/mL and < 200 copies/mL) at weeks 26a, 52b and 156c with Sunlenca plus OBR in the CAPELLA trial (Cohort 1)
+Table 6: Virologic outcomes (HIV-1 RNA < 50 copies/mL and < 200 copies/mL) at weeks 26a, 52b and 156c with Sunlenca plus OBR in the CAPELLA trial (Cohort 1)
 
 Sunlenca plus OBR
 Week 26 Week 52 Week 156
@@ -98,7 +99,9 @@ HIV-1 RNA ≥ 50 copies/mLg 19% 14% 18%
 HIV-1 RNA ≥ 200 copies/mLg 11% 11% 15%
 No virologic data in week 26, 52 or 156 Window 0 3% 18%
 Discontinued study drug due to AE or death h 0 0 3%
-Discontinued study drug due to other reasons i and last available HIV-1 RNA < 50 copies/mL or < 200 copies/mL 0 3% 9%
+Discontinued study drug due to other reasons i and last available
+0 3% 9%
+HIV-1 RNA < 50 copies/mL or < 200 copies/mL
 Missing data during window but on study drug 0 0 6%
 
 a Week 26 window was between Days 184 and 232 (inclusive).
@@ -110,8 +113,7 @@ f Based on missing = excluded analysis to impute missing values, 86% (24/28) of 
 g Includes participants who had ≥ 50 copies/mL or ≥ 200 copies/mL, respectively, in the Week 26, 52 or 156 window; participants who discontinued early due to lack or loss of efficacy; participants who discontinued for reasons other than an adverse event (AE), death or lack or loss of efficacy and at the time of discontinuation had a viral value of ≥ 50 copies/mL or ≥ 200 copies/mL, respectively.
 h Includes participants who discontinued due to AE or death at any time point from Day 1 through the time window if this resulted in no virologic data on treatment during the specified window.
 i Includes participants who discontinued for reasons other than an AE, death or lack or loss of efficacy, e.g., withdrew consent, loss to follow-up, etc.
-
-Table 6: Virologic outcomes (HIV-1 RNA < 50 copies/mL) by baseline covariates at weeks 26a, 52b and 156c with Sunlenca plus OBR in the CAPELLA trial (Cohort 1)
+Table 7: Virologic outcomes (HIV-1 RNA < 50 copies/mL) by baseline covariates at weeks 26a, 52b and 156c with Sunlenca plus OBR in the CAPELLA trial (Cohort 1)
 
 Sunlenca plus OBR
 Week 26 Week 52 Week 156
@@ -119,9 +121,6 @@ n = 36 n = 36 n = 34
 Baseline plasma viral load (copies/mL)
 ≤ 100,000 86% (25/29) 86% (25/29) 67% (18/27)
 > 100,000 57% (4/7) 71% (5/7) 57% (4/7)
-Sunlenca plus OBR
-Week 26 Week 52 Week 156
-n = 36 n = 36 n = 34
 Baseline CD4+ (cells/mm3)
 < 200 78% (21/27) 78% (21/27) 58% (15/26)
 ≥ 200 89% (8/9) 100% (9/9) 88% (7/8)
@@ -156,16 +155,14 @@ The European Medicines Agency has deferred the obligation to submit the results 
 The M66I CA mutation was observed in 8.3% (n = 6) of participants, alone or in combination with other Sunlenca-associated capsid mutations including, Q67Q/H/K/N, K70K/N/R/S, N74D/H, A105T and T107T/A/C.
 
 Participants were required to have a viral load ≥ 400 copies/mL, documented resistance to at least two antiretroviral medicinal products from each of at least 3 of the 4 classes of antiretroviral medicinal products (NRTI, NNRTI, PI and INSTI), and, no more than 2 fully active antiretroviral medicinal products from the 4 classes of antiretroviral medicinal products remaining at baseline due to resistance, intolerability, medicinal product access, contraindication, or other safety concerns.
-(Cohort 1, n = 36) if they had a < 0.5 log10 HIV-1 RNA decline compared to the screening visit.
 
+(Cohort 1, n = 36) if they had a < 0.5 log10 HIV-1 RNA decline compared to the screening visit.
 In the 14-day functional monotherapy period, participants in Cohort 1 were randomised in a 2:1 ratio in a blinded fashion, to receive either lenacapavir or placebo, while continuing their failing regimen.
 
 Discontinued study drug due to other reasons i and
 last available HIV-1 RNA < 50 copies/mL or 0 3% 9%
 < 200 copies/mL
 
-g Includes participants who had ≥ 50 copies/mL or ≥ 200 copies/mL, respectively, in the Week 26 or 52 window; participants who discontinued early due to lack or loss of efficacy; participants who discontinued for reasons other than an adverse event (AE), death or lack or loss of efficacy and at the time of discontinuation had a viral value of ≥ 50 copies/mL or ≥ 200 copies/mL, respectively.
-
-In Cohort 1, at Weeks 26, 52, and 156, the mean change from baseline in CD4+ cell count was 81 cells/mm3 (range: -101 to 522), 82 cells/mm3 (range: -194 to 467), and157 cells/mm3 (range: -
+In Cohort 1, at Weeks 26, 52, and 156, the mean change from baseline in CD4+ cell count was 81 cells/mm3 (range: -101 to 522), 82 cells/mm3 (range: -194 to 467), and 157 cells/mm3 (range: -
 
 In Cohort 2, at Weeks 26, 52, and 156, 81% (29/36), 72% (26/36), and 58% (21/36) of participants achieved HIV-1 RNA < 50 copies/mL, respectively, and the mean change from baseline in CD4+ cell count was 98 cells/mm3 (range: -103 to 459), 113 cells/mm3 (range: -124 to 405), and 173 cells/mm3 (range: -168 to 455), respectively.

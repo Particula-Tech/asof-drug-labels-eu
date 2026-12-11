@@ -11,16 +11,25 @@ If Sunlenca is discontinued, it is essential to adopt an alternative, fully supp
 
 Posology
 
-Initiation
-On treatment Day 1 and Day 2, the recommended dose of Sunlenca is 600 mg per day taken orally.
-On treatment Day 8, the recommended dose is 300 mg taken orally.
-Then, on treatment Day 15, the recommended dose is 927 mg administered by subcutaneous injection.
+Sunlenca can be initiated using the recommended dosage regimen in Table 1 or the dosage regimen in Table 2 below.
+The dosing schedule in adults consists of a required initiation dosing (subcutaneous injections and oral tablets) followed by once every 6-months maintenance dosing (subcutaneous injections) (see Table 1 and Table 2).
+Healthcare providers should determine the appropriate initiation regimen for the patient.
 
 Oral tablets can be taken with or without food (see Sunlenca tablet SmPC).
-Maintenance
-The recommended dose is 927 mg of Sunlenca administered by subcutaneous injection once every 6 months (26 weeks) from the date of the last injection (+/- 2 weeks).
+Table 1: Recommended treatment regimen for Sunlenca: initiation and maintenance dosing schedule, Option 1
 
-Table 1: Recommended treatment regimen for Sunlenca: initiation and maintenance dosing schedule
+| Treatment time |  |
+| --- | --- |
+| Dose of Sunlenca: initiation |  |
+| Day 1 | 927 mg subcutaneous injection (2 x 1.5 mL injectionsa) 600 mg orally (2 x 300 mg tablets) |
+| Day 2 | 600 mg orally (2 x 300 mg tablets) |
+| Dose of Sunlenca: maintenance |  |
+| Every 6 Months (26 weeks)b +/- 2 weeks | 927 mg subcutaneous injection (2 x 1.5 mL injectionsa) |
+
+a Two injections, with the second injection at least 5 centimetres from the first injection (see Method of Administration).
+b From the date of the last injection.
+
+Table 2: Treatment regimen for Sunlenca: initiation and maintenance dosing schedule, Option 2
 
 | Treatment time |  |
 | --- | --- |
@@ -32,11 +41,19 @@ Table 1: Recommended treatment regimen for Sunlenca: initiation and maintenance 
 | Dose of Sunlenca: maintenance |  |
 | Every 6 Months (26 weeks)b +/- 2 weeks | 927 mg subcutaneous injection (2 x 1.5 mL injectionsa) |
 
-a Two injections, each at a separate site in the abdomen.
+a Two injections, with the second injection at least 5 centimetres from the first injection (see Method of Administration).
 b From the date of the last injection.
 
 Missed dose
-During the maintenance period, if more than 28 weeks have elapsed since the last injection and if clinically appropriate to continue Sunlenca treatment, the regimen should be restarted from Day 1 (see table 1).
+
+Anticipated delayed injections
+During the maintenance dosing, if the scheduled 6-month injection is anticipated to be delayed by more than 2 weeks, Sunlenca tablets may be taken for oral bridging on an interim basis (for up to 6 months if needed), until injections resume.
+Oral bridging should be initiated within 26 to 28 weeks from the last injection.
+The dosing schedule is 300 mg (1 tablet) taken orally once every 7 days.
+Resume the maintenance injection dosage within 7 days after the last oral dose (see Option 1 (Table 1) or Option 2 (Table 2)).
+
+Missed Injections
+During the maintenance period, if more than 28 weeks have elapsed since the last injection and Sunlenca tablets have not been taken for oral bridging, restart the initiation dosing Option 1 (Table 1) or Option 2 (Table 2) and then continue with maintenance injection dosing.
 
 Special populations
 
@@ -58,40 +75,63 @@ Method of administration
 
 For subcutaneous use only.
 
-Sunlenca injections must only be administered subcutaneously into the abdomen (two injections, each at a separate site) by a healthcare professional (see section 6.6).
+Sunlenca injections must only be administered subcutaneously into the abdomen or thigh (two injections, with the second injection at least 5 centimetres from the first injection) by a healthcare professional (see section 6.6).
 Sunlenca injections must NOT be administered intradermally (see section 4.4).
 For instructions on preparation and administration, see ‘Instructions for Use’ in the package leaflet. ‘Instructions for Use’ are also available as a card in the injection kit.
 
+Following Sunlenca injection, a subcutaneous drug depot forms whereby lenacapavir is slowly released from the site of administration.
+In some individuals, this may lead to a nodule at the injection site (see sections 4.8 and 5.2).
+
 [Sunlenca 300 mg film-coated tablets]
 
-Initiation of treatment with lenacapavir requires Sunlenca film-coated tablets to be taken as oral loading prior to administration of Sunlenca injection.
+The dosing schedule in adults consists of a required initiation dosing (subcutaneous injections and oral tablets) (Table 1 and Table 2), followed by once every 6-month maintenance dosing (subcutaneous injections).
+Initiation
 
-Table 1: Recommended treatment regimen for Sunlenca: initiation
+Table 1: Recommended treatment regimen for Sunlenca: initiation, Option 1
 
 | Treatment time |  |
 | --- | --- |
-| Dose of Sunlenca: initiation |  |
+| Dose of Sunlenca: initiationa |  |
+| Day 1 | 927 mg subcutaneous injection (2 x 1.5 mL injectionsa) 600 mg orally (2 x 300 mg tablets) |
+| Day 2 | 600 mg orally (2 x 300 mg tablets) |
+
+a Two injections, with the second injection at least 5 centimetres from the first injection (see Method of Administration in the Sunlenca solution for injection SmPC).
+
+Table 2: Treatment regimen for Sunlenca: initiation, Option 2
+
+| Treatment time |  |
+| --- | --- |
+| Dose of Sunlenca: initiationa |  |
 | Day 1 | 600 mg orally (2 x 300 mg tablets) |
 | Day 2 | 600 mg orally (2 x 300 mg tablets) |
 | Day 8 | 300 mg orally (1 x 300 mg tablet) |
 | Day 15 | 927 mg subcutaneous injection (2 x 1.5 mL injectionsa) |
 
-If the Day 2 (600 mg) oral dose is missed by:
+Missed Initiation Dose
+
+Option 1
+If the Day 1 or Day 2 oral initiation dose (600 mg) is missed, it should be taken as soon as possible.
+Day 1 and Day 2 doses should not be taken on the same day.
+
+Option 2
+If the Day 2 (600 mg) oral initiation dose is missed by:
 
 - less than 6 days, the patient should take 600 mg as soon as possible, and 300 mg on Day 8.
 - 6 days or more, the patient should take 600 mg as soon as possible, and 300 mg on Day 15.
 
-If the Day 8 (300 mg) oral dose is missed by:
+If the Day 8 (300 mg) oral initiation dose is missed by:
 
 - less than 6 days, the patient should take 300 mg as soon as possible.
 - 6 days or more, the patient should take 300 mg on Day 15.
 
-Regardless of when the Day 2 or Day 8 oral dose is being taken, subcutaneous injection should be administered on Day 15 as described in Table 1.
+Regardless of when the Day 2 or Day 8 oral initiation dose is being taken, subcutaneous injection should be administered on Day 15 as described in Table 2.
 
-If the patient vomits within 3 hours of taking an oral dose of Sunlenca, another oral dose should be taken.
-If the patient vomits more than 3 hours after taking an oral dose of Sunlenca there is no need to take another oral dose of Sunlenca, and the scheduled dosing regimen should continue.
+Vomiting
+If the individual vomits within 3 hours of taking an oral dose of lenacapavir, another oral dose should be taken.
+If the individual vomits more than 3 hours after taking an oral dose of lenacapavir there is no need to take another oral dose of lenacapavir, and the scheduled dosing regimen should continue.
 
 For oral use.
 
 Sunlenca tablets should be taken orally with or without food (see section 5.2).
 The film-coated tablet should not be chewed, crushed, or split, because the effects on lenacapavir absorption have not been studied.
+For individuals who are unable to swallow the tablet whole, the tablet may be split in half and both halves taken one after the other, ensuring that the full dose is taken immediately.
