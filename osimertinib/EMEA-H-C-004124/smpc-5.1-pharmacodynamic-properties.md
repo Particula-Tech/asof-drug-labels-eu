@@ -81,7 +81,6 @@ d The number of patients at risk at 36 months was 27 patients in the TAGRISSO ar
 The final analysis of OS (data cut-off [DCO]: 27 January 2023) demonstrated a statistically significant improvement in OS for patients treated with TAGRISSO compared to placebo for both the stage II-IIIA population (100 OS events [21% maturity]; HR=0.49; 95.03% CI: 0.33, 0.73; p-value=0.0004) and the overall population (IB-IIIA; 124 OS events [18% maturity]; HR=0.49; 95.03% CI: 0.34, 0.70; p-value <0.0001).
 For both populations, the median OS was not reached in either treatment arm and the 95% CIs were not calculable.
 The median follow-up time for OS in all patients was 59.9 months (stage II-IIIA population) and 60.4 months (stage IB-IIIA population) in the TAGRISSO arm and 56.2 months (stage II-IIIA population) and 59.4 months (stage IB-IIIA population) in the placebo arm.
-
 Figure 1.
 Kaplan-Meier curve of disease-free survival in stage II-IIIA patients by investigator assessment
 
@@ -104,6 +103,7 @@ Placebo
 + Censored patients.
 The values at the base of the figure indicate number of subjects at risk.
 NC = Not Calculable.
+
 Figure 2.
 Kaplan-Meier curve of disease-free survival in stage IB-IIIA (overall population) patients by investigator assessment
 
@@ -125,7 +125,6 @@ Time from randomisation (months)
 + Censored patients.
 The values at the base of the figure indicate number of subjects at risk.
 NC = Not Calculable.
-
 The DFS benefit of TAGRISSO compared to placebo was consistent across all predefined subgroups analysed, including ethnicity, age, gender, and EGFR mutation type (Ex19Del or L858R).
 
 Figure 3.
@@ -171,6 +170,7 @@ Locally advanced, unresectable EGFR mutation-positive NSCLC – LAURA
 The efficacy and safety of TAGRISSO for the treatment of patients with EGFR mutation-positive, locally advanced, unresectable NSCLC, who had not progressed during or following definitive platinum-based chemoradiation therapy, were evaluated in a randomised, double-blind, placebo-controlled study (LAURA).
 Patients were to receive concurrent chemoradiation therapy (CCRT) or sequential chemoradiation therapy (SCRT) regimens, where at least 2 cycles or 5 weekly doses of platinum-based chemotherapy and a total dose of radiation of 60 Gy ±10% (54 Gy to 66 Gy), were to be completed ≤6 weeks prior to randomisation.
 Patient tumour tissue samples were required to have an EGFR exon 19 deletion or exon 21 L858R mutation, as identified by central or local testing using a certified/approved test.
+
 Patients were randomised (2:1) to receive either TAGRISSO 80 mg orally once daily (n=143) or placebo (n=73).
 Randomisation was stratified by prior chemoradiation strategy (CCRT vs SCRT), tumour staging prior to chemoradiation (IIIA vs IIIB/IIIC), and by the China cohort.
 Patients continued to receive study treatment until intolerance to therapy or confirmed disease progression.
@@ -302,6 +302,7 @@ OS results are from DCO 25 June 2019.
 A HR <1 favours TAGRISSO, an Odds ratio of >1 favours TAGRISSO.
 a Adjusted for an interim analysis (25% maturity) a p-value <0.0495 was required to achieve statistical significance.
 b ORR results by BICR were consistent with those reported via investigator assessment; ORR by BICR assessment was 78% (95% CI: 73, 83) on TAGRISSO and 70% (95% CI: 65, 76) on EGFR TKI comparator.
+
 Figure 6.
 Kaplan-Meier curves of progression-free survival as assessed by investigator in FLAURA
 
@@ -323,7 +324,6 @@ TAGRISSO
 SoC
 + Censored patients.
 The values at the base of the figure indicate number of subjects at risk.
-
 Figure 7.
 Kaplan-Meier curves of overall survival in FLAURA
 
@@ -346,6 +346,7 @@ TAGRISSO
 SoC
 + Censored patients.
 The values at the base of the figure indicate number of subjects at risk.
+
 The PFS benefit of TAGRISSO compared to EGFR TKI comparator was consistent across all predefined subgroups analysed, including ethnicity, age, gender, smoking history, CNS metastases status at study entry and EGFR mutation type (Exon 19 deletion or L858R).
 
 CNS metastases efficacy data in FLAURA study
@@ -354,7 +355,6 @@ Patients with CNS metastases not requiring steroids and with stable neurologic s
 Of 556 patients, 200 patients had available baseline brain scans.
 A Blinded Independent Central Review (BICR) assessment of these scans resulted in a subgroup of 128/556 (23%) patients with CNS metastases and these data are summarised in Table 6.
 CNS efficacy by RECIST v1.1 in FLAURA demonstrated a statistically significant improvement in CNS PFS (HR=0.48, 95% CI: 0.26, 0.86; P=0.014).
-
 Table 6.
 CNS efficacy by BICR in patients with CNS metastases on a baseline brain scan in FLAURA
 
@@ -422,8 +422,8 @@ HRQL and physical functioning improvement analysis
 
 Both groups reported similar improvements in most functioning domains and global health status/HRQL, indicating that patients’ overall health status improved.
 Up to month 9, there were no clinically meaningful differences between the TAGRISSO and EGFR TKI comparator groups in functioning or HRQL.
-
 FLAURA2 – Combination Therapy
+
 The efficacy and safety of TAGRISSO in combination with pemetrexed and platinum-based chemotherapy for the treatment of patients with EGFR mutation-positive locally advanced or metastatic NSCLC, who had not received previous systemic treatment for advanced disease, was demonstrated in a randomised, open-label, active-controlled study (FLAURA2).
 Patient tumour tissue samples were required to have one of the two common EGFR mutations known to be associated with EGFR TKI sensitivity (Ex19del or L858R), as identified by local or central testing.
 
@@ -445,7 +445,7 @@ With regard to tumour EGFR mutation type at randomisation, 60.5% were exon 19 de
 
 TAGRISSO in combination with pemetrexed and platinum-based chemotherapy demonstrated a statistically significant improvement in PFS compared to TAGRISSO monotherapy.
 The PFS benefit was consistent across all subgroups analysed.
-At the time of the second interim analysis of OS (DCO 08 January 2024), statistical significance was not reached.
+The final OS analysis demonstrated a statistically significant improvement in OS for patients randomised to TAGRISSO plus pemetrexed and platinum-based chemotherapy compared to TAGRISSO monotherapy.
 
 Efficacy results from FLAURA2 by investigator assessment are summarised in Table 7, the Kaplan-Meier curve for PFS is shown in Figure 9 and the Kaplan-Meier curve for OS is shown in Figure 10.
 
@@ -459,32 +459,20 @@ Efficacy results from FLAURA2 by investigator assessment
 | Median PFS, months (95% CI)a | 25.5 (24.7, NC) | 16.7 (14.1, 21.3) |
 | HR (95% CI); P-value | 0.62 (0.49, 0.79); P<0.0001 |  |
 | Overall Survival |  |  |
-| Number (%) of deaths | 100 (36) | 126 (45) |
-| Median OS, months (95% CI) | NC (38.0, NC) | 36.7 (33.2, NC) |
-| HR (95% CI); P-value | 0.75 (0.57, 0.97); P=0.0280b |  |
+| Number (%) of deaths | 144 (52) | 171 (62) |
+| Median OS, months (95% CI) | 47.5 (41.0, NC) | 37.6 (33.2, 43.2) |
+| HR (95% CI); P-value | 0.77 (0.61, 0.96); P=0.0202b |  |
 
 HR=Hazard Ratio; CI=Confidence Interval, NC=Not Calculable
 PFS based on RECIST investigator assessment.
 Median follow-up time for PFS in all patients was 19.5 months in the TAGRISSO with pemetrexed and platinum-based chemotherapy arm and 16.5 months in the TAGRISSO monotherapy arm.
 PFS results are from DCO 03 April 2023 (51% maturity).
-OS results are from DCO 08 January 2024 (41% maturity).
+OS results are from DCO 12 June 2025 (57% maturity).
 a PFS results by BICR were consistent with those reported via investigator assessment.
-b Based on the second interim analysis (41% maturity) a p-value <0.000001 was required to achieve statistical significance.
+b Adjusting for the interim analyses, a p-value <0.04953 was required to achieve statistical significance at the final OS analysis.
 
 Figure 9.
-Kaplan-Meier curves of progression-free survival as assessed by investigator in
-
-FLAURA2 TAGRISSO + Chemo (N=279)
-
-Median 25.5 months
-
-TAGRISSO (N=278)
-Median 16.7 months
-
-Hazard Ratio = 0.62
-95% CI (0.49, 0.79)
-
-P-value <0.0001
+Kaplan-Meier curves of progression-free survival as assessed by investigator in FLAURA2
 
 TAGRISSO + Chemo
 TAGRISSO
@@ -499,22 +487,15 @@ The values at the base of the figure indicate number of patients at risk.
 Figure 10.
 Kaplan-Meier Curves of Overall Survival in FLAURA2
 
-TAGRISSO + Chemo (N=279)
-Median NC
-
-TAGRISSO (N=278)
-Median 36.7 months
-
-Hazard Ratio = 0.75
-95% CI (0.57, 0.97)
 TAGRISSO + Chemo
-
-TAGRISSO P-value 0.0280
+TAGRISSO
 
 Time from randomisation (months)
+
 Number at risk
 TAGRISSO + Chemo
 TAGRISSO
+
 + Censored patients.
 Chemo = Pemetrexed and platinum-based chemotherapy.
 The values at the base of the figure indicate number of patients at risk.
@@ -535,7 +516,6 @@ All patients were required to have EGFR T790M mutation-positive NSCLC identified
 The T790M mutation status was also assessed using ctDNA extracted from a plasma sample taken during screening.
 The primary efficacy outcome was PFS as assessed by investigator.
 Additional efficacy outcome measures included ORR, DoR and OS as assessed by investigator.
-
 Patients were randomised in a 2:1 (TAGRISSO: platinum-based doublet chemotherapy) ratio to receive TAGRISSO (n=279) or platinum-based doublet chemotherapy (n=140).
 Randomisation was stratified by ethnicity (Asian and non-Asian).
 Patients in the TAGRISSO arm received TAGRISSO 80 mg orally once daily until intolerance to therapy, or the investigator determined that the patient was no longer experiencing clinical benefit.

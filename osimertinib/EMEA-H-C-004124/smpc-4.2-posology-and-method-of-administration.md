@@ -31,7 +31,6 @@ Dosing interruption and/or dose reduction may be required based on individual sa
 If dose reduction is necessary, then the dose should be reduced to 40 mg taken once daily.
 
 Dose reduction guidelines for adverse reactions toxicities are provided in Table 1.
-
 Table 1.
 Recommended dose modifications for TAGRISSO
 

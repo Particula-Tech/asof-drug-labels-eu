@@ -29,7 +29,6 @@ Gastric pH modifying agents can be concomitantly used with TAGRISSO without any 
 Active substances whose plasma concentrations may be altered by TAGRISSO
 
 Based on in vitro studies, osimertinib is a competitive inhibitor of BCRP transporters.
-
 In a clinical PK study, co-administration of TAGRISSO with rosuvastatin (sensitive BCRP substrate) increased the AUC and Cmax of rosuvastatin by 35% and 72%, respectively.
 Patients taking concomitant medicinal products with disposition dependent upon BCRP and with narrow therapeutic index should be closely monitored for signs of changed tolerability of the concomitant medication as a result of increased exposure whilst receiving TAGRISSO (see section 5.2).
 

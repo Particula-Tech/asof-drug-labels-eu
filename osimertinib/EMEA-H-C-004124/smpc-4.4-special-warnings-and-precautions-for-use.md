@@ -71,10 +71,22 @@ Before initiating treatment, patients should be advised of signs and symptoms of
 If signs and symptoms suggestive of aplastic anaemia develop, close patient monitoring and drug interruption or discontinuation of TAGRISSO should be considered.
 TAGRISSO should be discontinued in patients with confirmed aplastic anaemia (see section 4.2).
 
+Skeletal muscle toxicity
+
+Cases of myositis have been reported in association with TAGRISSO treatment (see section 4.8).
+In addition, cases of rhabdomyolysis have been reported post-marketing.
+Before initiating treatment, patients should be advised to report any unexplained muscle pain, tenderness, weakness, trouble moving arms or legs, dark tea-coloured urine, or decreased urination.
+Signs and symptoms of increased CPK, myositis, or rhabdomyolysis should warrant an appropriate clinical evaluation and treatment as indicated (see section 4.2).
 Age and body weight
 
 Elderly patients (>65 years) or patients with low body weight (<50 kg) may be at increased risk of developing adverse events of Grade 3 or higher.
 Close monitoring is recommended in these patients (see section 4.8).
+
+Hepatitis B Virus (HBV) reactivation
+
+Hepatitis B virus reactivation can occur in patients treated with TAGRISSO, and in some cases, may result in fulminant hepatitis, hepatic failure, and death.
+Patients with evidence of positive HBV serology should be monitored for clinical and laboratory signs of HBV reactivation while receiving TAGRISSO.
+In patients who develop reactivation of HBV while on TAGRISSO, treatment with TAGRISSO should be withheld and they should be managed according to local institutional guidelines.
 
 Sodium
 

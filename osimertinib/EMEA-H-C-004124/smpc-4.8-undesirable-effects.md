@@ -29,13 +29,14 @@ Adverse reactions are listed according to system organ class (SOC) in MedDRA.
 Within each system organ class, the adverse drug reactions are ranked by frequency, with the most frequent reactions first.
 Within each frequency grouping, adverse drug reactions are presented in order of decreasing seriousness.
 In addition, the corresponding frequency category for each adverse reaction is based on the CIOMS III convention and is defined as: very common (≥1/10); common (≥1/100 to <1/10); uncommon (≥1/1,000 to <1/100); rare (≥1/10,000 to <1/1,000); very rare (<1/10,000); not known (cannot be estimated from available data).
-
 Table 2.
 Adverse reactions reported in ADAURA, LAURA, FLAURA, FLAURA2 and AURA studies
 
 | MedDRA SOC and MedDRA term | TAGRISSOa |  | TAGRISSO with pemetrexed and platinum-based chemotherapyb |  |
 | --- | --- | --- | --- | --- |
 |  | CIOMS descriptor/ overall frequency (all CTCAE grades)c | Frequency of CTCAE grade 3 or higherc | CIOMS descriptor/ overall frequency (all CTCAE grades)c | Frequency of CTCAE grade 3 or higherc |
+| Infections and infestations |  |  |  |  |
+| Hepatitis B reactivationd | Not known |  | 0% | 0% |
 | Blood and lymphatic system disorders |  |  |  |  |
 | Aplastic anaemia | Rare (0.05%) | 0.05% | 0% | 0% |
 | Thrombocytopenia | Common (7%) | 0.6% | Very common (18.5%) | 6.9% |
@@ -45,30 +46,31 @@ Adverse reactions reported in ADAURA, LAURA, FLAURA, FLAURA2 and AURA studies
 | Metabolism and nutrition disorders |  |  |  |  |
 | Decreased appetite | Very common (19%) | 1.1% | Very common (31%) | 2.9% |
 | Eye disorders |  |  |  |  |
-| Keratitisd | Uncommon (0.6%) | 0.05% | Uncommon (0.7%) | 0% |
+| Keratitise | Uncommon (0.6%) | 0.05% | Uncommon (0.7%) | 0% |
 | Cardiac disorders |  |  |  |  |
-| Cardiac failure | Uncommon (0.5%) | 0.2% | Common (1.8%) | 1.1%e |
+| Cardiac failure | Uncommon (0.5%) | 0.2% | Common (1.8%) | 1.1%f |
 | Respiratory, thoracic and mediastinal disorders |  |  |  |  |
-|  | CIOMS descriptor/ overall frequency (all CTCAE grades)c | Frequency of CTCAE grade 3 or higherc | CIOMS descriptor/ overall frequency (all CTCAE grades)c | Frequency of CTCAE grade 3 or higherc |
 | Epistaxis | Common (6%) | 0% | Common (7%) | 0.4% |
-| Interstitial lung disease | Common (4.3%)f | 1.4%g | Common (3.3%)h | 0.7%i |
-| Radiation Pneumonitisj | Common (4%) | 0.2% | 0% | 0% |
+| Interstitial lung disease | Common (4.3%)g | 1.4%h | Common (3.3%)i | 0.7%j |
+| Radiation Pneumonitisk | Common (4%) | 0.2% | 0% | 0% |
+| Eosinophilic Pneumoniad | Not known |  | 0% | 0% |
 | Gastrointestinal disorders |  |  |  |  |
 | Diarrhoea | Very common (46%) | 1.5% | Very common (43%) | 2.9% |
-| Stomatitisk | Very common (23%) | 0.4% | Very common (31%) | 0.4% |
+| Stomatitisl | Very common (23%) | 0.4% | Very common (31%) | 0.4% |
 | Skin and subcutaneous tissue disorders |  |  |  |  |
-| Rashl | Very common (45%) | 0.8% | Very common (49%) | 2.5% |
-| Paronychiam | Very common (33%) | 0.4% | Very common (27%) | 0.7% |
-| Dry skinn | Very common (31%) | 0.2% | Very common (24%) | 0% |
-| Prurituso | Very common (17%) | 0.05% | Common (8%) | 0% |
+| Rashm | Very common (45%) | 0.8% | Very common (49%) | 2.5% |
+| Paronychian | Very common (33%) | 0.4% | Very common (27%) | 0.7% |
+| Dry skino | Very common (31%) | 0.2% | Very common (24%) | 0% |
+| Pruritusp | Very common (17%) | 0.05% | Common (8%) | 0% |
 | Alopecia | Common (5%) | 0% | Common (9%) | 0% |
 | Palmar-plantar erythrodysaesthesia syndrome | Common (1.9%) | 0% | Common (5%) | 0% |
+|  | CIOMS descriptor/ overall frequency (all CTCAE grades)c | Frequency of CTCAE grade 3 or higherc | CIOMS descriptor/ overall frequency (all CTCAE grades)c | Frequency of CTCAE grade 3 or higherc |
 | Urticaria | Common (1.9%) | 0.1% | Common (1.4%) | 0.4% |
-| Skin hyperpigmentationp | Uncommon (0.9%) | 0% | Common (2.5%) | 0% |
-| Erythema multiformeq | Uncommon (0.3%) | 0% | Common (1.4%) | 0.7% |
-| Cutaneous vasculitisr | Uncommon (0.2%) |  | 0% | 0% |
-| Stevens-Johnson syndromes | Rare (0.02%) |  | 0% | 0% |
-| Toxic Epidermal Necrolysist | Not known |  | 0% | 0% |
+| Skin hyperpigmentationq | Uncommon (0.9%) | 0% | Common (2.5%) | 0% |
+| Erythema multiformer | Uncommon (0.3%) | 0% | Common (1.4%) | 0.7% |
+| Cutaneous vasculitiss | Uncommon (0.2%) |  | 0% | 0% |
+| Stevens-Johnson syndromet | Rare (0.02%) |  | 0% | 0% |
+| Toxic Epidermal Necrolysisd | Not known |  | 0% | 0% |
 | Investigations |  |  |  |  |
 | Left ventricular ejection fraction decreasedu,v | Common (4.1%) |  | Common (8.0%) |  |
 | Blood creatine phosphokinase increased | Common (2%) | 0.4% | Common (3.3%) | 1.1% |
@@ -78,7 +80,6 @@ Adverse reactions reported in ADAURA, LAURA, FLAURA, FLAURA2 and AURA studies
 | Lymphocytes decreasedu | Very common (64%) | 8% | Very common (78%) | 16% |
 | Platelet count decreasedu | Very common (53%) | 1.3% | Very common (85%) | 16% |
 | Neutrophils decreasedu | Very common (36%) | 4.0% | Very common (85%) | 36% |
-|  | CIOMS descriptor/ overall frequency (all CTCAE grades)c | Frequency of CTCAE grade 3 or higherc | CIOMS descriptor/ overall frequency (all CTCAE grades)c | Frequency of CTCAE grade 3 or higherc |
 | Blood creatinine increased | Common (5.6%) | 0.05% | Very common (22%) | 0.4% |
 | Musculoskeletal and connective tissue disorders |  |  |  |  |
 | Myositis | Uncommon (0.2%) | 0% | 0% | 0% |
@@ -87,29 +88,31 @@ a Data is pooled from ADAURA, FLAURA, FLAURA2 (monotherapy arm), LAURA and AURA 
 b Data is from the combination arm of the FLAURA2 study; only events for the patients receiving at least one dose of study treatment (TAGRISSO, pemetrexed, cisplatin or carboplatin) as their randomised treatment are summarised.
 The median duration of study treatment was 22.3 months for patients in the TAGRISSO with pemetrexed and platinum-based chemotherapy arm.
 c National Cancer Institute Common Terminology Criteria for Adverse Events (CTCAE), version 5.0.
-d Includes: corneal epithelium defect, corneal erosion, keratitis, punctate keratitis.
-e Two CTCAE Grade 5 events (fatal) were reported.
-f Includes: interstitial lung disease (1.8%), pneumonitis (2.2%), pulmonary fibrosis (0.2%), organising pneumonia (0.1%).
-g Eight CTCAE Grade 5 events (fatal) were reported.
-h Includes: interstitial lung disease (1.8%), pneumonitis (1.1%), organising pneumonia (0.4%).
-i One CTCAE Grade 5 event (fatal) was reported.
-j Includes: radiation fibrosis-lung (0.05%).k Includes: mouth ulceration, stomatitis.
-l Includes: acne, dermatitis, dermatitis acneiform, drug eruption, erythema, folliculitis, pustule, rash, rash erythematous, rash follicular, rash macular, rash maculo-papular, rash papular, rash pustular, rash pruritic, rash vesicular, skin erosion.
-m Includes: nail bed disorder, nail bed infection, nail bed inflammation, nail discolouration, nail disorder, nail dystrophy, nail infection, nail pigmentation, nail ridging, nail toxicity, onychalgia, onychoclasis, onycholysis, onychomadesis, onychomalacia, paronychia.
-n Includes: dry skin, eczema, skin fissures, xeroderma, xerosis.
+d Reported during post-marketing use.
+e Includes: corneal epithelium defect, corneal erosion, keratitis, punctate keratitis.
+f Two CTCAE Grade 5 events (fatal) were reported.
+g Includes: interstitial lung disease (1.8%), pneumonitis (2.2%), pulmonary fibrosis (0.2%), organising pneumonia (0.1%).
+h Eight CTCAE Grade 5 events (fatal) were reported.
+i Includes: interstitial lung disease (1.8%), pneumonitis (1.1%), organising pneumonia (0.4%).
+j One CTCAE Grade 5 event (fatal) was reported.
+k Includes: radiation fibrosis-lung (0.05%).
+l Includes: mouth ulceration, stomatitis.
+m Includes: acne, dermatitis, dermatitis acneiform, drug eruption, erythema, folliculitis, pustule, rash, rash erythematous, rash follicular, rash macular, rash maculo-papular, rash papular, rash pustular, rash pruritic, rash vesicular, skin erosion.
+n Includes: nail bed disorder, nail bed infection, nail bed inflammation, nail discolouration, nail disorder, nail dystrophy, nail infection, nail pigmentation, nail ridging, nail toxicity, onychalgia, onychoclasis, onycholysis, onychomadesis, onychomalacia, paronychia.
 
-- Includes: eyelid pruritus, pruritus.
+- Includes: dry skin, eczema, skin fissures, xeroderma, xerosis.
 
-p Cases of erythema dyschromicum perstans have been reported in the post-marketing setting.
-q Six of the 1956 patients in the ADAURA, AURA, FLAURA, FLAURA2 (monotherapy arm), LAURA and AURA studies reported erythema multiforme.
+p Includes: eyelid pruritus, pruritus.
+q Cases of erythema dyschromicum perstans have been reported in the post-marketing setting.
+r Six of the 1956 patients in the ADAURA, AURA, FLAURA, FLAURA2 (monotherapy arm), LAURA and AURA studies reported erythema multiforme.
 Post-marketing reports of erythema multiforme have also been received, including 7 reports from a post-marketing surveillance study (N=3578).
-r Estimated frequency.
+s Estimated frequency.
 The upper limit of the 95% CI for the point estimate is 3/1956 (0.4%).
-s One event was reported in a post-marketing study, and the frequency has been derived from the ADAURA, FLAURA, FLAURA2 (monotherapy arm), LAURA and AURA studies and the post-marketing study (N=5534).
-t Reported during post-marketing use.
+t One event was reported in a post-marketing study, and the frequency has been derived from the ADAURA, FLAURA, FLAURA2 (monotherapy arm), LAURA and AURA studies and the post-marketing study (N=5534).
 u Represents the incidence of laboratory findings, not of reported adverse events.
 v Represents decreases greater than or equal to 10 percentage points and a drop to less than 50%.
 w Represents the incidence of patients who had a QTcF prolongation >500 msec.
+
 Description of selected adverse reactions
 
 Interstitial lung disease (ILD)
@@ -176,7 +179,6 @@ Low body weight
 Patients receiving TAGRISSO monotherapy (80 mg; N=1956) with low body weight (<50 kg) reported higher frequencies of Grade ≥3 adverse reactions (20% versus 10%) and QTc prolongation (12% versus 6%) than patients with higher body weight (≥50 kg).
 Patients who received TAGRISSO in combination with pemetrexed and platinum-based chemotherapy with low body weight (<50 kg) reported similar frequencies of Grade ≥3 adverse reactions (32% versus 37%) when compared to patients with higher body weight (≥50 kg).
 In contrast, dry skin (34% versus 22%) and stomatitis (40% versus 30%) were reported at higher frequencies in patients with low body weight (<50 kg) versus higher body weight (≥50 kg).
-
 Reporting of suspected adverse reactions
 
 Reporting suspected adverse reactions after authorisation of the medicinal product is important.
